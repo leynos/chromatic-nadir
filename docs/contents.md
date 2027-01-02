@@ -9,6 +9,10 @@ documentation set.
   escorts, with a short reel and a flight link for each encounter.
 - [Flight Line](combat-sprites.md) opens the interactive showcase, the offline
   sprite pack, and the guide to drawing the 56 sheets.
+- [Build Flight Line](build-flight-line.md) reproduces the showcase and
+  concept art gallery from local sources.
+- [Capture maps](map-capture.md) exports specified camera poses and ticks
+  from the viewer without a display.
 - [Stage maps](stage-maps.md) links to the flights, comparisons, and source
   artwork and explains how to edit the layers.
 - [User guide](users-guide.md) explains how to use the generated project and

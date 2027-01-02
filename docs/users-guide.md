@@ -61,6 +61,10 @@ to inspect the full-resolution artwork. The
 [comparisons](stage-maps.md#artwork-comparisons) show how the detail reads at
 the viewer's actual size.
 
+The viewer can also [capture a camera track](map-capture.md) without opening a
+window. Use this mode to reproduce a particular pose or export scenery for the
+site or film.
+
 ## Try enemy fire
 
 Open [Flight Line](combat-sprites.md) for the browser showcase and the offline
@@ -74,6 +78,13 @@ the recorded dodge or steer with the arrow keys or a drag. Hold Shift or tap
 **Focus** to slow down. Space pauses. Only the white core of the fighter can
 take a hit. Friendly fire demonstrates the weapon animations. The desktop map
 viewer retains its scenery controls.
+
+Choose [Omake](https://chromatic-nadir-flight-line.leynos.chatgpt.site/omake/)
+for the early stage illustrations. Select a thumbnail or use Left and Right to
+turn the page. Open the wide illustration to enlarge it. Drag **Fly the route**
+to travel from the launch to the finale in the finished map. The
+[site build guide](build-flight-line.md) explains how to run the full gallery
+locally.
 
 For a local comparison without a server, run `make replay-danmaku` with Node.js
 and open `target/scarab.html`. Select **Aiming**, then **Meet**, and follow the

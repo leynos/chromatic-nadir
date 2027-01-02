@@ -30,6 +30,7 @@ compact and omits build output such as `target/`.
 │       └── release.yml
 
 ├── assets/
+│   ├── brand/
 │   ├── combat/
 │   ├── preview/
 │   └── stages/
@@ -39,6 +40,7 @@ compact and omits build output such as `target/`.
 │   └── flight-bevy/
 ├── docs/
 │   ├── adrs/
+│   ├── build-flight-line.md
 │   ├── campaign-fleet.md
 │   ├── campaign-fleet.mp4
 │   ├── campaign-fleet.png
@@ -51,6 +53,7 @@ compact and omits build output such as `target/`.
 │   ├── developers-guide.md
 │   ├── flights/
 │   ├── headless-engine.md
+│   ├── map-capture.md
 │   ├── pilbara-comparison.png
 │   ├── pilbara-flight.mp4
 │   ├── polonius.md
@@ -66,6 +69,7 @@ compact and omits build output such as `target/`.
 │   ├── users-guide.md
 │   └── ...
 ├── examples/danmaku-compile/
+├── reference/  (selected inputs only)
 ├── scripts/
 │   ├── build-tools-common.sh
 │   ├── check-build-tools.sh
@@ -78,12 +82,15 @@ compact and omits build output such as `target/`.
 ├── tests/
 │   ├── combat_sprites.rs
 │   ├── stage_maps.rs
+│   ├── viewer_capture.rs
 │   └── viewer_wayland.rs
 ├── tools/
 │   ├── danmaku/
-│   └── mold/
-│       ├── SHA256SUMS
-│       └── VERSION
+│   ├── flight-line/
+│   ├── mold/
+│   │   ├── SHA256SUMS
+│   │   └── VERSION
+│   └── trailer/
 ├── .yamllint-estate.yml
 ├── .yamllint.yml
 ├── AGENTS.md
@@ -101,6 +108,11 @@ compact and omits build output such as `target/`.
 
 - `.agents/skills/danmaku-design/` holds the design instructions, maths,
   play guidance, and worked examples for authoring attacks.
+- `assets/brand/` holds the shared portrait plate. `reference/` is ignored by
+  default. Only named build inputs and the stage brief are tracked.
+- `tools/flight-line/` contains the [site build](build-flight-line.md), fonts,
+  gallery, Omake pages and tests. `tools/trailer/capture/` drives the
+  [headless camera](map-capture.md) using the film timeline.
 - `assets/combat/` holds the rehearsal strips, manifest, firing source,
   baseline pack, and selected artwork in `source/`. The `campaign/` directory
   holds the map assignments, two additional attack packs, tactics, and
@@ -199,9 +211,8 @@ compact and omits build output such as `target/`.
 - Keep the shared game and film combat strips, compiled packs, and input
   recordings in `assets/combat/`. The [Flight Line guide](combat-sprites.md)
   links the standalone sprite archive. The [graph guide](danmaku-graphs.md)
-  links the self-play experiments. The website runs in a separate Sites
-  project. The map viewer consumes neither its code nor the experimental attack
-  schedules.
+  links the self-play experiments. Build the site under `target/flight-line/`.
+  Keep hosting metadata and publishing credentials outside the game checkout.
 - Keep Tiled maps and tilesets in `assets/stages/`. The `masks/` directory
   holds terrain stencils, `motion/` holds sprite strips and flow fields, and
   `models/` holds art prompts, materials, prototypes, and the lossless artwork
