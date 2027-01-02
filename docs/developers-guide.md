@@ -2,6 +2,73 @@
 
 This guide explains the contributor workflow for the generated project.
 
+## Stage viewer
+
+The `map-viewer` binary owns the [stage format](stage-maps.md). Its private
+`stage` module resolves tile IDs into atlas offsets. The window adapter owns
+the clock and passes a fixed RGBA buffer to `pixels`. Run
+`cargo test --bin map-viewer --test stage_maps` to check the renderer and the
+shipped maps without a display.
+
+`Stage::draw` draws terrain, applies `stage::surface`, paints ground objects,
+copies opaque crossings, then paints deck objects. Both object passes use the
+same `motion::View` for camera position and time. Keep effects deterministic at
+a fixed tick so that pausing and panning preserve overlapping pixels. Surface
+lookups use the terrain tile ID for both colour and stencil. A displaced sample
+can reach a neighbouring tile outside the camera. Keep the source and target on
+the same stencil value. For instance, the Hong Kong water pass reads a
+neighbouring reflection but must never pick up the ferry hull. The viewer embeds
+`flow.raw` and `crests.raw` at compile time. It reads each stage's artwork and
+stencil from disk on selection.
+
+The `motion` module owns the per-stage sprite cache. A track resolves the pose
+from elapsed time or the direction of the current path segment.
+`motion::sprite` clips the selected frame in display coordinates before
+sampling its source pixels. Keep new moving props in the Tiled layer and reuse
+frame strips across tracks. Use the surface pass for changes to the terrain
+itself. When a moving object passes under a structure, keep its entire path
+covered until the trailing edge and shadow are out of sight. The Pilbara tests
+follow the fans with the camera and compare the empty tunnel with frames from
+the locomotive, first wagon, and last wagon.
+
+For a sight line through a busy scene, compare the same tick with one Tiled
+object hidden. The
+[traffic tests](../src/bin/map-viewer/stage/tests/traffic.rs) use the object's
+ID to remove it from the motion pass while keeping every other actor in order.
+Check the exposed hull and a nearby protected edge in the same frame. For
+example, a whole foreground tile can hide both the bow and a patch of water
+under an arch. Check the loop boundary separately, when the crossing needs to
+cover the entire boat and its wake.
+
+On Linux, `winit` builds with Wayland support and the X11 backend disabled.
+Mesa's Vulkan device selector can still probe X11 during adapter discovery. At
+startup the viewer checks `DISPLAY` with `mockable::Env`. If present, it
+executes `/proc/self/exe` once with that variable removed. This preserves the
+process ID, arguments and Wayland connection settings. The parent shell and
+other applications keep their environment.
+
+The viewer uses logical keys from the compositor's keyboard layout. It requests
+a frame callback before presenting and changes the title only when selecting a
+stage. When `/mnt/wslg/versions.txt` exists, the window opens without
+client-side decorations. Keeping the playfield on one surface avoids the
+shared-memory pool changes associated with
+[Weston crashes under WSLg](https://github.com/microsoft/wslg/issues/1386).
+
+Run `cargo test --test viewer_wayland` on Linux to check that a session with
+only `DISPLAY` cannot select XWayland. For a live check, build with
+`cargo build --release --bin map-viewer` and run the following command in a
+Wayland session.
+
+```sh
+WAYLAND_DEBUG=client target/release/map-viewer
+```
+
+The protocol trace should show an `xdg_toplevel`, keyboard events and
+continuing surface commits after pressing Right. On WSLg only the playfield
+should receive window buffers. Press Escape to exit. When both display servers
+are available, `strace -f -e connect target/release/map-viewer` should show a
+Wayland connection and no X11 socket connections.
+
 ## Local Workflow
 
 Use `make all` as the public entrypoint for formatting, linting, tests, and
@@ -31,8 +98,12 @@ profile before the instrumented run; those nested Cargo builds contribute no
 coverage and would bypass the serialized group. The targets stay in the crate,
 so an explicit `[[test]]` declaration keeps pointing at an existing file.
 `make check-fmt` verifies Rust formatting with `cargo fmt --all -- --check` and
-Markdown formatting with
-`mdtablefix --check --git --include-untracked --wrap --renumber --breaks --ellipsis --fences`;
+Markdown formatting with the following command.
+
+```sh
+mdtablefix --check --git --include-untracked --wrap --renumber --breaks --ellipsis --fences
+```
+
 `make fmt` applies the same selection in place and formats Rust sources with
 nightly `rustfmt`. The Markdown selection is Git-aware, so ignored files stay
 untouched and untracked non-ignored files are formatted. `make typecheck`

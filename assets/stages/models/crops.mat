@@ -1,0 +1,11 @@
+material fabric
+tile 6
+depth 0.18
+a = blades 23 18 0.46 0.10 0.98 7
+b = noise 8 5 0.6
+c = ramp b #153620 #325a20 #668526 #a8a736
+t = ramp a.id #204526 #618423 #92aa39 #c0c650
+v = vary t a.u 0.7 1.18
+col = over c v a.mask
+albedo col
+height a

@@ -1,5 +1,11 @@
 # Chromatic Nadir
 
+Run `cargo run --release --bin map-viewer` to explore thirteen animated
+[stage maps](docs/stage-maps.md). Press Space to scroll, use the arrow keys to
+pan, and press Page Down to switch stages. See the
+[controls](docs/users-guide.md#explore-the-stages) or watch the
+[motion preview](docs/stage-preview.mp4).
+
 This is a generated project using [Copier](https://copier.readthedocs.io/).
 
 This project relies on the Polonius alpha borrow checker, the default on the

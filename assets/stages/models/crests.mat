@@ -1,0 +1,10 @@
+material stone
+tile 4
+depth 0.08
+current = noise 6 4 0.59
+rise = noise 3 3 0.53
+eddy = noise 4 4 0.66
+surface = warp current rise eddy 0.085
+tones = ramp surface #181818 #404040 #7e7e7e #c8c8c8 #fefefe
+albedo tones
+height surface

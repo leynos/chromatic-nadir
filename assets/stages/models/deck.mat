@@ -1,0 +1,9 @@
+material metal
+tile 4
+depth 0.04
+s = bricks 4 4 0.04 0 1
+shade = noise 6 5 0.6
+base = over #354258 #76899a shade
+col = over #141d2c base s.mask
+albedo col
+height s

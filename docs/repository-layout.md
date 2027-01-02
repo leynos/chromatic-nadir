@@ -28,13 +28,24 @@ compact and omits build output such as `target/`.
 
 │       └── release.yml
 
+├── assets/
+│   └── stages/
 ├── docs/
 │   ├── contents.md
 │   ├── developers-guide.md
-
+│   ├── flights/
+│   ├── pilbara-comparison.png
+│   ├── pilbara-flight.mp4
 │   ├── polonius.md
 
 │   ├── repository-layout.md
+│   ├── stage-atlas.jpg
+│   ├── stage-comparison-a.png
+│   ├── stage-comparison-b.png
+│   ├── stage-comparison-c.png
+│   ├── stage-comparison-d.png
+│   ├── stage-maps.md
+│   ├── stage-preview.mp4
 │   ├── users-guide.md
 │   └── ...
 ├── scripts/
@@ -42,12 +53,13 @@ compact and omits build output such as `target/`.
 │   ├── check-build-tools.sh
 │   └── install-build-tools.sh
 ├── src/
-
+│   ├── bin/map-viewer/
 │   ├── lib.rs
 │   └── main.rs
 
 ├── tests/
-│   └── stub.rs
+│   ├── stage_maps.rs
+│   └── viewer_wayland.rs
 ├── tools/
 │   └── mold/
 │       ├── SHA256SUMS
@@ -55,6 +67,7 @@ compact and omits build output such as `target/`.
 ├── .yamllint-estate.yml
 ├── .yamllint.yml
 ├── AGENTS.md
+├── Cargo.lock
 ├── Cargo.toml
 ├── LICENSE
 ├── Makefile
@@ -116,8 +129,8 @@ compact and omits build output such as `target/`.
   by the Make targets.
 - `tests/`: Holds integration and behavioural tests that exercise public
   behaviour.
-- `tests/stub.rs`: Keeps the generated test directory valid until real tests
-  replace it.
+- `tests/stage_maps.rs` checks the published Tiled assets and their flight
+  plans.
 - `tools/mold/`: Pins the `mold` release version and the checksums the
   installer verifies.
 - `.yamllint.yml`: Extends the shared estate configuration with local ignores
@@ -141,10 +154,15 @@ compact and omits build output such as `target/`.
 
 ## Ownership boundaries
 
-- Keep generated source code under `src/`. Add modules below `src/` when a
-  feature grows beyond a small entrypoint or crate root.
-- Keep black-box integration tests and externally observable workflow tests
-  under `tests/`.
+- Keep Tiled maps and tilesets in `assets/stages/`. The `masks/` directory
+  holds terrain stencils, `motion/` holds sprite strips and flow fields, and
+  `models/` holds art prompts, materials, prototypes, and the lossless artwork
+  for all 13 routes. See [stage maps](stage-maps.md) for the layer contract.
+- Keep full flights in `docs/flights/` by stage number. The original Pilbara
+  recording remains at `docs/pilbara-flight.mp4`. The atlas, preview, and
+  comparison sheets sit beside the stage guide in `docs/`.
+- Keep source and black-box integration tests in each package's `src/`
+  and `tests/` directories.
 - Keep reusable documentation under `docs/`. Update `docs/contents.md` whenever
   a documentation file is added, renamed, or removed.
 - Keep build and validation entrypoints in `Makefile`; prefer adding or

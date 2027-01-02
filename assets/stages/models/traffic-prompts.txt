@@ -1,0 +1,33 @@
+Traffic artwork
+================
+
+ImageGen supplied the three source images below. Use their lossless WebP
+copies alongside the full-width paintings when preparing new strips. The
+viewer reads the numbered atlases and the motion PNGs directly.
+
+Clear yard and streets (traffic-ground.webp)
+--------------------------------------------
+
+Reference grid of four 384 by 384 crops, in reading order. Take the first
+two from the original Vladivostok artwork starting at rows 296 and 932, and
+the last two from Iqaluit at rows 1552 and 2528. These are rows on the
+384-pixel-wide artwork grid before doubling. Only the empty ground needed
+to replace the parked vehicles was transferred back to the indexed tiles.
+
+This square is one 2x2 background tile atlas for our own original top-down 2D arcade game. Edit the supplied game texture in place, as precisely registered as possible, keeping its exact square framing, positions, same scale, camera and colours. This is an object-removal clean plate. Remove ONLY these four foreground vehicles together with all their parts and cast shadows. Upper left: remove the entire big yellow wheeled gantry crane with its black shadow. Upper right: remove the entire large yellow wheeled gantry crane with its black shadow as well. Reveal the grey weathered concrete slab yard beneath both. Continue pavement slab joints and straight yellow vertical lane lines through the empty pavement where the cranes were. Continue the existing double railway tracks vertically and uninterrupted on the right of the upper right tile. Lower left: remove the little white bus and its shadow from the snowy town road. Lower right: remove the little white bus and its shadow here as well. Leave both roads completely empty with the thin dashed yellow centre lines smoothly following the existing road curves and the original zebra crossings exactly in place. Keep all the rest of the source artwork intact: sharp detailed 1990s arcade pixel art, all pipes, containers, fences, street lights, precise surrounding silhouettes, snow banks and building edges unchanged. Four tiles stay exactly aligned at the halves. No white borders, dividers, margins, new objects, lettering, arrows or people. The goal is empty ground for animated sprites.
+
+Pilot launch (pilot-launch.webp)
+---------------------------------
+
+The design reference is motion/tug.png. Individual pilot strips include
+their own headings, waterline shadows, and propeller wash.
+
+Use the provided small boat from our own project as a design reference. Redraw it as one crisp, original top-down pixel art sprite of a small pilot launch for our arcade game. View from straight overhead, port and starboard symmetric, no sideways tilt, bow straight up, stern down. Exact centred silhouette. Pointed orange bow with a cleat, orange gunwales, off-white compact deckhouse in the centre with dark blue panoramic front windows and a tiny radar mast, a small olive-grey working deck behind with a brass bollard and coiled line, black rubber tyre fenders along the sides and stern. A handful of bright silver hard-edge highlights, blue-black contour, sapphire blue windows, safety orange accents and cool cast shadows. Beautiful highly legible hand-clustered 1990s Japanese arcade pixel art, designed to read clearly at only 30 by 58 pixels, no gradients. Hull twice as long as it is wide. Transparent background, no water, no wake, no border, no cast shadow outside the boat. Keep the entire boat visible with a narrow transparent margin. No lettering. No more than one small launch.
+
+Trawler (stern-trawler.webp)
+----------------------------
+
+The hull is a single still. Deckhands, radar, wheelhouse lamps, fender
+ripples, landing, and mooring lines use separate sprites.
+
+Create one finished, original, high-detail arcade sprite on fully transparent background: an Arctic deep-sea fishing trawler, for a vertically scrolling shoot-em-up game, seen from STRAIGHT OVERHEAD looking down at the entire boat, orthographic plan view. Exact vertical axis centered, bow points straight UP toward the top edge, stern down. Tall portrait composition with a long narrow hull roughly 2.65 times as long as it is wide, filling most of the image height, completely in frame, small clean transparent margin on every side. Colourful sharp early 1990s Japanese arcade pixel art with stepped, deliberate clusters of pixels and dark ink contour edges readable when reduced to 88x235 pixels. Match a winter port in night blue and snow. A weathered oxide red hull with ivory upper rails and black tyre fenders; cream forward wheelhouse with a thin teal stripe, navy windows, a compact radar mast, vents and tiny warm lamps; a little snow on its roof. The bottom HALF should be an open, flat green-grey working deck, with space for animated crew that will be added later. Small orange floats at its sides, stacks of blue fish crates near the stern, a yellow ochre stern gantry and drums of coiled green nets. Cool light from upper left, blue shadows. Keep the hull silhouette clean. NO people, no sea, no wake, no scenery, no background shadow, no lettering, no flag, no logos, no other sprites, no sheet or panels. Transparent outside the boat.

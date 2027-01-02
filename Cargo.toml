@@ -1,5 +1,6 @@
 [package]
 name = "chromatic_nadir"
+default-run = "chromatic_nadir"
 version = "0.1.0"
 edition = "2024"
 description = "Shmup"
@@ -11,6 +12,27 @@ keywords = []
 categories = ["games"]
 
 [dependencies]
+cap-std = "4.0.0"
+eyre = "0.6.12"
+image = { version = "0.25.8", default-features = false, features = ["png"] }
+pixels = "0.17.2"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+winit = { version = "0.30.12", default-features = false, features = [
+    "rwh_06",
+    "wayland",
+    "wayland-csd-adwaita",
+    "wayland-dlopen",
+] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+mockable = "3.0.0"
+
+[dev-dependencies]
+rstest = "0.26.1"
+
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+assert_cmd = "2.2.2"
 
 # The package.metadata.binstall pkg-url intentionally mixes Jinja2 values
 # rendered at project generation with single-brace cargo-binstall variables
