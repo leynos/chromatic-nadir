@@ -5,6 +5,10 @@ offline. Extract it, then open `index.html` to see the animations and select
 any of the 56 transparent sheets. The catalogue needs no server. The
 interactive flight controls live on the site.
 
+[Build the site locally](build-flight-line.md) to test a changed map or sprite.
+[Omake](https://chromatic-nadir-flight-line.leynos.chatgpt.site/omake/)
+pairs each early illustration with the finished route.
+
 Meet the [campaign fleet](campaign-fleet.md) in a
 [58.5-second reel](campaign-fleet.mp4). Each stage gets a different boss and a
 formation drawn from 20 shared enemies. For a first flight, try

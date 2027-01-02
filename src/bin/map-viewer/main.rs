@@ -1,5 +1,6 @@
-//! Inspect Chromatic Nadir tile maps in a native portrait window.
+//! Inspect Chromatic Nadir maps in a portrait window or capture a camera track.
 
+mod capture;
 mod motion;
 mod stage;
 
@@ -262,6 +263,10 @@ impl ApplicationHandler for App {
 }
 
 fn main() -> Result<()> {
+    let mut args = std::env::args_os().skip(1);
+    if args.next().is_some_and(|arg| arg == "capture") {
+        return capture::run(args, std::io::stdin().lock(), std::io::stdout().lock());
+    }
     #[cfg(target_os = "linux")]
     isolate_wayland(&mockable::DefaultEnv)?;
     let mut app = App::default();

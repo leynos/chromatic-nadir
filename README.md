@@ -10,6 +10,8 @@ pan, and press Page Down to switch stages. See the
 [13 stage bosses and 20 shared enemies](docs/campaign-fleet.md). Open
 [Flight Line](docs/combat-sprites.md) to try an attack or download the animated
 fighters, enemies, and bullet sheets.
+[Build the site](docs/build-flight-line.md) or explore the
+[early concept art](https://chromatic-nadir-flight-line.leynos.chatgpt.site/omake/).
 
 Run `cargo run --locked -p nadir-flight --bin danmaku -- watch moongate` to
 replay Hong Kong's boss in the [headless Rust engine](docs/headless-engine.md).

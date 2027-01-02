@@ -69,6 +69,23 @@ should receive window buffers. Press Escape to exit. When both display servers
 are available, `strace -f -e connect target/release/map-viewer` should show a
 Wayland connection and no X11 socket connections.
 
+## Render a stage without a window
+
+Use [map capture](map-capture.md) to export scenery. The CLI parses each
+bounded track and delegates drawing to the same viewer code that handles a
+desktop redraw. The [Flight Line build](build-flight-line.md) joins overlapping
+captures and checks their shared columns. The film driver checks shared rows on
+the taller view. Keep both operations outside the interactive event loop. Use
+`node --test tools/trailer/capture/*.test.cjs` for the camera paths and write
+failures. The site guide covers the separate browser tests.
+
+The [Omake page](../tools/flight-line/omake/index.html) pairs each painting
+with the matching campaign field. Keep the explicit illustration order in
+[the builder](../tools/flight-line/omake/build.mjs). The early paintings of
+Kuala Lumpur and Ho Chi Minh City have the opposite numbers to the maps. Each
+[caption](../tools/flight-line/omake/plates.mjs) sets a starting position as a
+percentage from launch to finale.
+
 ## Work on the headless flight engine
 
 The [engine guide](headless-engine.md) describes the workspace and its

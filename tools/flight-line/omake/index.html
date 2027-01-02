@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Early concept art · Chromatic Nadir</title>
+  <meta name="description" content="Thirteen early illustrations and the vertical pixel art stages they became.">
+  <link rel="icon" href="../art/flight-mark.svg">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="album.css">
+</head>
+<body>
+  <a class="skip-link" href="#plate">Skip to the pictures</a>
+  <header>
+    <div class="wrap mast">
+      <a class="logo" href="../#hangar" aria-label="Chromatic Nadir hangar">
+        <img src="../art/masthead.svg" alt="Chromatic Nadir">
+      </a>
+      <div class="imprint" aria-hidden="true">Summer Edition <img src="../art/flower.svg" alt=""> Art book</div>
+      <a class="back" href="../#hangar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+        Flight Line
+      </a>
+    </div>
+  </header>
+  <main class="wrap" id="plate" tabindex="-1">
+    <div class="intro">
+      <h1><span class="badge">Omake</span> Early concept art</h1>
+      <div class="turn">
+        <button id="prev" aria-label="Previous stage">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <span id="count"></span>
+        <button id="next" aria-label="Next stage">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="loading" role="status">Opening the art book…</div>
+    <noscript>Enable JavaScript to browse the artwork.</noscript>
+    <article id="spread" hidden>
+      <div class="concept">
+        <button id="open" aria-label="Enlarge the concept illustration">
+          <img id="painting" width="1672" height="941" alt="">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+        </button>
+        <div class="caption" aria-live="polite" aria-atomic="true">
+          <div class="number" aria-hidden="true" id="id"></div>
+          <div>
+            <h2 id="name"></h2>
+            <p id="note"></p>
+          </div>
+        </div>
+      </div>
+      <div class="finished">
+        <div class="field">
+          <img id="strip" alt="">
+          <span class="stamp">Stage map</span>
+        </div>
+        <div class="transport">
+          <label for="position">Fly the route</label>
+          <input type="range" min="0" max="100" id="position">
+          <output for="position" id="distance"></output>
+        </div>
+      </div>
+    </article>
+    <div class="reel" aria-label="Choose a stage" role="group"></div>
+  </main>
+  <dialog aria-label="Full illustration">
+    <button id="close" aria-label="Close illustration">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+    </button>
+    <img id="large" alt="">
+  </dialog>
+  <script type="module" src="album.mjs"></script>
+</body>
+</html>
