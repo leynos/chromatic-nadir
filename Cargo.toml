@@ -1,6 +1,6 @@
 [workspace]
-members = ["crates/danmaku", "crates/flight", "crates/flight-bevy"]
-default-members = [".", "crates/danmaku", "crates/flight", "crates/flight-bevy"]
+members = ["crates/danmaku", "crates/flight", "crates/flight-bevy", "crates/preview-score"]
+default-members = [".", "crates/danmaku", "crates/flight", "crates/flight-bevy", "crates/preview-score"]
 resolver = "3"
 
 [workspace.dependencies]
