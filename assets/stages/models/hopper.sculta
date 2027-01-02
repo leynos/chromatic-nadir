@@ -1,0 +1,5 @@
+hopper = box(4,8.6,1.4)
+ | bevel(vertical,0.28)
+ | mat("oxide",color=(0.69,0.28,0.12))
+ | cut(box(3.45,7.8,1.6,at=(0,0,0.45)))
+ | add(box(0.20,0.30,1.7),at=[(x,y,0) for x in [-2,2] for y in [-3,-1,1,3]])

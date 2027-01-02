@@ -1,0 +1,883 @@
+Full-width stage paintings
+==========================
+
+ImageGen, 1254 x 1254 pixels per section. The layout reference was the
+corresponding 384 x 384 crop of the earlier stage without moving objects.
+The starting row uses the 384-pixel-wide artwork grid and counts south
+from zero. Each viewer row pair corresponds to one row of that grid.
+For each section, read the common direction, the location direction and
+the section direction in that order. The two crossing crops span the
+joins between thirds. For the Pilbara railway, see prompts.txt.
+
+Common direction
+----------------
+
+Use case: stylized-concept. Render ONE full-bleed SQUARE 1254 x 1254 original production background section for a Japanese arcade vertical scrolling shooter. The supplied low resolution map is ONLY a layout and colour guide. Completely redraw it from scratch at native high resolution: many times more fine detail. Preserve its EXACT composition, overhead angle, scale, palette and brightness, right up to the four crop edges. Match every important silhouette, position, path, shadow, footprint and extent as precisely as tracing its outlines: it must register with moving game sprites on a separate layer and with neighbouring sections beyond each edge. No shifting, rotating, reframing, zoom, border, vignette, panels or mirroring. Near-vertical bird's-eye orthographic view, absolutely no sky or horizon. Superb richly shaded late 1990s hand-pixelled arcade background, dense yet very legible clusters of minute hard-edged pixels, tidy elegant outlines, subtle reflected light in deep contact shadows, clear highlights on individual materials and exquisite small mechanical details. Avoid upscale artefacts, coarse blocks, blur, mush, painterly smears, fake pixel filter or random noise. Fill the whole square with the scene. No UI, text, watermarks, captions, bullets, player or added flying objects.
+
+
+01  Automated Farms, NZ  /  aotearoa.webp  /  1254 x 13794
+----------------------------------------------------------
+
+New Zealand automated farm in brilliant late spring sun from the upper left. Lush yellow-green grass, deep forest-green shade, pink blossom, tree ferns, dusty pale gravel, metallic silver structures painted deep teal with butter-yellow safety rails. No people, livestock or vehicles, they move independently.
+
+01-11 / row 0
+
+Four gabled glass growing houses. Glittering window frames, transparent panes revealing cucumber rows. Central path.
+
+01-12 / row 341
+
+Corrugated zinc grain silos with catwalks and mechanical grain elevator, farm buildings and corrugated roofs.
+
+01-13 / row 683
+
+Iridescent navy solar cell arrays above a white-roofed pumping station and green farm building.
+
+01-14 / row 1024
+
+Keep the pasture broad and quiet. Fenced paddocks, red flowering pōhutukawa tree with basalt boulders, ferns, empty grass for the grazing flock.
+
+01-21 / row 1408
+
+Perfect concentric rows of individual leafy crops in an enormous circular irrigated green field, straight pale dirt service lane bisecting the exact centre, retain that geometry. Do not include any irrigation machinery or arms.
+
+01-22 / row 1749
+
+Edges of two contiguous circular fields with concentric leafy crop arcs, gravel service lane vertically bisecting them. No piece of machinery or white irrigation arm; smooth the horizontal cut between crops.
+
+01-23 / row 2091
+
+Lower portion of one field and upper part of the next giant green circle of crops, straight pale lane in exact centre. Curve lush individually shaded crop rows around the indicated points. Remove all visible portions of white metal irrigation arms. No horizontal cut.
+
+01-24 / row 2432
+
+Concentric rings of rich green crops around the pivot on the straight vertical gravel track; rich texture in each row, no machinery in the field.
+
+01-31 / row 2816
+
+Blue irrigation canal with small steel weir at left, green crops in straight vertical rows, gravel service road, white irrigation gantry.
+
+01-32 / row 3157
+
+Steel lock gates across deep teal water at left, articulated white truss over precise parallel rows of glossy green crops on either side of a pale gravel service track. For this edit the most important thing is that all vertical rows of plants continue in a perfectly straight line from the very top of image to the bottom. One and only one narrow dead straight service lane: keep exactly at 55.5% of image width the whole height, no gap to its sides, no more paths. Keep the water canal straight between 7% and 16% of the width with concrete at the rim. Vertical crop row spacing is 4.6 percent of width. Maintain same number of rows on both sides as the reference. Rich foliated highlights in warm lime and dark jade with deep almost black shadows in soil.
+
+01-33 / row 3499
+
+Steel pumping station between a blue canal with foamy waterfall and central gravel road and green crops. Express the structure in dimensional and intricate detail.
+
+01-34 / row 3840
+
+Regular vertical lines of individual green plants, narrow canal with lock and silver truss irrigation gantry. Pink blossom and tree ferns.
+
+01-b1 / row 1216
+
+A straight elevated three-pipe irrigation manifold crossing the fields horizontally, red valve wheels, industrial brackets and pressure gauges, highlights on the curved steel. Leave upper pasture empty. Keep pipe bridge exactly where it is. Below, the centre pivot crop is concentric arcs of leafy plants, no machinery.
+
+01-b2 / row 2624
+
+Above short road bridge: rich green crop in concentric arcs. Below bridge: straight vertical rows of individual green plants and blue irrigation canal at left. A narrow weathered concrete access road viaduct right across horizontally as shown, silver rails, dark expansion joints, short white dashed road markings, stencilled safety stripes, no cars.
+
+
+02  Bondi Beach  /  bondi.webp  /  1254 x 11600
+-----------------------------------------------
+
+Bondi Beach, Australia. Midday sun, warm honey-coloured clean sand and sandstone, tropical aquamarine water with bright refractive caustics over pale sand grading into deep cobalt blue, brilliant white lace-like foaming waves, emerald landscaping with little pink blossoms. Just as in the guide. The crests, beach objects, rocks and footpaths must precisely follow it for the animated masks. No people, boats, fish or added umbrellas.
+
+02-11 / row 0
+
+Gilded sandstone rock ledge in the top left, shallows with dark submerged reef, foam and a small cove.
+
+02-12 / row 267
+
+Crescent shoreline with submerged dark ochre reef and white curling foam. Sunlit clean sand along left margin.
+
+02-13 / row 533
+
+A wave washes left around a low ledge of sea-smoothed rocks, with golden empty beach extending from top left.
+
+02-14 / row 800
+
+Rock pools hold crystal teal water at bottom, a channel of clear water at the top, pink blooms on the left hillside.
+
+02-21 / row 1184
+
+Promenade railing and complete striped parasols, deck chairs and neatly folded towels. Crisp tiny cast shadows for each object.
+
+02-22 / row 1451
+
+Red and yellow beach patrol lookout, flag poles with bicolour flags, one umbrella and kit on left. Retain all empty sand.
+
+02-23 / row 1717
+
+Red, blue, yellow parasols, crisp coloured beach towels and little flags stay on the sand. Fine detail in surf ripples.
+
+02-24 / row 1984
+
+Sunlit coloured parasols, lunch coolers, and curved beach promenade in lower left.
+
+02-31 / row 2368
+
+Bondi ocean swimming club perched on rock above crashing white surf. Retain precisely the swimming pool corners, all its parallel lane stripes, ladders, and concrete rim, cafe stairs at left.
+
+02-32 / row 2635
+
+Bottom edge of the same sea front pool at very top, steps with light railings to the left, pristine sand below. Match the exact crop.
+
+02-33 / row 2901
+
+Untouched curved sandy beach along the left and little clusters of sandstone at edge, translucent shallows and crisp lace surf.
+
+02-34 / row 3168
+
+Crashing surf washing the rocks below curves of a seawall, seaside walkway, flowers and Norfolk pines.
+
+02-b1 / row 992
+
+Across the centre, a timber wharf with orange lifebelts stretching over the teal harbour from the headland at the left. Fine rich brown boards, structural bolts, weathered posts and thick ropes; sparkling sea spray against rocks above, promenade below. Keep its exact position. No people.
+
+02-b2 / row 2176
+
+Long thin wooden pier with orange and white lifebelts and crisp shadows running left to right over the trees and ocean. Fine detailed planks and bollards. No people. Keep everything exactly in place between the beach and the swimming club.
+
+
+04  Ho Chi Minh City  /  ho-chi-minh.webp  /  1254 x 15048
+----------------------------------------------------------
+
+Ho Chi Minh City, a narrow jade-green canal down the centre between extremely intricate buildings with golden hour sunlight and deep aquamarine shadows. Preserve all riverbanks at exactly the indicated points, sparse floating hyacinths and tiny gold glints in olive green water, keep the boats moored precisely as shown. Do not add cranes, pedestrians or people: these are separately animated.
+
+04-11 / row 0
+
+High technology rounded skyscrapers with inset garden terraces. At right bright turquoise honeycomb facade, glass pedestrian skybridge across the water with clear undisturbed walkway just as shown.
+
+04-12 / row 288
+
+Lower slice of skybridge aligned with uppermost edge then long shadow across emerald river. Gilded towers framing banks and tiny piers.
+
+04-13 / row 576
+
+A clean stretch of jade canal with elongated diagonal shadows and exceptional detail on towers at right and left.
+
+04-14 / row 864
+
+Glass skybridge linking high tech glass towers at identical height, aquamarine glazing, delicate steel ribs, luminous hexagonal facade at right.
+
+04-15 / row 1152
+
+Luxurious terraced riverfront architecture, tiny moored taxis. Bright chartreuse rooftop gardens, vertical golden glass fins.
+
+04-21 / row 1536
+
+Tower construction and one orange lattice crane on left. Preserve exact angle and length of boom. NO cable, hook or load as these are animated. Half-formed digital skyscraper of silver rods with bright blue nodes on right.
+
+04-22 / row 1824
+
+Busy high-rise building site, reinforced concrete floor slabs and sienna safety rails. Preserve the glistening green channel.
+
+04-23 / row 2112
+
+Tall scaffold with blue-white luminous nodes. Tip of an orange crane at bottom left in precise position with no cable or dangling load.
+
+04-24 / row 2400
+
+Matching base of orange tower crane on left extending beyond top of frame, without cable or load. Pontoons and decks, steel columns and futuristic construction work.
+
+04-25 / row 2688
+
+Industrial pontoons and exposed floors, barges moored on green channel, empty water down centre.
+
+04-31 / row 3072
+
+Small French colonial clock house with warm terracotta tiles, pink flowers and elegant ornate stone footbridge with lampposts. Remove any people on bridge, the walkway is clear.
+
+04-32 / row 3360
+
+Arch of stone bridge cropped at top. Blue and yellow wooden market stalls, tile roofs of old Saigon, emerald trees, moored boats and sun reflected on canal.
+
+04-33 / row 3648
+
+Market streets. Piles of fruit, bright awnings, pink flowering trees and coconut palms on both sides above emerald green water and moored market boats.
+
+04-34 / row 3936
+
+Ornate arched stone footbridge with round lamps and no people, between coconut palms, tiled shophouses and pink blooms. Maintain curvature, precise outline and horizontal alignment of the walkway.
+
+04-35 / row 4224
+
+Produce stalls and cream shophouses on both banks of the sunlit green canal, small moored boats and terracotta roofs. Preserve cropped arch at top.
+
+04-b1 / row 1344
+
+An elevated concrete bridge with bright teal running lights straight across the centre between the two halves of the urban scene. Steel crash barriers, tiny maintenance panels, weathered road surface and white dashed road markings. Keep the open roadway empty. Match the top of the crane with NO hook or load.
+
+04-b2 / row 2880
+
+Continuous orange truss construction gantry across centre with dense geometric beams, winch assembly and blue gear wheels. No lettering, no pedestrians. Green river, scaffold and clock tower emerging below.
+
+
+05  Kuala Lumpur  /  kuala-lumpur.webp  /  1254 x 15675
+-------------------------------------------------------
+
+Kuala Lumpur's spectacular elevated Formula Infinity street circuit at sunset. Reproduce every twist and width of this broad dark plum asphalt racetrack very precisely, with a continuous hot pink luminous guardrail on the left and continuous cyan-white rail on right, intermittent slim central divider strokes as shown, golden glass towers, rich violet shadows. Do not swap colours. Clear raceway with no cars, no pedestrians, no new logos, banners or lettering. Keep bright points exactly on the floodlight fixtures.
+
+05-11 / row 0
+
+Finish line assembly with dark rectangular dot matrix sign with the ONLY symbol, a single large perfect white horizontal infinity loop, as shown. Keep the precise dimensions and position of the matrix! Chrome trusses, stadium floodlights and checkered line below, warm buildings, pale tensile canopies.
+
+05-12 / row 304
+
+Match curve from checkered line cropped at top into section flanked by grandstands with hundreds of tiny spectators under broad white sun sails, banners are abstract colour only.
+
+05-13 / row 608
+
+Broad left-hand bend between palm trees, steel guardrails, cyan and pink neon, dense grandstand seats, dramatically lit canopies and amber glass concourses.
+
+05-14 / row 912
+
+Broad rightward sweep between stands, mansion palms and amber facades. White tensile fabric above dark indigo trusses.
+
+05-15 / row 1216
+
+Match the curve towards the left edge at bottom, shiny gold glass terminal at lower right, palm trees, densely packed crowd in the grandstand on left.
+
+05-21 / row 1600
+
+High over the flyovers. The tips of the two ribbed silver skyscrapers rising from the lower corners. Precisely match the top left bend of the track with an unbroken pink rail on the left.
+
+05-22 / row 1904
+
+Silver twin towers enclosing the course on both sides. An elegant narrow enclosed pedestrian skybridge straight across above the track, lit golden windows with two diagonal braces. Match exactly the silhouette of the bridge.
+
+05-23 / row 2208
+
+Base of silver skyscrapers at sides, support braces at very top, foreground racetrack swerving to right over quiet elevated roads between palm trees.
+
+05-24 / row 2512
+
+Dramatic serpentine elevated racetrack crossing looping freeway ramps and lush tropical foliage. Pink LED strip on the left blue on right.
+
+05-25 / row 2816
+
+Right sweep at bases of angular warm glass towers with rooftop AC ducting. Golden highway lights. Bright lit guardrails follow curves precisely.
+
+05-31 / row 3200
+
+From right to left, broad sweeping asphalt bends, palm forest and multiple road loops below the track, a few gold waylights.
+
+05-32 / row 3504
+
+City park: elegant red-tiled pavilion left and tranquil small lake right. Curving amber path lamps. Exact position and number of streetlights. Lush tropical park.
+
+05-33 / row 3808
+
+Round lit fountain to the left. Silvery jets, palms and bougainvillea, pinprick gold path lights.
+
+05-34 / row 4112
+
+Second red-roofed pavilion to left. Palm trees, flowering trees, precise route, artfully designed garden footpaths with amber lamp posts.
+
+05-35 / row 4416
+
+Sunset park blend into the skyscraper district. Broad bend, rooftop AC vents and glowing windows. Carefully follow the sweep of the rails.
+
+05-b1 / row 1408
+
+The vertical race circuit passes below a horizontal steel overpass with inset cyan running lights, pink chevron direction signs and alloy clamps as pictured. Perfectly align the curved road across this horizontal structure, preserve its width. Surrounding golden glass, palms and pale concrete flyovers.
+
+05-b2 / row 3008
+
+Dark riveted steel track crossing over the vertical racetrack. The black bridge spans the width horizontally with glowing magenta chevrons and cyan rail lights. Center of the race circuit through bridge precisely at 67 percent of the image width. Warm towers and looping roads.
+
+
+06  Hong Kong  /  hong-kong.webp  /  1254 x 15048
+-------------------------------------------------
+
+Hong Kong after dark. Jewel-like cyan, ultramarine, electric hot pink and golden amber on deep inky blue shaded volumes. Luminous accents on edges and precise pools of amber light. Meticulous fine pixel art. Keep exact location, scale, shape and even the number of each street lamp, illuminated window, rooftop fixture, ferry or walkway in the map. No people, traffic or new aircraft; all move independently.
+
+06-11 / row 0
+
+Wan Chai skyscraper canyon with golden crosswalk, glazed overhead bridge, midnight indigo straight street, faceted blue-lit skyscraper at right. Empty rooftop helipad with the one painted H at lower left, red warning lights perfectly in position. No helicopter or other markings.
+
+06-12 / row 288
+
+Towers lining an empty straight city street. Continue the EMPTY helipad cropped at the top left with its red edge lights and H symbol, gridded blue and violet window reflections, plane trees and golden lamp posts.
+
+06-13 / row 576
+
+Golden crosswalk, immaculate curb lines, tiny warm street lights and leafy crowns in tight canyon of luminous modern office towers. Straight empty road.
+
+06-14 / row 864
+
+Towers and city street with crop of the open H-marked heliport at right, tiny crimson spotlights. Silver lattice cupola in blue-white outline on the left. Corridor wall and light positions are sacred. Trace the input plan exactly to the pixel. Make a strict faithful restoration retaining the exact geometry of each feature, preserving all lines of the architecture, only improving surface artwork. No reinterpretation of the scene or scaling. Everything in frame is seen directly from above. No cropping. Keep all shades of slate indigo, glass blue and violet exactly as shown. Empty space must stay empty.
+
+06-15 / row 1152
+
+Empty urban Wan Chai road framed by colossal detailed glass facades and cool cobalt and fuchsia highlights, tiny yellow crossing stripes exactly as shown.
+
+06-21 / row 1536
+
+Radiant translucent electric pink koi hologram generator at right, carefully draw its individual scales and thin whiskers. Left rooftops have satellite antennas, fans and amber lit flats. Corridor wall and light positions are sacred. Trace the input plan exactly to the pixel. Make a strict faithful restoration retaining the exact geometry of each feature, preserving all lines of the architecture, only improving surface artwork. No reinterpretation of the scene or scaling. Everything in frame is seen directly from above. No cropping. Keep all shades of slate indigo, glass blue and violet exactly as shown. Empty space must stay empty.
+
+06-22 / row 1824
+
+Match rooftop buildings above a broad, EMPTY flat rooftop courtyard of violet concrete slab paving with slight weathering, drum vents and copper ducts. Upper-right edge has the bottom tip of a pink neon fish. Satellite dish and windows. No furniture.
+
+06-23 / row 2112
+
+Broad empty blue-purple flat concrete rooftop courtyard as shown, room for morning exercises, low contrast cool grey-blue paper-thin weathered seams in the roof slabs. Retain its two square grilles at right. Windows and pipes on neighbouring towers, no people or additions.
+
+06-24 / row 2400
+
+Inner city rooftops in deep violet, comms dishes, air conditioning and warm window sills. Small tip of cyan neon tail at the bottom left.
+
+06-25 / row 2688
+
+Brilliant translucent cyan-blue koi hologram constructed out of very fine neon filaments in front of navy rooftop equipment and mustard apartment windows.
+
+06-31 / row 3072
+
+Victoria Harbour clock tower on upper left, unmarked cream clock face with small dark hour tick marks around rim but NO HANDS; hands are animated separately. Piers and the single jade and ivory ferry in precise position. Dark indigo water with sparse thin horizontal glints of cerulean and magenta forming vertical trails.
+
+06-32 / row 3360
+
+Bottom portion of double decker green ferry, beam reflections in pink and cyan, vast dark navy water with negative space. Follow pier outline and the docked ferry hull very precisely.
+
+06-33 / row 3648
+
+Quayside with streetlights on left, long pier above green and cream ferry, water on right with only very subtle dark horizontal flecks in the negative space. Maintain the same reflection columns and remain as dark as the reference.
+
+06-34 / row 3936
+
+Lower part of classic green and cream ferry and pier lights at top. Dark Victoria Harbour, sparse vertical glowing columns of reflected neon across little horizontal ripple marks. Exact harbour promenade outline.
+
+06-35 / row 4224
+
+Hong Kong pier projecting into the night bay. Detailed green zinc roofs, tiled promenade, apricot light from windows. Delicate blue cyan fuchsia reflections in deep ink water.
+
+06-b1 / row 1344
+
+Dramatic service viaduct with ribbed panels, luminous cyan running lights and hot pink arrow chevrons spanning the frame left to right, across city street above and a small piece of neon pink fish tail plus rooftop air conditioners emerging below it.
+
+06-b2 / row 2880
+
+Strong horizontal rack of steel utility pipes with red valve wheels and periodic dark girders spanning across centre from left to right. Above, tower fans, window lights and the head of the holographic koi. Below, a harbour clock tower emerging with a warm dial, NO CLOCK HANDS, and yellow pier windows and navy dark neon reflections.
+
+
+07  Imabari  /  imabari.png  /  1254 x 16616
+--------------------------------------------
+
+Imabari, Japan. Bright low afternoon sun from top left, deep navy ocean, crisp gold glints, cool heavy self-shadow and vivid international orange industrial plant. This is a near vertical view looking down. Strong physical depth expressed in layered cast shadows, edge wear, bolts, galvanized treadplate, thin pale railings and highlights. Keep hull width and gantry silhouettes exactly. Do not add any people, letters or vehicles.
+
+07-11 / row 0
+
+Spectacular Japanese shiro castle in full three-dimensional detail in the top half: layered dark indigo curved tiled gables with golden shachihoko ornaments, each roof overhang casting a deep crisp cast shadow on the ivory walls, timber beams, arrow loops, stone base meeting clear turquoise moat; sakura, sculpted pines, ramparts and arched stone bridge to the gate. No flat cutout. Orange shipbuilding gantry across lower half, one ship in dry dock extending below the frame. Preserve position of gantry.
+
+07-12 / row 328
+
+Continuing stern of large ship under construction, newly welded plates in blue-grey and oxide primer, orange crane legs and wire-rope hook from the top, deep cast shadow across dock.
+
+07-13 / row 656
+
+Large overhead orange shipyard crane with crane cab at left, yellow hook block, hanging cables and companion smaller block. Exact shape of open hull compartments, hatches and steel plates.
+
+07-14 / row 984
+
+Central oxide-red hull under construction. Broad circular turret ring and two unfinished compartments. Scaffolds along sides with tiny trolleys.
+
+07-15 / row 1312
+
+Ship's prow pointing down the page at a straight line of slipway rails, huge orange Goliath crane straight across, steel wires, hook block and crisp dark shadow.
+
+07-21 / row 1696
+
+Twin hulls under construction. Paired long red oxide steel hulls, walkways, safety yellow handrails, sheet canvas and a strip of sparkling very deep navy water.
+
+07-22 / row 2024
+
+Both unfinished hulls perfectly parallel as in the reference. Void between is navy harbour water. Cross-braced framing with irregular repairs, thin handrail walkway near top.
+
+07-23 / row 2352
+
+Exact symmetrical plan with rusty red-orange steel frame ribs of twin ship hulls being built beside navy harbour, middle walkway with thin railings, white drop cloth tucked against left.
+
+07-24 / row 2680
+
+Continue twin rust red ship hulls and central navy harbour water. Two yellow and grey footbridges, outlines as shown.
+
+07-25 / row 3008
+
+Dramatic matching red oxide ship bows pointed toward the bottom, yellow railings on floating dock gate structures, petrol blue water.
+
+07-31 / row 3392
+
+Shipyard warehouses and bright pink cherry tree blossoms by quay along LEFT side exactly as shown, a single moored green tug with taut mooring lines, rich ultramarine water and tip of orange crane below.
+
+07-32 / row 3720
+
+Golden orange lattice boom of dock crane with deep shadow falling in the port water on right. Galvanized warehouse roofs and sakura on the left.
+
+07-33 / row 4048
+
+Moored green tugboat, prone spare steel deck modules, blue zinc warehouse, harbour ocean with small flicks of sun, orange crane tip in lower right.
+
+07-34 / row 4376
+
+Orange crane and steel cables over blue water casting distinct shadows. Corrugated metal siding, weathered concrete quay, scattered small equipment.
+
+07-35 / row 4704
+
+Cherry and pine crowns by a blue steel industrial warehouse, stacked rusty beams, bollards, yellow mooring ropes and one white and green tug tied alongside the dark blue quay.
+
+07-b1 / row 1504
+
+Large riveted orange overhead truss crane with diagonal members and a cable drum trolley spanning the entire width of the dry docks east to west. Single ship bow pointing down at top, twin hulls visible at bottom.
+
+07-b2 / row 3200
+
+Strong orange lattice girder across the foreground with a steel hoist wheel between beams, over the tips of twin ship bows at the top of the image and cherry blossom, small ocean tug and navy water beneath.
+
+
+08  Vladivostok  /  vladivostok.webp  /  1254 x 16145
+-----------------------------------------------------
+
+Autumn in Vladivostok's ship-to-rail container terminal. Harsh sunlight from top left. Deep midnight blue, red oxide, marigold equipment, light grey weathered concrete, warm autumn trees and blackened steel. Precision rail gauges and cool metallic highlights, gritty shadows. Maintain ALL exact positions and crop shapes for overlaying the moving trains, port robots and cranes. Wide clear paths are essential. No new cars, trains, rail vehicles, robots, containers on roads or people. Keep only the existing parked wagons.
+
+08-11 / row 0
+
+Top view of rail junctions and points. Keep EXACT geometry and number of those tracks, clear the moving track as shown, steel pipeline gantry across middle, rust red stationary freight cars on the siding and a few precisely rendered freight pallets.
+
+08-12 / row 316
+
+Single ochre yellow straddle carrier with hardware and empty spreader in the same position, oil marks in concrete yard, rail switch curving to the right, still hoppers on outside siding.
+
+08-13 / row 632
+
+Empty open marshalling apron with rust and patch repairs beside straight tracks on right. Vertical siding with parked red and blue freight wagons at extreme right.
+
+08-14 / row 948
+
+Ochre yellow rubber tyre port gantry with operator cabin and empty spreader as shown, correct tracks on the right, curved turnouts, empty hardstanding beneath. Preserve the stationary freight wagons.
+
+08-15 / row 1264
+
+Railway crossover and overhead insulated pipe rack in green frame. Straight rails beneath the gantry and small stacks and trees along the sides. Exactly follow railhead paths and switches. Parked hoppers as shown only.
+
+08-21 / row 1648
+
+Shipping container corridor. Roof ribs, corner castings, panel wear on precisely stacked sea containers, shadows from banks. Floodlight mast at left. Exact straight truck lane with yellow dashed lines down centre and crossing towards top.
+
+08-22 / row 1964
+
+Freight handling corridor between banks of faded containers; crate stack. Preserve the narrow open central lane, yellow lane markings and hatched intersection at midpoint.
+
+08-23 / row 2280
+
+Wide loading aisle with narrow dashed yellow lines. Ribbed heavy steel shipping boxes stacked on both sides and tall lighting mast at the lower left.
+
+08-24 / row 2596
+
+Intersection with hazard hatching, worn yellow lane markings on dark asphalt, timber pallets, steel shipping crates in Prussian blue, red, ochre and ivory. Keep the middle clear.
+
+08-25 / row 2912
+
+Tall lighting mast, freight shadows, stacked containers in blue, white and red, straight open loading aisle. Precisely align the two straight vertical dashed lines.
+
+08-31 / row 3296
+
+Quayside crane in red and white with diagonal steel cables and yellow railings over deep blue water, decks of moored ship at bottom. Do not hang anything below the crane's boom, no vertical cables or payload.
+
+08-32 / row 3612
+
+Prow superstructure and orderly rows of red and blue cargo containers on moored ship's deck. Parallel rail crane lanes and harbour apron to right, drum spill, patchy asphalt and yellow markings.
+
+08-33 / row 3928
+
+Detailed bow of moored containership with thick mooring ropes trailing to quay bollards. Windlass, anchors and deck fittings. Navy water and working quay with warehouse alongside.
+
+08-34 / row 4244
+
+Large red and ivory loading crane on quay railway against dark rippled water. Thin top diagonal bracing wires; keep the area below jib empty of loads and vertical cables. No hanging equipment or hooks as it moves separately.
+
+08-35 / row 4560
+
+Natural wave patterns and reflected sun on deep navy sea top-down, weathered bollards, crane rails, blue corrugated roof corner, autumn trees below.
+
+08-b1 / row 1456
+
+Industrial orange steel truss gantry with interlocking braces, hauling gear and cables crossing full width horizontally. Preserve exact parallel rail pair and flanged switches above, marshalling lane below.
+
+08-b2 / row 3104
+
+Heavy road bridge running left to right just as in guide. Weathered concrete, expansion joints, steel rails and small yellow-black safety chevrons. Maintain precisely the empty lane between container stacks above and the mast tip and cables of a striped port crane below.
+
+
+09  Bering Strait Dam  /  bering.webp  /  1254 x 15832
+------------------------------------------------------
+
+Bering Strait Dam. Cold north daylight with harsh sun, rich slate indigo contact shadows, white snow, glacier ice with turquoise rim in deep midnight blue water, crisp little silver wavelets, aged concrete with salt tracks, bright orange marine equipment, painted yellow handrails. The precise positions of buoys, dams, lamps, antennae, utility lines, platforms and shoreline are vital for animation overlays. Do not add any new structures, vessels, flags, people or vehicles.
+
+09-11 / row 0
+
+Empty north-south highway at left, massive dam blocks, exactly aligned small tangerine crane and black and yellow hook, ice floes in deep arctic ocean.
+
+09-12 / row 308
+
+Ribbed turbine housing with steel pipes and access gantry beside the empty road deck. Ice trail on right with bluish undersides and white highlights.
+
+09-13 / row 616
+
+Twin circular generator housings beside the uninterrupted service road, expansion plates, ducting and sunlit flat ice.
+
+09-14 / row 924
+
+Crane over concrete sea-wall bastion and turbine pipes on the icy coast next to the roadway. Preserve all alignments.
+
+09-15 / row 1232
+
+A snowy rooftop control station with a pair of radio masts, tiny warm windows above deep blue channel and snow-covered maintenance road on left.
+
+09-21 / row 1616
+
+Curved titanic concrete dam wall framed by snowbound mountains with precise crack lines and streaks between buttresses. Small control houses. Preserve the geometry and curvature of each chute and rust-orange sluice gate for whitewater rushing out along bottom.
+
+09-22 / row 1924
+
+Foaming high pressure torrents crashing out from four spillway gates cropped at top, frigid blue and white aerated water disperses into dark sea. Keep concrete fingers and their shadows exactly in original positions.
+
+09-23 / row 2232
+
+Pure ocean: continuous rough deep midnight blue and petrol blue water. Preserve large dark space with fine small broken diagonals of silver whitecaps scattered sparingly across the surface as in layout. No boats or ice.
+
+09-24 / row 2540
+
+Dark blue water at top. Pressure of water against curved dam forming magnificent white jets. Keep gates, buttresses, control hut and their shadows exactly in original positions and proportions. The flags are animated separately.
+
+09-25 / row 2848
+
+Curving wall and buttresses of the massive hydroelectric dam, high cliffs in the lower left with drifts of snow in crevices. Steel ladders. Winter shadows.
+
+09-31 / row 3232
+
+Exact shapes of arctic service platform upper right, ice to left. A steel trellis radio pylon, narrow parallel utility lines in a sweep, orange suspension trestle and one orange buoy on left with pale light fitting. Keep all points precisely registered.
+
+09-32 / row 3540
+
+Small orange substation on concrete stilts, three taut insulated utility cables with trestles and leaning supports at their exact coordinates. One orange buoy to right with a bright white cap precisely in place. Surface wavelets. Critically, the orange pylon at the top right is situated with its vertical right support centred at exactly 60.7 percent from left, its base at exactly 11 percent down from top. The three smooth continuous cables enter the top edge between 51 percent and 57 percent from left, then sweep left to the orange pylon whose lights are at 32.5 percent and 40.4 percent of width at 27 percent down from the top. Preserve the exact curvature of the three cable lines; do not move any part of the electrical network. Keep the shapes and scale exactly as drawn in all corners.
+
+09-33 / row 3848
+
+Single orange and white light buoy right of centre. Taut overhead black cables with steel highlights between two trestles on left, whipping whitecaps cresting on deep navy Ocean. Preserve the line curvature.
+
+09-34 / row 4156
+
+Three heavy electrical cables on orange steel pylons following the curve in the image, keep all support structures, antenna tips and the three separate cables exactly in position. Turquoise-edged floes crowd left margin. IMPORTANT. Preserve composition as a map. No zoom or recentering. Orange crossbeam with red warning light caps situated at exactly 37% and 47% from left and 33% down from top. The very top of the orange radio mast at bottom is 44% from the left and 79% down from the top. At the top edge the three separate parallel cables enter from exactly 22% to 27% of image width. The cables are three parallel smooth continuous black curves. No cutting or jumping between them.
+
+09-35 / row 4464
+
+Large braced concrete service platform with lattice transmission pylon, small antennae, tanks, and golden safety rails on upper left, water licking the concrete legs, thick ice floes at bottom.
+
+09-b1 / row 1424
+
+Strong rack of three horizontal galvanized steel mains bridging the centre precisely as shown, industrial red valve wheels, dark brackets and expansion joints. Concrete and dark slate control building above, snow-covered crags and curving dam wall below. Keep the cold atmosphere.
+
+09-b2 / row 3040
+
+Narrow horizontal road viaduct across the full picture, steel crash barriers and safety paint, marked asphalt, meet the buttress of the snow-covered dam above, iceberg and communications platform below.
+
+
+10  Charriot Harbor  /  charriot.webp  /  1254 x 14735
+------------------------------------------------------
+
+Charriot Harbor in arctic Alaska. Jewel-like cold clear light, rich deep petrol navy ocean in shadow, small glints of icy turquoise, crisp snowy highlights and long blue-violet shadows, reddish brown rock, deep burgundy rusted marine steel, galvanized catwalks. Very intricate details, tiny cracks, pinpricks of yellow light. Do not add any people, traffic, ships, structures or overlays. All the boats and crane parts which move use separate layers. Keep the position, angle and length of EACH existing red crane especially its tip absolutely exact. No hanging hooks, cables below the jib, or cargo to any crane.
+
+10-11 / row 0
+
+Harbour crane with red upper lifting arm on a curved concrete quay, steel tanks and pipes, black funnel cap of big freighter below. Open air below the red crane tip.
+
+10-12 / row 280
+
+Pale ivory ship bridge of ore freighter, rectangle of iron-red deck hatch below. Crane on quay at right, clear air and empty gap under its raised jib for animation. Use the attached frame as a strict line drawing. Critical horizontal anchors: the ship's bright bridge spans from 16 to 56 percent of image width and is centred at 36 percent. The left edge of the ship at the bottom is 17 percent from the left and the ship's right edge is at 58 percent. The crane cabin on the right is partly cropped to the right. Match these positions to a tolerance of 1 percent. Trace the sharp outer perimeter, with all four edges exactly where they are.
+
+10-13 / row 560
+
+Red freighter with flat red iron ore hatch doors, quayside and angle of articulated red crane arm projecting from right. Leave water below tip clear.
+
+10-14 / row 840
+
+Prow of moored ore carrier with weathered red painted hull, steel capstan and mooring line at top left. Lower portion shows the top joint and short arm from the fourth crane. No hooks as these move separately.
+
+10-15 / row 1120
+
+Ensure crane tip is attached to folded crane at very top as shown. Red striped white storage tanks on harbour side, pipe systems and snow-covered ridge beneath.
+
+10-21 / row 1504
+
+Upper inlet into giant round excavated basin. Blockhouses, little silver tanks, thick steel pipes, intake weirs and yellow railings set into snowy brown rocks beside narrow dark water.
+
+10-22 / row 1784
+
+Preserve the curve of the towering basin dam with gate at the top, tiny golden inset windows and fractured floes right beside walls, large space of dark subtly rippled navy water.
+
+10-23 / row 2064
+
+All open dark sea except for lower rim of immense circular concrete walled basin at bottom and floes around rim exactly as shown. Preserve uncluttered very deep blue negative space of water, subtle arcs of blue ripples, atmospheric pool of darkness at centre.
+
+10-24 / row 2344
+
+Southern curved industrial wall of giant circular concrete basin with snowy crags and small dark lock channel at centre. Steel gate and golden recessed lights.
+
+10-25 / row 2624
+
+Ice at the narrowest entrance of the deep navy tidal channel between precise paired concrete pump stations with exposed red pipes. Jagged snowy rock on either side.
+
+10-31 / row 3008
+
+Fjord with white-blue pack ice, snow on brown cliffs, detailed geodesic radar dome and small striped red and white lighthouse. Match all lights & supports.
+
+10-32 / row 3288
+
+Arctic channel with dark rippling water, snow-dusted jagged cliffs, curving revetment and concrete tetrapods under cropped base of lighthouse at top, ice floes lower left.
+
+10-33 / row 3568
+
+Broad water in centre between rugged cliffs with snow, concrete tetrapod breakwater and service road on the left. Detailed small ice plates around the edge.
+
+10-34 / row 3848
+
+Curving shore road atop concrete seawall at right, warm amber rock draped in snow, small marine control bunker. Little red and white lighthouse to left with tiny signal lamps.
+
+10-35 / row 4128
+
+Detailed turquoise-sided ice floes upper left, rugged reddish brown rock with fresh snow and a winding concrete sea wall on the right. No central structures.
+
+10-b1 / row 1312
+
+Riveted burnt-orange hoist truss across the centre above snow-crusted crags. Maintenance winch drum and beams with weathering as shown. Red striped tank at top, tidal intake underneath.
+
+10-b2 / row 2816
+
+Three horizontal pressure pipes of galvanized steel with red valve wheels on a thick dark steel frame exactly across the centre of the snowy marine channel. Preserve the curve of the rocks, the partially visible geodesic dome at lower left and ice floes below.
+
+
+11  Iqaluit Autonomous Zone  /  iqaluit.webp  /  1254 x 15048
+-------------------------------------------------------------
+
+Iqaluit in Nunavut, Canadian Arctic. Clear winter light catching the edges of bright fresh snow, cobalt-violet shadows on basalt rock and white pack ice, deep peacock blue seawater, little amber and orange windows, vivid painted timber and weathered galvanized metal. Precisely align every streetlamp, beacon, painted mural motif and building. Preserve the decorative painted imagery. No new people, aircraft, cars, ships or animals.
+
+11-11 / row 0
+
+Radar installation with geodesic white sphere, black braced antenna masts, angular satellite dish, service bunker roof and medical rescue hangar with a white plus marking inside a red rectangular roof panel, open dark entrance lit by amber light. Keep the rescue marker exactly. Sharp snow-covered ridges.
+
+11-12 / row 288
+
+Apron immediately below medical hangar, complete round landing marker at left with four amber inset lights in their exact position. Snow berms surround the base. Preserve the empty pavement.
+
+11-13 / row 576
+
+Concrete apron and a circular landing marker on right, bright inset amber lamps as shown. Blue reflections in little meltwater patches and snowbanks.
+
+11-14 / row 864
+
+Landing pad at bottom left edge of the apron, warm amber marker lamps and snow surrounded by service huts. Exact curb geometry and streetlamps.
+
+11-15 / row 1152
+
+A pair of wonderful vividly hand-painted rolling doors in the white and red hangar. Preserve every wave, the leaping cyan whale, the flowing orange sun and three white peaks on their dark blue panels. Antennas, solar roof panels and snow. Winding access road below.
+
+11-21 / row 1536
+
+Fine powder snow lining narrow curving road, single white autonomous shuttle bus at crosswalk, precise solar-panel roofs of teal, ochre and red houses. Preserve placement of road lights.
+
+11-22 / row 1824
+
+Dark wet asphalt S-bend with slush and melt puddles. Coloured wooden buildings on piers, railings, steps and blue solar photovoltaic panels. Crucial to reproduce street lamps precisely.
+
+11-23 / row 2112
+
+Slush, irregular asphalt repairs and icy blue puddles. Intersection of narrow snowy lanes between stilt houses, stairs, and precise amber lanterns.
+
+11-24 / row 2400
+
+Zebra crossing in the winding road, a small existing white shuttle bus at the bottom edge. Painted wooden houses, row of amber lamps and snowdrifts.
+
+11-25 / row 2688
+
+Continuation of icy road, a single shuttle bus cropped at very top. Street lights, cyan red cottages and slate photovoltaic cells.
+
+11-31 / row 3072
+
+Northern seaside cabin in warm red paint on stilts with snowy roof, lamp and short timber pier. Small white trawler with red keel in a rich teal inlet. Ice floes. Maintain water, roof and light positions.
+
+11-32 / row 3360
+
+Pale blue sheet of sea ice and edges of darker teal water with partly moored boat at very top. Turquoise clapboard cabin on a pier, rounded waterfront civic building partially visible at bottom with a beautifully drawn mural of sunset, mountains, whale and curling waves in cyan and orange.
+
+11-33 / row 3648
+
+Broad open area of blue-grey translucent snow-streaked sea ice. Colourful civic hall cropped at the very top with orange and turquoise whale mural, elevated walkway and stairs. Jetty and amber lamp on left, ochre seaside hut below.
+
+11-34 / row 3936
+
+Empty sea ice patterned with reflections, small jigsaw floes, ochre waterfront cabin cropped on top, timber jib emerging at bottom. No added items in open space.
+
+11-35 / row 4224
+
+Snow covered red wooden house over a timber pier, hand operated dock crane and lobster pots, deep teal bay scattered with detailed ice floes of different thickness.
+
+11-b1 / row 1344
+
+Elevated road running perfectly straight from left to right in the centre as shown. Steel guardrail, striped expansion joints, pale snow melt on concrete, white broken line. Small parts of vivid muralled garage above and rooftops with solar panels below. Keep curve of road cut precisely.
+
+11-b2 / row 2880
+
+Broad exposed steel utility pipes on dark metal brackets running across centre between snowy street at top, rugged winter rocks, coloured stilt house and pack ice below. Keep valves and rows of bolts.
+
+11-cc / row 3500
+
+Centre the EXACT building as indicated. This exceptional modern curved civic hall on a timber pier with welcoming amber-lit glass under a vivid panoramic flowing mural is the focal point. Paint the continuous ribbon of the mural as a real artwork: a great smooth stylized turquoise whale with a pale belly, surrounded by rolling cyan curling waves, glowing orange ribbons of the sunset sun and a pair of mountain peaks. Dark indigo backing. Thin line of red at the rim and electric blue details. Preserve its contour meticulously. No text or typography. A geodesic dome, air conditioners and skylights on top. The curved glazed facade, steel pilings, stairs and plank deck are very detailed with real contact shadows anchoring the structure over shaded sea ice. Remove any vertical cut edges and seams around building. The top left house stairs, the surrounding rippling ice and the lamp head are exactly where they were on the reference.
+
+
+12  Daneborg Datacentre City  /  daneborg.png  /  1254 x 16459
+--------------------------------------------------------------
+
+Daneborg in Greenland, datacentre city during polar blue hour. Pale periwinkle snowcut paths, icy blue highlights on sharp snow cliffs, deep indigo shadows, cold anthracite steel machinery, delicate cyan edge lights and golden lamp pools. Follow all positions and proportions EXACTLY with no perspective change: every light, fan and window is animated separately and must sit precisely in its original location. Tiny pinprick red and amber signal lights. No vehicles, figures or legible text.
+
+12-11 / row 0
+
+Immense white parabolic communications antenna in fine struts and carefully shaded radial panels, aiming upper left; red lattice towers with blinking light fixtures, geometric radome, bases with small golden windows. Respect the exact outline and curves.
+
+12-12 / row 324
+
+Two red lattice communications towers and the distant geodesic dome, a little transformer compound to right, snow and occasional amber path lighting. A blue hour halo over snow.
+
+12-13 / row 648
+
+Fenced substations with copper windings and porcelain insulators, radio masts and snow path, bright red and gold points exactly in position.
+
+12-14 / row 972
+
+Large satellite dish on a dark cylindrical pedestal cradled in snowy rock, transformers upper left, little crimson communications tower to left. Tiny navigation and path lights.
+
+12-15 / row 1296
+
+Glowing amber light pools, a scarlet radio tower and an angular geodesic listening station, white fields, receiver base above. Match snow and roofs.
+
+12-21 / row 1680
+
+Modern server building roofs framing a powdery blue service lane with a glazed skybridge illuminated turquoise. Narrow ducts and tiny access doors. The condenser fans are animated separately: place all the individual dark circular fan wells exactly where drawn, keep their number, grid spacing and diameter exact, with steel outer rings and very subdued inner blades. Keep vapour soft, faint and short in the same direction; moving steam will be overlaid. Do not cover fans or windows with vapour.
+
+12-22 / row 2004
+
+Rows of three twin fan wells, machinery on dark blue roofs and winter street. Warm occupied rooms under steel eaves, exact same lamp positions. The condenser fans are animated separately: place all the individual dark circular fan wells exactly where drawn, keep their number, grid spacing and diameter exact, with steel outer rings and very subdued inner blades. Keep vapour soft, faint and short in the same direction; moving steam will be overlaid. Do not cover fans or windows with vapour.
+
+12-23 / row 2328
+
+Central lane through nocturnal server halls. Discreet snow drifts. Inner detailing on cold cyan skywalk and slim rack pipes, warm office windows. The condenser fans are animated separately: place all the individual dark circular fan wells exactly where drawn, keep their number, grid spacing and diameter exact, with steel outer rings and very subdued inner blades. Keep vapour soft, faint and short in the same direction; moving steam will be overlaid. Do not cover fans or windows with vapour.
+
+12-24 / row 2652
+
+Shallow snow in the service courtyard. Smoked glass walls, lit cyan skybridge, individual pipes and snow-crusted roof vents. The condenser fans are animated separately: place all the individual dark circular fan wells exactly where drawn, keep their number, grid spacing and diameter exact, with steel outer rings and very subdued inner blades. Keep vapour soft, faint and short in the same direction; moving steam will be overlaid. Do not cover fans or windows with vapour.
+
+12-25 / row 2976
+
+Two cyan skywalks between server halls. Neat complex arrays, antennae, and honeyed window lights. The condenser fans are animated separately: place all the individual dark circular fan wells exactly where drawn, keep their number, grid spacing and diameter exact, with steel outer rings and very subdued inner blades. Keep vapour soft, faint and short in the same direction; moving steam will be overlaid. Do not cover fans or windows with vapour.
+
+12-31 / row 3360
+
+Dark lit rectangular tunnel mouth in jagged high arctic cliffs, a pair of polished pipes emerge on right and power lines sweep past lattice pylons tipped by warning lights. Preserve each cable curve.
+
+12-32 / row 3684
+
+Wide snow path through cliffs, power pylon on left above the fjord with bright red warning light; thick power cables draped exactly as shown. Pair of insulated steel pipes right. No extra cables.
+
+12-33 / row 4008
+
+Service road in untouched drifts, elevated twin coolant pipes into a concrete pumphouse on the right, pylon and overhead wires at bottom left. Arctic turquoise water with ice blocks.
+
+12-34 / row 4332
+
+Two braced steel utility pylons, cables, red light fittings, steel district heating pipes on dark rock at right, cold fjord on left. Every cable must follow the guide perfectly.
+
+12-35 / row 4656
+
+Intake jetty into a pristine dark teal fjord with minimal ice, surrounded by angular snowy mountains. Twin pipes in steel lagging above. Precisely placed amber lamps and no additions.
+
+12-b1 / row 1488
+
+Steel overhead transit viaduct with cold blue running lights and magenta chevrons crossing straight across the middle between snowy radio complex and rooftops. The condenser fans are animated separately: place all the individual dark circular fan wells exactly where drawn, keep their number, grid spacing and diameter exact, with steel outer rings and very subdued inner blades. Keep vapour soft, faint and short in the same direction; moving steam will be overlaid. Do not cover fans or windows with vapour.
+
+12-b2 / row 3168
+
+Three horizontal insulated pipes with valve wheels across the entire picture as shown. Service tunnel in the snow below and blue-lit server hall above. The condenser fans are animated separately: place all the individual dark circular fan wells exactly where drawn, keep their number, grid spacing and diameter exact, with steel outer rings and very subdued inner blades. Keep vapour soft, faint and short in the same direction; moving steam will be overlaid. Do not cover fans or windows with vapour.
+
+
+13  Bárðarbunga  /  bardarbunga.png  /  1254 x 17556
+----------------------------------------------------
+
+Bárðarbunga glacier and volcanic caldera, Iceland. A climactic vertical shooting game stage. Intense geological textures. Preserve every fissure and exact vent position, including the direction of restrained billows of grey steam and ash. True top-down orientation. No extra structures, ships, planes, figures, symbols, markings or logos.
+
+13-11 / row 0
+
+This is part of ONE immense, original heavy airborne carrier. Exact alignment of each light, each turbine, panel seam, hazard marking and outer edge, mirrored sides and dead straight lines, preserved precisely. Charcoal gunmetal and cool smoked alloy finish with minute hydraulic and recessed mechanical details. All deck surfaces are matte with very precisely weathered ochre painted lines. Keep deck clear of aircraft or vehicles. Huge bridge island of an original flying carrier centred at top, with glowing vertical crimson louvres on its superstructure. Two enormous circular lift turbines on the left and right emit a plume from the same points as the guide. Empty flight deck continues off bottom. Shaded volcanic background.
+
+13-12 / row 352
+
+This is part of ONE immense, original heavy airborne carrier. Exact alignment of each light, each turbine, panel seam, hazard marking and outer edge, mirrored sides and dead straight lines, preserved precisely. Charcoal gunmetal and cool smoked alloy finish with minute hydraulic and recessed mechanical details. All deck surfaces are matte with very precisely weathered ochre painted lines. Keep deck clear of aircraft or vehicles. This is the long mid section of the flight deck. Every small detail on the industrial dark slab of runway, unbroken amber central stripe, crisp painted sidelines, red approach lights and precise incandescent grille openings inside the side armour, paired lift turbines cropped on lower corners.
+
+13-13 / row 704
+
+This is part of ONE immense, original heavy airborne carrier. Exact alignment of each light, each turbine, panel seam, hazard marking and outer edge, mirrored sides and dead straight lines, preserved precisely. Charcoal gunmetal and cool smoked alloy finish with minute hydraulic and recessed mechanical details. All deck surfaces are matte with very precisely weathered ochre painted lines. Keep deck clear of aircraft or vehicles. Only lower end of warship cropped exactly as shown at very top; do not move it farther into frame. Amber perimeter striping, two lift fans and a central red furnace light. Deep cast shadow over volcanic caldera. Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast.
+
+13-14 / row 1056
+
+Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast. Brightest lava lake with small black islands, molten stream dropping through steep canyon, knots of volcanic vapour. Preserve exact shape and position of each plume and hot channel.
+
+13-15 / row 1408
+
+Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast. Immense bright swirling hot whirlpool in the top half, red hot lava cascade at top edge, volcanic crust patches below and ranks of steep shiny vertical basalt cliffs. Several channels meet at rim.
+
+13-21 / row 1792
+
+Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast. Narrow sinuous lava flow dividing through dramatic islands of rock. Side glow under the individual basalt column cliffs. Preserve smoke near centre and outer edges.
+
+13-22 / row 2144
+
+Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast. Dry island between two hot branching streams, a smoking vent on the upper right, a plume drifts gently up-right. The middle is dark and empty.
+
+13-23 / row 2496
+
+Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast. Broad dark expanse of cracked pahoehoe crust across the centre with a few embers, bright river on the right. Extensive negative space.
+
+13-24 / row 2848
+
+Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast. Golden lava rapids coming together flowing from right to left. Preserve the little smoking vent at left. Isolated tall columns like sentinels.
+
+13-25 / row 3200
+
+Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast. Forking streams of lava swirl around exquisite black boulders and basalt columns. Volcanic steam vents lower left and upper right.
+
+13-31 / row 3584
+
+Glacier fractured by blue seracs into a frozen valley as warm orange lava appears through the pores of a hexagonal basalt cliff at the right. Blue and milky white ice with streaks of volcanic ash and a steam vent on the left.
+
+13-32 / row 3936
+
+Broad blue glacier curved with veins, slate-grey gritty ash below and steep crevasse on left. Need precise tiny gas vent emitting a little steam in the upper left portion, orange-hot cracks through the black rock.
+
+13-33 / row 4288
+
+Jagged turquoise and pale sapphire crevasses in arctic glacier, shelves of wind-blown snow, black volcanic grit on the white surface. Bubbling fumarole and lava slit near bottom left.
+
+13-34 / row 4640
+
+Crimson vein within a rock vent bottom right, white atmospheric plume blowing towards top right. Crevasses in pale vivid blue glacier and black streaks of ash on snow.
+
+13-35 / row 4992
+
+Massive seracs on edges of crossing glaciers, hairline crevasses, cyan blue cliffs catching white light and black volcanic grain bed, small hot cracks in basalt columns at right lower corner.
+
+13-b1 / row 1600
+
+This layout includes a visibly artificial flat strip across the centre. Replace that WHOLE strip and its repeating red cracks with a natural irregular bridge of three-dimensional weathered volcanic basalt pillars partly separated by hot red fissures and pockets of embers fading to grey smoke. No repeated tile band at all, no visible joins, connect the geology north to south. Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast.
+
+13-b2 / row 3392
+
+Show the dramatic natural transition at the rim of a volcano where deep blue jagged glacial ice and slow-flowing orange lava meet. Completely replace the visible repeated dark strip across the centre of the guide with an IRREGULAR ridge of towering interlocking basalt columns receding into shadows with mist at their bases, a fringe of steam between glowing rock and blue ice below. No artificial horizontal line or repeating band. Use carefully drawn, nearly hexagonal basalt columns, sharp polygonal chips, extremely dark warm grey and purple ridges reflecting a red glow at their base. Lava is long tongues of incandescent gold shading to molten orange, vermilion, garnet and black raft crust, whorls of fine glowing veins, spectacular contrast.

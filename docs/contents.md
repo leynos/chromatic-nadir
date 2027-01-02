@@ -5,6 +5,8 @@ documentation set.
 
 ## Project guides
 
+- [Stage maps](stage-maps.md) links to the flights, comparisons, and source
+  artwork and explains how to edit the layers.
 - [User guide](users-guide.md) explains how to use the generated project and
   its public build and test commands.
 - [Developer guide](developers-guide.md) explains the local workflow and

@@ -1,0 +1,11 @@
+material stone
+tile 4
+depth 0.3
+a = stones 22 0.88 2
+b = noise 16 5 0.55
+v = ramp b #3d1f1e #7a3221 #b4532b #e28746
+lightness = light a 0.8
+rocks = vary v lightness 0.2 1.25
+col = over #3e2523 rocks a.mask
+albedo col
+height a

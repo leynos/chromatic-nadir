@@ -1,0 +1,10 @@
+material stone
+tile 8
+depth 0.12
+a = noise 5 5 0.52
+b = noise 3 4 0.62
+c = noise 4 4 0.55
+w = warp a b c 0.12
+col = ramp w #000000 #353535 #707070 #e2e2e2 #ffffff
+albedo col
+height w

@@ -1,4 +1,11 @@
 target/
+node_modules/
+
+# Keep the art inbox local. Only explicitly selected production inputs ship.
+/reference/
+
+# The private Summer Edition screener predates the target/trailer build.
+/docs/chromatic-nadir.mp4
 **/*.rs.bk
 __pycache__/
 *.pyc

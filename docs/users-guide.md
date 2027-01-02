@@ -3,6 +3,64 @@
 This guide explains how to use the generated project after rendering it from
 the template.
 
+## Explore the stages
+
+Run the following command from the repository on a desktop with a graphics
+adapter supported by `pixels`. On Linux the viewer needs a native Wayland
+session. An X11 display alone cannot run it.
+
+```sh
+cargo run --release --bin map-viewer
+```
+
+The 480 × 640 camera starts over the New Zealand farms. Scenery moves even
+while the camera is stationary. The window title identifies the current stage.
+Under WSLg the viewer opens without a title bar. Drag the playfield with the
+left mouse button to move the window.
+
+- Press Space to start or stop automatic scrolling.
+- Press A to freeze or resume the scenery independently.
+- Use the arrow keys to pan in 16-pixel steps.
+- Press Home to return south or End to jump to the north end.
+- Press Page Down or Page Up to cycle through the 13 stages.
+- Press Escape to close the viewer.
+
+To inspect the timing board, press Page Down four times from the farms, then
+End. The board and spotlights keep running while the camera is still. Press A
+to freeze the entire scene, including the lights and water. Pan with the arrow
+keys to inspect individual tiles, then press A again to resume.
+
+For the [Pilbara railway](pilbara-flight.mp4), press Page Down twice from the
+farms, then Space. Pan left to see the windpump turn and the rock pool below
+the viaduct. Press End to jump to the open pit. Pan south to see the train
+enter the loading shed.
+
+For Victoria Harbour, press Page Down five times from the farms. Follow the
+reflections north past the pier clock to the rooftop tai chi class. Pan left to
+see the condenser fans turning on the roofs either side of the class.
+
+In Ho Chi Minh City (04), stop scrolling at a glass walkway. The launch passes
+below the pedestrians, with its wake visible right up to the frame. In Imabari
+(07), pan right to follow the launch under the lattice booms. On the next
+flight, watch the two wheeled cranes move beside the freight line.
+
+At the Bering Strait Dam (09), the launch threads between the ice and the
+platform. In `Charriot Harbor` (10), follow the channel past the second
+lighthouse to see the pilot turn back before the ice. Farther north, pan left
+in the round basin to see the trawler crew unloading the catch. In Iqaluit
+(11), the two buses head south and pass a rescue van on the bends.
+
+All 13 stages share one native application. Switching away from a stage and
+back reloads its map and artwork from disk. After a change to the Rust
+renderer, close the viewer and run the launch command again.
+
+The [motion preview](stage-preview.mp4) shows all 13 stages. To follow a single
+route from launch to the finish, pick its number in the
+[flight list](stage-maps.md#flight-order). Select the location in the same row
+to inspect the full-resolution artwork. The
+[comparisons](stage-maps.md#artwork-comparisons) show how the detail reads at
+the viewer's actual size.
+
 ## First Steps After Rendering
 
 Initialize version control and stage the rendered files, then install the
