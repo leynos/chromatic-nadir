@@ -190,7 +190,10 @@ pause, catch-up, and replacement without opening a window.
 
 The map viewer still shows scenery. The film uses scripted choreography. Player
 weapons, enemy damage, phase changes, and multi-enemy stage scheduling remain
-outside the single-emitter simulation.
+outside the single-emitter simulation. The
+[live combat proposal](live-combat-design.md) works through a stage with two
+overlapping escorts and a boss, including a no-fire control and a diagram of
+two successful routes.
 
 ## Check replay agreement
 

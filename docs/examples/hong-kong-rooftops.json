@@ -1,0 +1,61 @@
+{
+  "stageVersion": 1,
+  "stage": "06",
+  "camera": { "launch": 1, "finale": 2, "advance": 2 },
+  "encounters": [
+    {
+      "when": "cross",
+      "trigger": 6,
+      "consume": [6],
+      "actors": [
+        {
+          "pack": "enemies",
+          "pattern": "kite",
+          "lane": 60,
+          "travelScale": 0.25,
+          "entry": 60,
+          "cycles": 1,
+          "exit": 30,
+          "hp": 180,
+          "hurt": [[0, 0, 10]]
+        }
+      ]
+    },
+    {
+      "when": "cross",
+      "trigger": 7,
+      "consume": [7],
+      "actors": [
+        {
+          "pack": "enemies",
+          "pattern": "lantern",
+          "lane": 180,
+          "travelScale": 0.25,
+          "entry": 60,
+          "cycles": 1,
+          "exit": 30,
+          "hp": 180,
+          "hurt": [[0, 0, 10]]
+        }
+      ]
+    },
+    {
+      "when": "settled",
+      "trigger": 2,
+      "consume": [2],
+      "actors": [
+        {
+          "pack": "bosses",
+          "pattern": "moongate",
+          "lane": 120,
+          "travelScale": 1,
+          "entry": 90,
+          "cycles": 2,
+          "exit": 60,
+          "hp": 4200,
+          "hurt": [[0, 0, 40]]
+        }
+      ]
+    }
+  ]
+}

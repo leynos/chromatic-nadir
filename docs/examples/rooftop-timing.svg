@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="600" viewBox="0 0 1160 600"
+  role="img" aria-labelledby="title description">
+  <title id="title">Hong Kong rooftop crossfire, seed zero</title>
+  <desc id="description">Kite fires first. Lantern joins at 3611. There are still
+    32 shots on screen at the end of the second cycle. Moving right to 162 or
+    left to 102 and returning to centre clears the wave. Staying at 120 causes
+    a hit at 3741. All the remaining shots have gone by 4048.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #20284e; font-size: 18px }
+    .name { font-weight: bold; font-size: 20px }
+    .tick { font-size: 16px; font-family: "DejaVu Sans Mono", monospace }
+    .guide { stroke: #ced5da; stroke-dasharray: 4 4 }
+    .label { font-weight: bold; font-size: 15px; letter-spacing: 1.5px }
+  </style>
+  <rect width="1160" height="600" rx="18" fill="#fcfaf3"/>
+  <path fill="#213058" d="M0 76V18Q0 0 18 0H1142Q1160 0 1160 18V76Z"/>
+  <text x="38" y="50" style="fill:white;font-size:32px;font-weight:bold">Rooftop crossfire</text>
+  <text x="1118" y="46" text-anchor="end" class="label" style="fill:#ffd98b">06  /  HONG KONG     +     SEED 0</text>
+  <text class="label" x="38" y="115">TICK</text>
+  <g text-anchor="middle">
+    <text class="tick" x="160.0" y="115">3490</text>
+    <text class="tick" x="256.0" y="115">3550</text>
+    <text class="tick" x="353.6" y="115">3611</text>
+    <text class="tick" x="464.0" y="115">3680</text>
+    <text class="tick" x="582.4" y="115">3754</text>
+    <text class="tick" x="728.0" y="115">3845</text>
+    <text class="tick" x="888.0" y="115">3945</text>
+    <text class="tick" x="1052.8" y="115">4048</text>
+  </g>
+  <rect x="728" y="133" width="324.8" height="161" rx="8" fill="#f7eacf"/>
+  <path class="guide" d="M160.0 124V509 M256.0 124V509 M353.6 124V509 M464.0 124V509 M582.4 124V509 M728.0 124V509 M888.0 124V509 M1052.8 124V509"/>
+  <text class="name" x="38" y="183">Kite</text>
+  <text class="name" x="38" y="239">Lantern</text>
+  <g fill="#d9dfe9">
+    <rect x="160" y="160" width="96" height="32" rx="5"/>
+    <rect x="257.6" y="216" width="96" height="32" rx="5"/>
+  </g>
+  <rect x="256" y="160" width="326.4" height="32" rx="5" fill="#285794"/>
+  <rect x="353.6" y="216" width="374.4" height="32" rx="5" fill="#08776e"/>
+  <g fill="white">
+    <circle cx="296.0" cy="176" r="4.2"/>
+    <circle cx="329.6" cy="176" r="4.2"/>
+    <circle cx="363.2" cy="176" r="4.2"/>
+    <circle cx="380.8" cy="176" r="4.2"/>
+    <circle cx="396.8" cy="176" r="4.2"/>
+    <circle cx="430.4" cy="176" r="4.2"/>
+    <circle cx="452.8" cy="176" r="4.2"/>
+    <circle cx="464.0" cy="176" r="4.2"/>
+    <circle cx="524.8" cy="176" r="4.2"/>
+    <circle cx="387.2" cy="232" r="4.2"/>
+    <circle cx="425.6" cy="232" r="4.2"/>
+    <circle cx="457.6" cy="232" r="4.2"/>
+    <circle cx="489.6" cy="232" r="4.2"/>
+    <circle cx="521.6" cy="232" r="4.2"/>
+    <circle cx="553.6" cy="232" r="4.2"/>
+    <circle cx="585.6" cy="232" r="4.2"/>
+    <circle cx="617.6" cy="232" r="4.2"/>
+    <circle cx="646.4" cy="232" r="4.2"/>
+  </g>
+  <text x="751" y="182" class="name">32 shots still live</text>
+  <text x="751" y="211">Both cycles have ended.</text>
+  <text x="751" y="239">Keep dodging until clear.</text>
+  <rect x="160" y="268" width="22" height="14" rx="3" fill="#d9dfe9"/>
+  <text x="192" y="282">Entry</text>
+  <rect x="284" y="268" width="22" height="14" rx="3" fill="#285794"/>
+  <text x="316" y="282">Firing cycle</text>
+  <rect x="467" y="268" width="22" height="14" rx="3" fill="#08776e"/>
+  <circle cx="478" cy="275" r="4" fill="white"/>
+  <text x="499" y="282">Volley</text>
+  <path stroke="#bec9d5" d="M38 310H1118"/>
+  <text x="38" y="351" class="label">PILOT X</text>
+  <path class="guide" d="M160 366H1053 M160 450H1053 M160 486H1053"/>
+  <g text-anchor="end">
+    <text x="140" y="371" class="tick">162</text>
+    <text x="140" y="455" class="tick">120</text>
+    <text x="140" y="491" class="tick">102</text>
+  </g>
+  <g fill="none" stroke-width="5" stroke-linejoin="round">
+    <path stroke="#213058" d="M160 450H464 M716.8 450H1052.8"/>
+    <path stroke="#285794" d="M464 450L508.8 366H672L716.8 450"/>
+    <path stroke="#08776e" d="M464 450H478.4L497.6 486H672L691.2 450H716.8"/>
+    <path stroke="#ba3645" stroke-dasharray="5 6" d="M484 450H561.6"/>
+    <path stroke="#ba3645" d="M551.6 440l20 20m0 -20l-20 20"/>
+  </g>
+  <text x="590" y="352" text-anchor="middle" class="name" style="fill:#285794">Right for 28 ticks</text>
+  <text x="590" y="514" text-anchor="middle" class="name" style="fill:#08776e">Left for 12 ticks</text>
+  <text x="598" y="414" text-anchor="middle" style="fill:#ac2138;font-weight:bold">Idle hit at 3741</text>
+  <path d="M561.6 423V435" stroke="#ba3645" stroke-width="2"/>
+  <circle cx="1052.8" cy="450" r="8" fill="#213058"/>
+  <text x="1037" y="431" text-anchor="end" class="name">Field clear</text>
+  <path stroke="#bec9d5" d="M38 536H1118"/>
+  <text x="38" y="573">Both pilots head back to the centre at 3810. On the reflected start, swap left and right.</text>
+</svg>

@@ -43,6 +43,11 @@ documentation set.
   firing clock, and limits of the executable prototype.
 - [Headless flight engine](headless-engine.md) runs a recording, compares
   decisions, and explains how to connect a Rust pilot or a Bevy host.
+- [Live combat design](live-combat-design.md) proposes a stage clock, pilot
+  weapons, and a live renderer. The [Hong Kong example][rooftops] joins two
+  escorts to a boss and includes two reproducible dodges.
+- [Shared stage clock proposal](adrs/adr-0003-shared-stage-clock.md) compares
+  the choices for owning a multi-enemy encounter.
 - [Headless engine decision](adrs/adr-0002-headless-flight-engine.md)
   records why the domain owns each tick and its adapters own scheduling and
   input.
@@ -54,6 +59,8 @@ documentation set.
   brings together the
   [state](danmaku-state-graph.md), [route search](danmaku-route-search.md), [transfer](danmaku-transfer.md),
   and [best reply](danmaku-responses.md) studies.
+
+[rooftops]: live-combat-design.md#1-play-the-last-rooftops-in-hong-kong
 
 ## Rust reference material
 

@@ -18,7 +18,9 @@ fighters, enemies, and bullet sheets.
 
 Run `cargo run --locked -p nadir-flight --bin danmaku -- watch moongate` to
 replay Hong Kong's boss in the [headless Rust engine](docs/headless-engine.md).
-The command prints a flight summary. Add `--trace` to inspect each tick.
+The command prints a flight summary. Add `--trace` to inspect each tick. The
+[live combat proposal](docs/live-combat-design.md) works through two
+overlapping attacks, the three pilot weapons, and a 480 × 640 flight view.
 
 [Design a wave](docs/danmaku-policy.md), try the
 [pattern compiler](docs/danmaku-language.md), or run `make replay-danmaku` and

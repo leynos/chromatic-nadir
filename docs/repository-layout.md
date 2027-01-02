@@ -54,10 +54,12 @@ compact and omits build output such as `target/`.
 │   ├── danmaku-language.md
 │   ├── danmaku-policy.md
 │   ├── developers-guide.md
+│   ├── examples/
 │   ├── flight-deck.jpg
 │   ├── flight-preview.md
 │   ├── flights/
 │   ├── headless-engine.md
+│   ├── live-combat-design.md
 │   ├── map-capture.md
 │   ├── pilbara-comparison.png
 │   ├── pilbara-flight.mp4
@@ -131,6 +133,10 @@ compact and omits build output such as `target/`.
   recordings. The [campaign guide](campaign-fleet.md) links the formation reel,
   contact sheet, and full-size boss designs.
 - `docs/adrs/` records architectural decisions and their status.
+- `docs/examples/` holds the proposed Hong Kong schedule and timing diagram.
+  The [live combat design](live-combat-design.md) explains the specimen. The
+  rooftop and weapon checks under `tools/danmaku/` test its assumptions
+  independently of the Rust flight engine.
 - `examples/danmaku-compile/` owns the development parser, diagnostics,
   compiler tests, and separate harbour exercise.
 - `tests/combat_sprites.rs` checks real pixels, strips, metadata, and the
