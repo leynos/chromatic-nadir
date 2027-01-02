@@ -270,11 +270,11 @@ functions identical across engines.
 
 ## Design basis and extension choices
 
-The 1 January 2027 design starts from the working copy on `bbaeb54`. The flight
-preview supplies the weapon vocabulary and [combat strips](combat-sprites.md)
-supply the artwork. The original map viewer has no firing language or shipped
-pattern format to migrate. The viewer and the filmed choreography remain
-independent of the rehearsal.
+The 1 January 2027 design starts from the working copy on `bbaeb54`. The
+[flight preview](flight-preview.md) supplies the weapon vocabulary and
+[combat strips](combat-sprites.md) supply the artwork. The original map viewer
+has no firing language or shipped pattern format to migrate. The viewer and the
+filmed choreography remain independent of the rehearsal.
 
 - [Bagoum's declarative syntax][bagoum] separates recurring commands,
   simultaneous actions, and particle motion. Here `times`, `fan`, and `speed`

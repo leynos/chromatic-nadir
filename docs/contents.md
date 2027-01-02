@@ -15,6 +15,10 @@ documentation set.
   from the viewer without a display.
 - [Rebuild the soundtrack](trailer-sound.md) renders the original score,
   dialogue, and effects and checks the English subtitles.
+- [Build the trailer](build-trailer.md) renders individual shots or the full
+  film from the artwork, pilot profiles, and camera tracks.
+- [Flight preview](flight-preview.md) links to the build, pilot profiles,
+  campaign animation, and original score.
 - [Stage maps](stage-maps.md) links to the flights, comparisons, and source
   artwork and explains how to edit the layers.
 - [User guide](users-guide.md) explains how to use the generated project and

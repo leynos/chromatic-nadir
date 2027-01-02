@@ -11,10 +11,11 @@ Proposed.
 ## Context and problem statement
 
 A designer needs to explain why a pilot can pass between two rows of fire. The
-film can show a route, but its shots follow choreography. Independently
-recreating an attack for the browser and a search tool risks changing its lock
-time, the position of a moving muzzle, or the first hit on a cycle boundary.
-Which description and transition should the experiments trust?
+[film](../flight-preview.md) can show a route, but its shots follow
+choreography. Independently recreating an attack for the browser and a search
+tool risks changing its lock time, the position of a moving muzzle, or the
+first hit on a cycle boundary. Which description and transition should the
+experiments trust?
 
 ## Decision drivers
 

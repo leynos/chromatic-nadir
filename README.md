@@ -6,6 +6,9 @@ pan, and press Page Down to switch stages. See the
 [controls](docs/users-guide.md#explore-the-stages) or watch the
 [motion preview](docs/stage-preview.mp4).
 
+[Build the pixel art trailer](docs/build-trailer.md) or browse the
+[flight log and captions](docs/flight-preview.md).
+
 [Watch the campaign reel](docs/campaign-fleet.mp4) to see the
 [13 stage bosses and 20 shared enemies](docs/campaign-fleet.md). Open
 [Flight Line](docs/combat-sprites.md) to try an attack or download the animated

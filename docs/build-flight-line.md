@@ -5,6 +5,9 @@ changed sprite, inspect a map in flight, or compare early concept art with the
 finished stages. The resulting directory includes the campaign film, sprite
 download, flight controls, and both Scarab experiments.
 
+After preparing the tools below, `make flight-line` rebuilds the viewer and
+site together. The generated files stay under `target/flight-line/`.
+
 ## Prepare the tools
 
 Use the [project toolchain](developers-guide.md), Node.js 22 or later, and
