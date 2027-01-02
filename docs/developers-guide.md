@@ -86,13 +86,24 @@ Kuala Lumpur and Ho Chi Minh City have the opposite numbers to the maps. Each
 [caption](../tools/flight-line/omake/plates.mjs) sets a starting position as a
 percentage from launch to finale.
 
+## Rebuild the film sound
+
+Use the [soundtrack guide](trailer-sound.md) to rebuild the mix. The workspace
+binary `nadir-preview-score` reads the trusted, embedded-bank score from
+standard input and sends raw stereo samples to standard output. Keep synthesis
+out of the viewer and simulation. The Node.js mixer owns cue timing. Bash runs
+the release player, checks the arrangement and captions, and replaces the mix
+only after FFprobe confirms the sample count and format. Keep the
+[SoundFont licence](../assets/preview/MuseScore-General-Licence.txt) beside the
+score when redistributing the bank.
+
 ## Work on the headless flight engine
 
 The [engine guide](headless-engine.md) describes the workspace and its
-[architecture decision](adrs/adr-0002-headless-flight-engine.md). All three new
-packages and the original application are default workspace members. Use `-p`
-for a focused build. The original `cargo run` default and the `map-viewer`
-command still work.
+[architecture decision](adrs/adr-0002-headless-flight-engine.md). The three
+flight packages, the preview score player, and the original application are
+default workspace members. Use `-p` for a focused build. The original
+`cargo run` default and the `map-viewer` command still work.
 
 ```sh
 cargo test --locked -p nadir-danmaku -p nadir-flight -p nadir-flight-bevy

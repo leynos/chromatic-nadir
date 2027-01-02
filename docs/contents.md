@@ -13,6 +13,8 @@ documentation set.
   concept art gallery from local sources.
 - [Capture maps](map-capture.md) exports specified camera poses and ticks
   from the viewer without a display.
+- [Rebuild the soundtrack](trailer-sound.md) renders the original score,
+  dialogue, and effects and checks the English subtitles.
 - [Stage maps](stage-maps.md) links to the flights, comparisons, and source
   artwork and explains how to edit the layers.
 - [User guide](users-guide.md) explains how to use the generated project and

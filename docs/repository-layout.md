@@ -37,7 +37,8 @@ compact and omits build output such as `target/`.
 ├── crates/
 │   ├── danmaku/
 │   ├── flight/
-│   └── flight-bevy/
+│   ├── flight-bevy/
+│   └── preview-score/
 ├── docs/
 │   ├── adrs/
 │   ├── build-flight-line.md
@@ -45,6 +46,7 @@ compact and omits build output such as `target/`.
 │   ├── campaign-fleet.mp4
 │   ├── campaign-fleet.png
 │   ├── chromatic-nadir-sprites.zip
+│   ├── chromatic-nadir.srt
 │   ├── combat-sprites.md
 │   ├── contents.md
 │   ├── danmaku-graphs.md
@@ -66,6 +68,7 @@ compact and omits build output such as `target/`.
 │   ├── stage-comparison-d.png
 │   ├── stage-maps.md
 │   ├── stage-preview.mp4
+│   ├── trailer-sound.md
 │   ├── users-guide.md
 │   └── ...
 ├── examples/danmaku-compile/
@@ -113,6 +116,9 @@ compact and omits build output such as `target/`.
 - `tools/flight-line/` contains the [site build](build-flight-line.md), fonts,
   gallery, Omake pages and tests. `tools/trailer/capture/` drives the
   [headless camera](map-capture.md) using the film timeline.
+- `tools/trailer/sound/` uses the [arrangement and cues](trailer-sound.md)
+  to mix the original score, radio takes, and effects from `assets/preview/`.
+  The score carries a separately licensed SoundFont.
 - `assets/combat/` holds the rehearsal strips, manifest, firing source,
   baseline pack, and selected artwork in `source/`. The `campaign/` directory
   holds the map assignments, two additional attack packs, tactics, and
@@ -159,6 +165,8 @@ compact and omits build output such as `target/`.
   and a [harbour search](../crates/flight/examples/harbour.rs).
 - `crates/flight-bevy/` hosts the domain in a fixed Bevy schedule. It can
   run without graphics or the command-line adapter.
+- `crates/preview-score/` plays the embedded SoundFont and sequence through
+  RustySynth. Only the film build consumes its audio stream.
 - `docs/`: Holds long-lived reference documentation, guides, style rules, and
   design material.
 - `docs/contents.md`: Indexes the documentation set and should be updated when
