@@ -2,7 +2,7 @@
 
 SHELL := bash
 
-.PHONY: test-danmaku replay-danmaku
+.PHONY: test-danmaku replay-danmaku flight-line trailer
 
 TARGET ?= chromatic_nadir
 
@@ -124,6 +124,19 @@ test: ## Run tests with warnings treated as errors
 	PATH="$(BUILD_TOOLS_PATH)" RUSTDOCFLAGS="$(RUSTDOC_FLAGS)" $(CARGO) test --doc --workspace --all-features
 
 # Run the offline rehearsal explicitly. Building the viewer never requires Node.
+flight-line trailer: check-rust-toolchain
+flight-line trailer: export RUSTFLAGS := $(RELEASE_RUST_FLAGS)
+
+flight-line: ## Build the static gallery and its concept art in target/flight-line/
+	PATH="$(BUILD_TOOLS_PATH)" $(RELEASE_CARGO) build --locked --release --bin map-viewer
+	node tools/flight-line/build.mjs
+
+trailer: ## Render and verify the film locally after installing its npm dependencies
+	node tools/trailer/render.cjs check
+	PATH="$(BUILD_TOOLS_PATH)" CARGO="$(RELEASE_CARGO)" bash tools/trailer/capture/build.sh
+	PATH="$(BUILD_TOOLS_PATH)" CARGO="$(RELEASE_CARGO)" bash tools/trailer/sound/build.sh
+	node tools/trailer/render.cjs film
+
 test-danmaku: check-build-tools
 test-danmaku: export RUSTFLAGS := $(DEV_RUST_FLAGS)
 test-danmaku: ## Check sprites, compiler, Rust and JavaScript flights, and self-play results

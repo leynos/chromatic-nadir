@@ -1,0 +1,18 @@
+{
+  "name": "chromatic-nadir-trailer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Offline compositor for the Summer Edition flight preview",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node --test test/*.test.cjs capture/*.test.cjs sound/*.test.cjs",
+    "render": "node render.cjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "6.0.2",
+    "@fontsource/poppins": "6.0.0",
+    "@napi-rs/canvas": "1.2.1",
+    "@resvg/resvg-js": "2.6.2",
+    "pngjs": "7.0.0"
+  }
+}

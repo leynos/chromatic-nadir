@@ -86,6 +86,24 @@ Kuala Lumpur and Ho Chi Minh City have the opposite numbers to the maps. Each
 [caption](../tools/flight-line/omake/plates.mjs) sets a starting position as a
 percentage from launch to finale.
 
+## Build the site and film
+
+Run `make flight-line` for the [gallery](build-flight-line.md) and, after its
+separate npm installation, `make trailer` for the [film](build-trailer.md).
+Both use the pinned toolchain and locked release builds. They take
+`RELEASE_CARGO` as an executable path and `RELEASE_RUST_FLAGS` as their complete
+`RUSTFLAGS`. As for `make release`, this leaves the compiler's default backend
+and linker in place unless overridden. The development thread and linker flags
+stay out of both builds. Running the Bash scripts directly uses `CARGO` or
+`cargo` and inherits the caller's flags.
+
+The compositor uses the [timeline](../tools/trailer/timeline.cjs) for cut
+boundaries and camera selection. Keep the planned flights and the edit's
+effects separate from the playable simulation. Use
+`npm test --prefix tools/trailer` for the camera, edit, and audio contracts.
+Both build targets write local files under `target/`. Neither deploys or
+uploads them.
+
 ## Rebuild the film sound
 
 Use the [soundtrack guide](trailer-sound.md) to rebuild the mix. The workspace

@@ -1,0 +1,10 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<clipPath id="k0">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#191A32" />
+</clipPath>
+</defs>
+<g clip-path="url(#k0)">
+<image x="0.0" y="-240.0" width="1280" height="1920.0" xlink:href="stratosphere.png"/>
+</g>
+</svg>

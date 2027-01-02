@@ -9,6 +9,9 @@ its embedded flow fields require rebuilding and restarting the viewer.
 
 ## Flight order
 
+The [flight preview](flight-preview.md) adds the three pilots, scripted
+encounters, radio calls, and an original score to the animated maps.
+
 [Compare the 13 full routes](stage-atlas.jpg) at the same scale, with the
 launch points aligned at the bottom. The [72-second preview](stage-preview.mp4)
 shows two views at a time, each at the native 480 × 640 resolution. Some views

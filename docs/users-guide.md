@@ -54,6 +54,11 @@ All 13 stages share one native application. Switching away from a stage and
 back reloads its map and artwork from disk. After a change to the Rust
 renderer, close the viewer and run the launch command again.
 
+Build the [flight preview](build-trailer.md) for a scripted combat run with
+Miki, Jo, Ren, and the new campaign fleet. The [film guide](flight-preview.md)
+lists the chapters, captions, and score. The interactive viewer shows the
+scenery.
+
 The [motion preview](stage-preview.mp4) shows all 13 stages. To follow a single
 route from launch to the finish, pick its number in the
 [flight list](stage-maps.md#flight-order). Select the location in the same row

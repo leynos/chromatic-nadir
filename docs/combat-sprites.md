@@ -49,8 +49,10 @@ offline with `make replay-danmaku` and open `target/scarab.html`.
 
 The scenery scrolls over lossless samples from the [13 maps](stage-maps.md)
 with background actors frozen at tick 190. Open the [map viewer][viewer] to see
-the moving scenery. **Flight test** runs one enemy attack at a time in a 480 ×
-640 view.
+the moving scenery. The [film](flight-preview.md) combines that scenery with
+the same fighters, campaign enemies, and weapons at the same pixel scale. Its
+480 × 720 playfield gives the scripted formations 80 more rows of scenery.
+**Flight test** runs one enemy attack at a time in a 480 × 640 view.
 
 ## Read a sheet
 

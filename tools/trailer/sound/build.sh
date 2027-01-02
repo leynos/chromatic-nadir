@@ -16,7 +16,7 @@ node "$here/score.cjs" "$work"
 for file in three-up-three-home.{mid,rmi}; do
   cmp "$work/$file" "$assets/$file"
 done
-cargo run --locked --quiet --release -p nadir-preview-score \
+"${CARGO:-cargo}" run --locked --quiet --release -p nadir-preview-score \
   < "$work/three-up-three-home.rmi" > "$work/home.f32"
 
 cd "$work"

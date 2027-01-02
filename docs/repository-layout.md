@@ -42,6 +42,7 @@ compact and omits build output such as `target/`.
 ├── docs/
 │   ├── adrs/
 │   ├── build-flight-line.md
+│   ├── build-trailer.md
 │   ├── campaign-fleet.md
 │   ├── campaign-fleet.mp4
 │   ├── campaign-fleet.png
@@ -53,6 +54,8 @@ compact and omits build output such as `target/`.
 │   ├── danmaku-language.md
 │   ├── danmaku-policy.md
 │   ├── developers-guide.md
+│   ├── flight-deck.jpg
+│   ├── flight-preview.md
 │   ├── flights/
 │   ├── headless-engine.md
 │   ├── map-capture.md
@@ -116,6 +119,9 @@ compact and omits build output such as `target/`.
 - `tools/flight-line/` contains the [site build](build-flight-line.md), fonts,
   gallery, Omake pages and tests. `tools/trailer/capture/` drives the
   [headless camera](map-capture.md) using the film timeline.
+- `tools/trailer/` contains the [film compositor](build-trailer.md), paper
+  layouts, pilot paths, timing, and edit tests. The finished film stays in the
+  local build directory.
 - `tools/trailer/sound/` uses the [arrangement and cues](trailer-sound.md)
   to mix the original score, radio takes, and effects from `assets/preview/`.
   The score carries a separately licensed SoundFont.
@@ -221,6 +227,10 @@ compact and omits build output such as `target/`.
   links the standalone sprite archive. The [graph guide](danmaku-graphs.md)
   links the self-play experiments. Build the site under `target/flight-line/`.
   Keep hosting metadata and publishing credentials outside the game checkout.
+- Keep the film's rescue aircraft, earlier aircraft studies, Sculta
+  prototypes, original score, and SoundFont licence in `assets/preview/`. The
+  [flight guide](flight-preview.md) and captions sit in `docs/`. Render private
+  copies in `target/trailer/`. The viewer has no dependency on these files.
 - Keep Tiled maps and tilesets in `assets/stages/`. The `masks/` directory
   holds terrain stencils, `motion/` holds sprite strips and flow fields, and
   `models/` holds art prompts, materials, prototypes, and the lossless artwork
