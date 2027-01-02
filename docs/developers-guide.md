@@ -69,6 +69,34 @@ should receive window buffers. Press Escape to exit. When both display servers
 are available, `strace -f -e connect target/release/map-viewer` should show a
 Wayland connection and no X11 socket connections.
 
+## Work on the headless flight engine
+
+The [engine guide](headless-engine.md) describes the workspace. All three new
+packages and the original application are default workspace members. Use `-p`
+for a focused build. The original `cargo run` default and the `map-viewer`
+command still work.
+
+```sh
+cargo test --locked -p nadir-danmaku -p nadir-flight -p nadir-flight-bevy
+cargo run --locked -p nadir-flight --example harbour
+cargo tree --locked -p nadir-flight --edges normal
+cargo tree --locked -p nadir-flight-bevy --edges normal
+```
+
+Keep the rule validator and simulation in `nadir-danmaku`. Reuse `Input`,
+`Flight::step`, `drive`, and the `Pilot` and `Observer` ports in every Rust
+host. Keep files, clocks, serialization, names, and asset selection outside
+this crate. The command and the compiler share `nadir-flight::pack`. Use
+`Replay::read` for bounded standard input and `Pack::select` for an existing
+wire document. Check a selected deployment before running many branches, then
+clone the flight at the decision boundary.
+
+Only `nadir-flight-bevy` needs Bevy. Its normal dependencies use the 0.19 app,
+entity component system, and time crates with standard library support. It has
+no rendering plugin. Install a window or pixel renderer separately in a host
+that needs one. Keep host input and observation systems in the ordered fixed
+sets. A display frame can span several ticks.
+
 ## Local Workflow
 
 Use `make all` as the public entrypoint for formatting, linting, tests, and

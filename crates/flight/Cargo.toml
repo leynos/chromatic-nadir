@@ -1,0 +1,27 @@
+[package]
+name = "nadir-flight"
+version = "0.1.0"
+edition = "2024"
+description = "Headless Chromatic Nadir flight recordings, compiled packs and command line"
+license = "ISC"
+publish = false
+
+[dependencies]
+nadir-danmaku.workspace = true
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = { version = "1.0.145", features = ["raw_value"] }
+thiserror.workspace = true
+
+[dev-dependencies]
+rstest.workspace = true
+assert_cmd = "2.2.2"
+insta = { version = "1.49.0", default-features = false }
+rstest-bdd = "0.6.1"
+rstest-bdd-macros = "0.6.1"
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "danmaku"
+path = "src/bin/danmaku/main.rs"

@@ -1,0 +1,1 @@
+{"version":1,"hz":60,"patterns":[{"id":"manta","cycle":360,"rules":[{"at":30,"every":28,"times":5,"x":-51,"y":16,"shot":"round","count":5,"step":15,"aim":false,"angle":7,"turn":8,"speed":99},{"at":60,"every":28,"times":5,"x":51,"y":16,"shot":"dart","count":5,"step":17,"aim":false,"angle":-10,"turn":-5,"speed":114}]}]}
