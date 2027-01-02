@@ -1,0 +1,58 @@
+Chromatic Nadir • Flight Line
+
+Bastion • ImageGen (built-in)
+
+Design reference: assets/preview/bastion.png. The full image is bastion.webp.
+Use case: original game asset. Reference image: our Chromatic Nadir carrier weapon, the Bastion. Draw its FINAL FLIGHT FORM 'Bastion', a single colossal attack carrier sprite. Transparent background. Heroic, stunning, meticulously hand-shaded pixel artwork for the strongest end boss in a 1990s top-down vertically scrolling arcade shooter. Use the same signature visual language and immediately recognizable features AS THE REFERENCE, now developed into an imposing industrial flying fortress with intricate, functional, chunky layered armoured plates, exposed titanium joints, vents, gas turbines, glowing optics, industrial panel markings and crisp sparkling metal edge highlights. True 90-degree overhead orthographic plan, anatomically mirror-symmetric, straight on vertical centre axis. NO angle, no 3/4, no frontal view. The nose and guns aim directly DOWN, rear engines at the TOP. Silhouette roughly 1.7 TIMES WIDER than tall, occupying almost all of the wide canvas. Fill the width, well-centred, all wingtips and gun barrels in frame, thin clear transparent margin on all sides.
+Key silhouette: central formidable hull, bold crimson and creamy white chevrons. ONE brilliant perfectly circular large hot-pink reactor lens in the very centre encased in concentric brass and dark titanium mechanical rings. Two chunky matching forward cannon turrets to left and right of this reactor with triple barrels exposed aiming straight DOWN. Wing tips fan out from the sides, multiple distinct swept-back staggered blade feathers with white and crimson stripes, dark plum tips and amber hazard marks. Pair of large circular recessed dark thruster fans in matching nacelles on shoulders. Two sets of rear engine exhausts facing straight up, no flames. Outer silhouette very clean, readable even on a busy dark background. Ink navy contour, pearlescent ivory and oxblood crimson armour with plum shadows, deep indigo graphite mechanisms, accents of high visibility golden orange, a few pink running lights. Elaborate mechanical detail in bold high-contrast pixel clusters, directional light from upper left. Aim for high craftsmanship like a 204 x 126 pixel arcade sprite. No soft edges, motion blur, particles, external glow or gradients. No outside shadows, flames, projectiles, other objects, labels, text, frames or backdrop. Not a scene or illustration. One complete transparent sprite.
+
+PixelLab • v2
+
+scarab • generate-image-v2 • seed 19886
+Reference: assets/preview/ace.png
+Use the panel shading, brass accents and density of detail of our other enemy craft. Keep the new silhouette and its own colours.
+One enemy sprite in a top-down vertically scrolling arcade shooter. Looking DIRECTLY DOWN from straight above in exact orthographic plan, no tilt or horizon. Enemy nose pointing DOWN towards bottom of the image, tail at top. Bilateral symmetry along vertical axis. A compact airborne mechanical scarab mine. Round vermilion red armoured shell with a SINGLE large glowing round fuchsia aiming lens in the very centre, flanked by a pair of chunky bright brass mandible pincers curving towards each other at the bottom, two small triangular side vanes. It looks like a red mechanical beetle drone, very compact. Strong silhouette. Scarlet and ivory with lemon yellow trim, indigo black mechanics. High-contrast, richly coloured, finely engineered 1990s arcade pixel art, highlight on upper left, crisp dark one-pixel ink outline and interior shading. Centred and entirely contained within the image, almost fills the width. Isolated on transparent background, no outside shadow or scenery, no text or logo, no bullet or fire effect, no particles.
+
+skate • generate-image-v2 • seed 6083
+Reference: assets/preview/ace.png
+Use the panel shading, brass accents and density of detail of our other enemy craft. Keep the new silhouette and its own colours.
+One enemy sprite in a top-down vertically scrolling arcade shooter. Looking DIRECTLY DOWN from straight above in exact orthographic plan, no tilt or horizon. Enemy nose pointing DOWN towards bottom of the image, tail at top. Bilateral symmetry along vertical axis. Sleek agile scissor wing drone, like a thin crescent moon. A small central ivory shell, bright magenta lens and long fine forward-swept teal blade wings either side with sharp lemon tips facing DOWN. Open negative space between the two bright turquoise sickle prongs in front. Jade enamel, high visibility white and a few amber accents over gunmetal. Mechanical and elegant. Aggressive. No face. High-contrast, richly coloured, finely engineered 1990s arcade pixel art, highlight on upper left, crisp dark one-pixel ink outline and interior shading. Centred and entirely contained within the image, almost fills the width. Isolated on transparent background, no outside shadow or scenery, no text or logo, no bullet or fire effect, no particles.
+
+raptor • generate-image-v2 • seed 8608
+Reference: assets/preview/ace.png
+Use the mechanical details, accents and palette of this other member of our fleet. Design a very different outline.
+One enemy helicopter gunship for an arcade shmup, perfect symmetrical vertical alignment, facing straight DOWN to bottom of screen, bird's eye orthographic overhead top view from straight above. A futuristic compact dual rotor helicopter, two large round recessed dark turbine ducts evenly spaced on either side of a long amber gold cockpit and dark plum armoured fuselage, two short forward twin guns pointing down, broad shoulders and short twin tail fins. Bright amber enamel armour, silver bevels, dark navy contours, tiny pink front sensor. Beautiful intricate high-contrast Japanese arcade pixel art, precise shade clusters, dark outline. No rotor blades outside the ducts. Complete silhouette centred, single isolated sprite, no exhaust, no bullets, no text, no shadow. Transparent background.
+
+hermit • generate-image-v2 • seed 222932
+Reference: assets/preview/ace.png
+Use the panel shading, brass accents and density of detail of our other enemy craft. Keep the new silhouette and its own colours.
+One enemy sprite in a top-down vertically scrolling arcade shooter. Looking DIRECTLY DOWN from straight above in exact orthographic plan, no tilt or horizon. Enemy nose pointing DOWN towards bottom of the image, tail at top. Bilateral symmetry along vertical axis. A heavy quadruped mech walker like an intimidating industrial crab tank, four chunky short angular articulated segmented legs with large clawed feet, a raised turret shield and a twin linked autocannon pointing DOWN at bottom. Massive boxy high-vis safety orange and pale grey armour plates, recessed dark gunmetal skeleton, fine black and orange caution stripes on shoulders. Small horizontal magenta sensor strip between front cannons, sharp angular armour plating and bright white corners, clusters of tiny vents. A walking land vehicle. No wings, no wheels, no humanoid. High-contrast, richly coloured, finely engineered 1990s arcade pixel art, highlight on upper left, crisp dark one-pixel ink outline and interior shading. Centred and entirely contained within the image, almost fills the width. Isolated on transparent background, no outside shadow or scenery, no text or logo, no bullet or fire effect, no particles.
+
+manta • generate-image-v2 • seed 20611642
+Reference: assets/preview/bastion.png
+Our main villain aircraft. Adopt its crisp arcade detailing, chrome accent shapes and golden highlights, but use an original form and main colours for its subordinate aircraft, a large gunboat with a long wingspan.
+Incredibly detailed Japanese arcade pixel art, one large enemy flying manta ray heavy bomber drone. Strict bird's eye view from straight above, true 90-degree TOP DOWN unfolded plan. Pointed nose and guns face straight down toward bottom of image, tail at top. Bilaterally symmetrical. Distinctive broad shallow crescent boomerang outline, wide swept-back curved wings with geometric white stripes and EXPOSED diamond-shaped gold wing spars, four rear jet exhausts clustered in pairs facing UP, two forward-facing weapons pods with brass barrels pointing DOWN. Menacing hot pink central viewport, midnight violet and pearlescent ivory armour plating, lots of gold and orange panel detail, visible piping, vents, mechanical joints and hard highlights. Like an ornate mechanical bat. Majestic, fearsome, weighty. Chunky pixel clusters, punchy colours, dark navy contours. Not a character. Fill 88 percent of width, ALL tips entirely inside canvas, leave clear margin. NO particles, NO projectiles, no exhaust fire, no shadow underneath, no lettering. Entire sprite on transparency.
+
+scarab-loop • animate-with-text-v3 • 12 frames • seed 10923
+Start and end frame: scarab.png
+Top down unmanned mechanical beetle attack mine splitting its two red shell plates open to uncover a bright pink plasma core between them as its two little front claws open. The central eye charges up and brightens, the hinged shell plates snap shut again. A clean, satisfying seamless loop, perfectly aligned, no rotation, no travel, perfectly fixed camera and body stays in frame centred. No fire or projectiles. Keep original design.
+
+skate-loop • animate-with-text-v3 • 16 frames • seed 834052
+Start and end frame: skate.png
+Stationary overhead mechanical attack drone cycles its emerald scythe wings. Both side blades hinge open to the sides together like a pair of mechanical scissors, briefly expose the dotted gold machinery between the body and the wings, then close together symmetrically. Keep the white central body fixed, magenta eye glows briefly as they close. Face screen down throughout. Fixed top-down camera. Smooth precise mechanical opening and closing loop. No projectiles, trails or background.
+
+hermit-walk • animate-with-text-v3 • 16 frames • seed 30382
+Start and end frame: hermit.png
+An overhead four legged industrial crab tank walking forward in place. A continuous confident mechanical gait, alternately lower then lift the left front leg and right rear leg, then the right front leg and left rear leg. Smooth weight shift with the chassis rocking slightly, both barrels keep pointing downscreen and body stays centred exactly in place. Whole tank always visible. Closed loop ready for a game. No weapons fire, no smoke or particles. Clean stable colours and fixed top-down camera.
+
+PixelLab image-to-pixelart • fixer enabled • seed 1200583
+Original aircraft and Ace are in assets/preview. The new boss uses the master here.
+
+miki • 29 × 41
+jo • 37 × 36
+ren • 29 × 45
+ace • 54 × 54
+bastion • 202 × 119
+
+Sculta • impeller.sculta turns inside the Raptor and Bastion ducts.
+Tern, Wasp and the central iris use the models in assets/preview.

@@ -1,0 +1,197 @@
+# Chromatic Nadir. Shared enemies. One second is 60 ticks.
+
+# Let the pilot lay out a path before asking for a return.
+pattern pipit cycle 174t {
+  at 28t every 22t times 4 from (0,14)
+    fire dart fan 1 step 0deg aim 0deg turn 0deg speed 97pps
+  at 120t every 1t times 1 from (0,14)
+    fire round fan 4 step 19deg aim 0deg turn 0deg speed 75pps
+}
+
+# The two halves of the comb close, then leave the floor to the bite.
+pattern weevil cycle 192t {
+  at 23t every 35t times 3 from (-6,14)
+    fire round fan 3 step 15deg fixed -9deg turn 12deg speed 74pps
+  at 23t every 35t times 3 from (6,14)
+    fire round fan 3 step 15deg fixed 9deg turn -12deg speed 74pps
+  at 126t every 24t times 2 from (0,11)
+    fire dart fan 1 step 0deg aim 0deg turn 0deg speed 108pps
+}
+
+# Three beats to a bar, with three aimed darts on the last one.
+pattern petrel cycle 198t {
+  at 22t every 72t times 2 from (-12,26)
+    fire round fan 4 step 17deg fixed 18deg turn -12deg speed 81pps
+  at 46t every 72t times 2 from (12,26)
+    fire round fan 4 step 17deg fixed -18deg turn 12deg speed 81pps
+  at 70t every 72t times 2 from (0,20)
+    fire dart fan 3 step 15deg aim 0deg turn 0deg speed 114pps
+}
+
+# Two half-step blooms open a different way out each time.
+pattern anemone cycle 228t {
+  at 27t every 45t times 2 from (0,0)
+    fire round fan 15 step 24deg fixed 0deg turn 12deg speed 67pps
+  at 111t every 1t times 1 from (0,0)
+    fire dart fan 5 step 16deg aim 0deg turn 0deg speed 111pps
+  at 151t every 1t times 1 from (0,0)
+    fire round fan 10 step 36deg fixed 0deg turn 0deg speed 87pps
+}
+
+# The rotating drill races past a slower aimed fan.
+pattern auger cycle 210t {
+  at 24t every 1t times 1 from (0,-5)
+    fire round fan 5 step 14deg aim 0deg turn 0deg speed 72pps
+  at 49t every 20t times 6 from (0,35)
+    fire dart fan 4 step 8deg fixed -36deg turn 14deg speed 118pps
+}
+
+# One rail locks on in a hurry. The other grants a whole beat for the switch.
+pattern adder cycle 222t {
+  at 21t every 20t times 4 from (-5,35)
+    fire dart fan 1 step 0deg aim 0deg turn 0deg speed 123pps
+  at 105t every 31t times 3 from (5,35)
+    fire round fan 5 step 11deg aim 0deg turn 0deg speed 81pps
+}
+
+# Alternating needles sketch a lattice before the last knot.
+pattern loom cycle 240t {
+  at 20t every 36t times 5 from (-16,5)
+    fire dart fan 3 step 21deg fixed 34deg turn -14deg speed 98pps
+  at 38t every 36t times 5 from (16,5)
+    fire dart fan 3 step 21deg fixed -34deg turn 14deg speed 98pps
+  at 82t every 106t times 2 from (0,18)
+    fire round fan 5 step 14deg aim 0deg turn 0deg speed 87pps
+}
+
+# The cutting edges pivot out of phase. Both tips bite together.
+pattern mantis cycle 246t {
+  at 22t every 24t times 4 from (-21,-8)
+    fire round fan 4 step 13deg fixed -16deg turn 16deg speed 83pps
+  at 69t every 24t times 4 from (21,-8)
+    fire round fan 4 step 13deg fixed 16deg turn -16deg speed 83pps
+  at 168t every 1t times 1 from (-21,-8)
+    fire dart fan 3 step 10deg aim 0deg turn 0deg speed 114pps
+  at 168t every 1t times 1 from (21,-8)
+    fire dart fan 3 step 10deg aim 0deg turn 0deg speed 114pps
+}
+
+# Two parallel lines trace the racer. Three aimed cuts break the tow.
+pattern slipstream cycle 216t {
+  at 25t every 19t times 7 from (-18,8)
+    fire round fan 1 step 0deg fixed 0deg turn 0deg speed 90pps
+  at 25t every 19t times 7 from (18,8)
+    fire round fan 1 step 0deg fixed 0deg turn 0deg speed 90pps
+  at 63t every 48t times 3 from (0,38)
+    fire dart fan 3 step 9deg aim 0deg turn 0deg speed 140pps
+}
+
+# A broad slow tail hangs behind two pairs of fast darts.
+pattern comet cycle 186t {
+  at 23t every 77t times 2 from (0,26)
+    fire round fan 8 step 14deg fixed 0deg turn 0deg speed 68pps
+  at 43t every 77t times 2 from (0,26)
+    fire dart fan 1 step 0deg aim 0deg turn 0deg speed 136pps
+  at 63t every 77t times 2 from (0,26)
+    fire dart fan 1 step 0deg aim 0deg turn 0deg speed 136pps
+}
+
+# A string of lanterns hangs along the path as the finale overtakes it.
+pattern lantern cycle 234t {
+  at 21t every 1t times 1 from (0,-2)
+    fire round fan 5 step 16deg aim 0deg turn 0deg speed 82pps
+  at 45t every 20t times 7 from (0,-2)
+    fire round fan 3 step 25deg fixed 14deg turn -5deg speed 63pps
+  at 183t every 1t times 1 from (0,-2)
+    fire dart fan 7 step 14deg aim 0deg turn 0deg speed 128pps
+}
+
+# The trailing wing catches up with a broad sweep from the leader.
+pattern kite cycle 204t {
+  at 25t every 21t times 6 from (-9,17)
+    fire round fan 4 step 12deg fixed 37deg turn -12deg speed 81pps
+  at 78t every 45t times 3 from (9,17)
+    fire dart fan 3 step 13deg aim 0deg turn 0deg speed 105pps
+}
+
+# Two rotors counter-rotate and the nose gun breaks their symmetry.
+pattern osprey cycle 258t {
+  at 24t every 48t times 4 from (-29,14)
+    fire round fan 12 step 30deg fixed 15deg turn 9deg speed 82pps
+  at 48t every 48t times 4 from (29,14)
+    fire round fan 12 step 30deg fixed 15deg turn -9deg speed 82pps
+  at 84t every 84t times 2 from (0,30)
+    fire dart fan 3 step 18deg aim 0deg turn 0deg speed 116pps
+}
+
+# The small claw taps time. The big claw takes a slower second step.
+pattern fiddler cycle 222t {
+  at 23t every 23t times 4 from (15,15)
+    fire dart fan 3 step 12deg aim 0deg turn 0deg speed 100pps
+  at 110t every 36t times 3 from (-20,21)
+    fire round fan 8 step 11deg fixed 39deg turn -19deg speed 80pps
+}
+
+# The lift drops paired loads, then fires diagonally across the gap.
+pattern mule cycle 264t {
+  at 29t every 64t times 3 from (-45,42)
+    fire round fan 4 step 8deg fixed 0deg turn 0deg speed 70pps
+  at 29t every 64t times 3 from (45,42)
+    fire round fan 4 step 8deg fixed 0deg turn 0deg speed 70pps
+  at 52t every 64t times 3 from (0,43)
+    fire dart fan 3 step 12deg aim 0deg turn 0deg speed 107pps
+  at 194t every 1t times 1 from (-19,45)
+    fire dart fan 4 step 10deg fixed 29deg turn 0deg speed 124pps
+  at 194t every 1t times 1 from (19,45)
+    fire dart fan 4 step 10deg fixed -29deg turn 0deg speed 124pps
+}
+
+# Slow sonar circles intercept a faster aimed shot from the bow.
+pattern narwhal cycle 228t {
+  at 20t every 80t times 2 from (0,-10)
+    fire round fan 20 step 18deg fixed 9deg turn 9deg speed 68pps
+  at 59t every 80t times 2 from (0,42)
+    fire dart fan 3 step 9deg aim 0deg turn 0deg speed 137pps
+  at 174t every 1t times 1 from (0,42)
+    fire dart fan 1 step 0deg aim 0deg turn 0deg speed 137pps
+}
+
+# Each wing drives the same advancing crosswind, then the gust reverses.
+pattern skua cycle 204t {
+  at 22t every 22t times 3 from (-14,13)
+    fire round fan 6 step 13deg fixed 24deg turn 0deg speed 77pps
+  at 92t every 22t times 3 from (14,13)
+    fire round fan 6 step 13deg fixed -24deg turn 0deg speed 77pps
+  at 54t every 96t times 2 from (0,29)
+    fire dart fan 1 step 0deg aim 0deg turn 0deg speed 130pps
+}
+
+# One bead marks the aim line between two flanking rounds and two rings.
+pattern urchin cycle 216t {
+  at 24t every 89t times 2 from (0,0)
+    fire round fan 3 step 23deg aim 0deg turn 0deg speed 65pps
+  at 48t every 89t times 2 from (0,0)
+    fire dart fan 15 step 24deg fixed 0deg turn 12deg speed 103pps
+  at 72t every 89t times 2 from (0,0)
+    fire dart fan 15 step 24deg fixed 12deg turn -12deg speed 103pps
+}
+
+# The panels cast parallel scans across the whole floor.
+pattern relay cycle 270t {
+  at 24t every 22t times 7 from (-33,0)
+    fire round fan 3 step 12deg fixed -36deg turn 12deg speed 87pps
+  at 24t every 22t times 7 from (33,0)
+    fire round fan 3 step 12deg fixed -36deg turn 12deg speed 87pps
+  at 103t every 81t times 2 from (0,11)
+    fire dart fan 5 step 14deg aim 0deg turn 0deg speed 126pps
+}
+
+# The slow feet alternate as the faster sparks overtake them.
+pattern salamander cycle 240t {
+  at 25t every 54t times 3 from (-22,23)
+    fire round fan 6 step 16deg fixed 17deg turn -6deg speed 73pps
+  at 52t every 54t times 3 from (21,23)
+    fire round fan 6 step 16deg fixed -17deg turn 6deg speed 73pps
+  at 78t every 54t times 3 from (0,20)
+    fire dart fan 3 step 10deg aim 0deg turn 0deg speed 123pps
+}

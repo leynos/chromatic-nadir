@@ -61,6 +61,20 @@ to inspect the full-resolution artwork. The
 [comparisons](stage-maps.md#artwork-comparisons) show how the detail reads at
 the viewer's actual size.
 
+## Try enemy fire
+
+Open [Flight Line](combat-sprites.md) for the browser showcase and the offline
+sprite pack. Choose a stage under **Sprite roster** to see the
+[stage boss and its escorts](campaign-fleet.md). **Watch reel** shows all
+thirteen formations. **Original art** opens the selected boss design.
+
+Select **Try pattern** to start a flight. **Next boss** advances through the
+campaign. In **Flight test**, choose any opponent, pilot, and background. Watch
+the recorded dodge or steer with the arrow keys or a drag. Hold Shift or tap
+**Focus** to slow down. Space pauses. Only the white core of the fighter can
+take a hit. Friendly fire demonstrates the weapon animations. The desktop map
+viewer retains its scenery controls.
+
 ## First Steps After Rendering
 
 Initialize version control and stage the rendered files, then install the

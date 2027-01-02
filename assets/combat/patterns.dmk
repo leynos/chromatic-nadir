@@ -1,0 +1,87 @@
+# Chromatic Nadir, rehearsal set 1. Read from left to right at 60 ticks/s.
+# Tern leaves time for the bait, the step and a return to the middle.
+pattern tern cycle 180t {
+  at 30t every 48t times 3 from (0,12)
+    fire dart fan 3 step 14deg aim 0deg turn 0deg speed 96pps
+}
+
+# Wasp folds the two empty centres of its fans around a single sting.
+pattern wasp cycle 180t {
+  at 24t every 60t times 2 from (0,11)
+    fire round fan 6 step 15deg aim 0deg turn 0deg speed 76pps
+  at 54t every 60t times 2 from (0,11)
+    fire dart fan 1 step 0deg aim 0deg turn 0deg speed 112pps
+}
+
+# The second flower lands between the petals of the first.
+pattern scarab cycle 216t {
+  at 30t every 36t times 3 from (0,5)
+    fire round fan 18 step 20deg fixed 10deg turn 10deg speed 68pps
+  at 138t every 1t times 1 from (0,5)
+    fire dart fan 5 step 13deg aim 0deg turn 0deg speed 104pps
+}
+
+# Follow the open blade, then turn back through the seam.
+pattern skate cycle 210t {
+  at 24t every 21t times 6 from (-14,7)
+    fire round fan 3 step 19deg fixed -25deg turn 10deg speed 88pps
+  at 24t every 21t times 6 from (14,7)
+    fire round fan 3 step 19deg fixed 25deg turn -10deg speed 88pps
+  at 147t every 1t times 1 from (0,9)
+    fire dart fan 3 step 18deg aim 0deg turn 0deg speed 110pps
+}
+
+# The fast triplet cuts across the turning spokes.
+pattern ace cycle 240t {
+  at 24t every 27t times 6 from (0,-1)
+    fire round fan 12 step 30deg fixed 15deg turn 7deg speed 79pps
+  at 51t every 81t times 2 from (0,8)
+    fire dart fan 3 step 13deg aim 0deg turn 0deg speed 119pps
+}
+
+# Take a step from the loud wing into the silence on the other side.
+pattern raptor cycle 210t {
+  at 30t every 54t times 3 from (-19,17)
+    fire dart fan 5 step 11deg aim 0deg turn 0deg speed 102pps
+  at 57t every 54t times 3 from (19,17)
+    fire round fan 6 step 11deg aim 0deg turn 0deg speed 86pps
+}
+
+# The legs bracket a slow crossfire. The leading claw changes each beat.
+pattern hermit cycle 240t {
+  at 24t every 48t times 4 from (-26,22)
+    fire round fan 6 step 12deg fixed 28deg turn -9deg speed 71pps
+  at 48t every 48t times 4 from (26,22)
+    fire round fan 6 step 12deg fixed -28deg turn 9deg speed 71pps
+  at 96t every 96t times 2 from (0,17)
+    fire dart fan 3 step 12deg aim 0deg turn 0deg speed 122pps
+}
+
+# Wide fans bend in towards each other. Bait the faster centre volley early.
+pattern manta cycle 300t {
+  at 30t every 36t times 6 from (-51,16)
+    fire round fan 5 step 12deg fixed -18deg turn 9deg speed 75pps
+  at 30t every 36t times 6 from (51,16)
+    fire round fan 5 step 12deg fixed 18deg turn -9deg speed 75pps
+  at 78t every 108t times 2 from (0,26)
+    fire dart fan 5 step 13deg aim 0deg turn 0deg speed 120pps
+}
+
+# Crown fire. The outer pair walks in. Bait the inner guns, then read the iris.
+# The shutters reset while the last wave crosses the bottom of the field.
+pattern bastion cycle 360t {
+  at 45t every 45t times 3 from (-53,60)
+    fire round fan 6 step 12deg fixed -10deg turn 14deg speed 72pps
+  at 45t every 45t times 3 from (53,60)
+    fire round fan 6 step 12deg fixed 10deg turn -14deg speed 72pps
+  at 75t every 90t times 2 from (-41,60)
+    fire dart fan 3 step 13deg aim 0deg turn 0deg speed 110pps
+  at 120t every 90t times 2 from (41,60)
+    fire dart fan 3 step 13deg aim 0deg turn 0deg speed 110pps
+  at 180t every 18t times 7 from (0,-2)
+    fire round fan 18 step 20deg fixed 10deg turn 5deg speed 84pps
+  at 240t every 45t times 2 from (-47,60)
+    fire dart fan 4 step 16deg fixed 18deg turn -18deg speed 100pps
+  at 240t every 45t times 2 from (47,60)
+    fire dart fan 4 step 16deg fixed -18deg turn 18deg speed 100pps
+}

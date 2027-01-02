@@ -29,8 +29,15 @@ compact and omits build output such as `target/`.
 │       └── release.yml
 
 ├── assets/
+│   ├── combat/
+│   ├── preview/
 │   └── stages/
 ├── docs/
+│   ├── campaign-fleet.md
+│   ├── campaign-fleet.mp4
+│   ├── campaign-fleet.png
+│   ├── chromatic-nadir-sprites.zip
+│   ├── combat-sprites.md
 │   ├── contents.md
 │   ├── developers-guide.md
 │   ├── flights/
@@ -58,9 +65,11 @@ compact and omits build output such as `target/`.
 │   └── main.rs
 
 ├── tests/
+│   ├── combat_sprites.rs
 │   ├── stage_maps.rs
 │   └── viewer_wayland.rs
 ├── tools/
+│   ├── danmaku/
 │   └── mold/
 │       ├── SHA256SUMS
 │       └── VERSION
@@ -79,6 +88,14 @@ compact and omits build output such as `target/`.
 
 ## Path responsibilities
 
+- `assets/combat/` holds the rehearsal strips, manifest, firing source,
+  baseline pack, and selected artwork in `source/`. The `campaign/` directory
+  holds the map assignments, two additional attack packs, tactics, and
+  recordings. The [campaign guide](campaign-fleet.md) links the formation reel,
+  contact sheet, and full-size boss designs.
+- `tests/combat_sprites.rs` checks real pixels, strips, metadata, and the
+  campaign firing points throughout each animation.
+- `tools/danmaku/` holds the rehearsal field and the campaign path adapter.
 - `.cargo/config.toml`: Configures Cargo defaults for local development,
   including the Linux linker and the thread development flag.
 
@@ -154,6 +171,9 @@ compact and omits build output such as `target/`.
 
 ## Ownership boundaries
 
+- Keep the shared game and film combat strips, compiled packs, and input
+  recordings in `assets/combat/`. The [Flight Line guide](combat-sprites.md)
+  links the standalone sprite archive.
 - Keep Tiled maps and tilesets in `assets/stages/`. The `masks/` directory
   holds terrain stencils, `motion/` holds sprite strips and flow fields, and
   `models/` holds art prompts, materials, prototypes, and the lossless artwork
