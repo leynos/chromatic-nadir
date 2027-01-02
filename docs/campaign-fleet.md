@@ -109,9 +109,10 @@ studies. PixelLab supplied the regular enemies and converted the thirteen
 articulated parts, local lighting, and Sculta models for the
 [bucket wheel][digger], [radar][dish], and [turbine][runner].
 
-The stage assignments belong to Flight Line. The
-[desktop viewer](users-guide.md#explore-the-stages) shows the scenery and its
-own background actors.
+The [rehearsal guide](developers-guide.md#author-and-evaluate-a-rehearsal)
+explains how to reproduce the attacks and recordings. The stage assignments
+belong to Flight Line. The [desktop viewer](users-guide.md#explore-the-stages)
+shows the scenery and its own background actors.
 
 [site]: https://chromatic-nadir-flight-line.leynos.chatgpt.site
 [sheet]: campaign-fleet.png

@@ -15,6 +15,11 @@ Run `cargo run --locked -p nadir-flight --bin danmaku -- watch moongate` to
 replay Hong Kong's boss in the [headless Rust engine](docs/headless-engine.md).
 The command prints a flight summary. Add `--trace` to inspect each tick.
 
+[Design a wave](docs/danmaku-policy.md), try the
+[pattern compiler](docs/danmaku-language.md), or run `make replay-danmaku` and
+open `target/scarab.html` to see why two dodges that reach the same place can
+have [different outcomes](docs/danmaku-graphs.md).
+
 This is a generated project using [Copier](https://copier.readthedocs.io/).
 
 This project relies on the Polonius alpha borrow checker, the default on the

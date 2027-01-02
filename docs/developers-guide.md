@@ -71,7 +71,8 @@ Wayland connection and no X11 socket connections.
 
 ## Work on the headless flight engine
 
-The [engine guide](headless-engine.md) describes the workspace. All three new
+The [engine guide](headless-engine.md) describes the workspace and its
+[architecture decision](adrs/adr-0002-headless-flight-engine.md). All three new
 packages and the original application are default workspace members. Use `-p`
 for a focused build. The original `cargo run` default and the `map-viewer`
 command still work.
@@ -96,6 +97,78 @@ entity component system, and time crates with standard library support. It has
 no rendering plugin. Install a window or pixel renderer separately in a host
 that needs one. Keep host input and observation systems in the ordered fixed
 sets. A display frame can span several ticks.
+
+## Author and evaluate a rehearsal
+
+Start with the [pattern policy](danmaku-policy.md) and the repository
+[danmaku-design skill](../.agents/skills/danmaku-design/SKILL.md). Use
+`$danmaku-design` in a supporting agent or follow its workshop directly. The
+[firing language](danmaku-language.md) and
+[proposed decision](adrs/adr-0001-shared-pattern-experiments.md) describe the
+boundary between authors, the development compiler, the field, and consumers.
+
+Run the following checks from the checkout root. The first one verifies that
+the ordered source regenerates the exact compiled rehearsal pack. Use Bash with
+pipeline failure propagation to catch a failed producer.
+
+```sh
+set -eo pipefail
+pack=assets/combat/patterns
+cargo run --locked --quiet --example danmaku-compile < "$pack.dmk" | cmp - "$pack.json"
+make test-danmaku
+make replay-danmaku
+```
+
+The two Make targets use the Node.js standard library. The recorded evidence
+includes source digests and the runtime version. Use 26.13.0 for byte
+comparisons. The test target uses `unzip` to check the downloadable archive
+against the sheets, scripts, field, and fresh demonstration tapes. It uses
+`cmp` for the recorded evidence. It runs the Rust compiler example, combat
+tests, engine crates, and harbour example under the pinned toolchain, with the
+same inherited flags, development threads, default code generation backend, and
+Linux linker as `make test`. It builds the locked `danmaku` binary before
+[comparing traces](headless-engine.md#check-replay-agreement). No test process
+needs to start Cargo. The replay target needs no compiler. It replaces
+`target/scarab.html` only after a successful export. Neither target changes the
+viewer build, the default test lane, or the deployed site.
+
+Keep inputs to `tools/danmaku/field.mjs` at the
+[trusted compiler boundary](danmaku-language.md#check-the-integration-boundary).
+The browser and test pilots supply one digital input per tick. The field owns
+emission, motion, and swept contact. Trial code owns the observation window,
+decision costs, and evidence. The replay page uses rounded snapshots only for
+drawing. Reproduce the nine baseline recordings with the first command below.
+The second reproduces the 33 campaign recordings with the same delayed pilot.
+
+```sh
+set -eo pipefail
+node tools/danmaku/trials/run.mjs watch | cmp - assets/combat/watch.json
+node tools/danmaku/record-campaign.mjs | cmp - assets/combat/campaign/watch.json
+```
+
+The [campaign roster](campaign-fleet.md) associates the original script ID with
+the artwork and recording. Keep this lookup outside the simulation. Gallery,
+recorder, and test code call `flightPattern(script, tactics)` from
+`tools/danmaku/campaign.mjs` to reuse a supported movement path. For example,
+Pipit gets `id: 'tern'` and `sprite: 'pipit'` with its own rules. The nine
+baseline scripts pass through unchanged. The field still rejects unknown
+movement IDs. Use the adapter only with compiled scripts and the checked
+tactics table.
+
+`make test-danmaku` compiles both campaign sources with the same locked
+compiler example and checks their JSON byte for byte. It verifies the stage
+assignments, weapon offsets, cue windows, and replays. An attack may coincide
+with any animation frame, so keep the pixel at each muzzle fully opaque in
+every cel. Test clips on both mirrored starts before replacing any file in the
+offline archive.
+
+For a changed hypothesis keep the frozen sources and evidence available.
+Version the [paired experiment](danmaku-evaluation.md) or
+[graph experiment](danmaku-graphs.md), record fresh disjoint starts, and lock
+discovery choices before opening the new comparison. A changed digest calls for
+investigation. Replacing it alone loses the link to the recorded pilot inputs.
+The separate Hong Kong fixture can exercise new ideas without altering the
+released set.
 
 ## Local Workflow
 

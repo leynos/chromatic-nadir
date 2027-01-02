@@ -75,6 +75,12 @@ the recorded dodge or steer with the arrow keys or a drag. Hold Shift or tap
 take a hit. Friendly fire demonstrates the weapon animations. The desktop map
 viewer retains its scenery controls.
 
+For a local comparison without a server, run `make replay-danmaku` with Node.js
+and open `target/scarab.html`. Select **Aiming**, then **Meet**, and follow the
+marked dart. In **Tuning**, switch the starting tick of the move to see how a
+slower wave changes the safe route. The [experiment guide](danmaku-graphs.md)
+explains the results.
+
 ## Replay a flight without a display
 
 Run these commands from the checkout. The first replays the recorded Bastion
@@ -207,6 +213,12 @@ The generated `Makefile` exposes these public targets:
   With nextest and compile-time contract targets, the default run leaves them
   to the UI lane; the `cargo test` fallback has no filter syntax and runs them
   as ordinary tests.
+- `make replay-danmaku` builds a local interactive comparison from the game
+  artwork and recorded experiments.
+- `make test-danmaku` runs the sprite, compiler, flight, and self-play checks.
+  It compares Rust and JavaScript traces and reproduces the evidence. Use
+  Node.js 26.13.0, `unzip`, and `cmp`. Both danmaku targets are optional and
+  separate from `make all`.
 - `make test-ui` runs compile-time contract targets named
   `tests/compile_*.rs`, or reports an intentional no-op when there are none. It
   runs `make test-ui-warmup` first, so a cold nested build is never timed. With

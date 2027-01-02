@@ -1,7 +1,7 @@
 # Run a danmaku flight in Rust
 
 The headless engine flies one enemy against one pilot. It accepts the same
-version 1 firing patterns and digital controls as
+[version 1 firing patterns](danmaku-language.md) and digital controls as
 [Flight Line](combat-sprites.md). It can play a recording, stop on a collision,
 or fork a live encounter to compare two decisions. The command needs no window,
 graphics driver, audio device, or JavaScript runtime.
@@ -58,8 +58,9 @@ cargo run --quiet --locked --example danmaku-compile < examples/danmaku-compile/
 complete request, including whitespace, can occupy up to 1,048,576 bytes.
 
 - `pack` holds a compiled document. The reader checks version 1, 60 Hz,
-  unique names, all scalar ranges, and the complete schedule bounds. An invalid
-  sibling also rejects the chosen pattern.
+  unique names, all scalar ranges, and the complete
+  [schedule bounds](danmaku-language.md#compile-and-bound-the-schedule). An
+  invalid sibling also rejects the chosen pattern.
 - `id` selects the pattern inside the supplied pack. `path` selects `tern`,
   `wasp`, `scarab`, `skate`, `ace`, `raptor`, `hermit`, `manta`, or `bastion`.
   A new attack can use an existing path without joining the catalogue.
@@ -114,18 +115,21 @@ The [example](../crates/flight/examples/harbour.rs) tests every departure tick
 from 110 to 200 on both mirrored starts. Each side has 61 safe departures in
 **three** inclusive windows, 110–128, 138–149, and 164–193. Treating the whole
 span as safe would lose pilots in both gaps. The result applies to this 20-tick
-slide and its fixed return.
+slide and its fixed return. See the
+[workshop](danmaku-policy.md#2-work-a-crossing-from-first-cue-to-recovery) for
+other routes and shortcuts.
 
 The example advances one stationary prefix, clones the complete state before
 each decision, and tries the slide on the copy. The immutable schedule is
 shared. Each fork owns its clock, pilot, enemy, ordered live shots, running
 shot number, and first contact. A returned pilot position alone is an unsafe
-graph key. Two routes can leave differently aimed bullets behind. An external
-policy with memory must fork that memory too.
+[graph key](danmaku-state-graph.md). Two routes can leave differently aimed
+bullets behind. An external policy with memory must fork that memory too.
 
 ## Use the domain and its ports
 
-Dependencies point from each adapter to the domain.
+[ADR 0002](adrs/adr-0002-headless-flight-engine.md) records the ownership
+decision. Dependencies point from each adapter to the domain.
 
 | Owner                                                 | Boundary                                              | Callers                                   |
 | ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------- |
@@ -156,7 +160,7 @@ checks the 32-bit clock before calling either port.
 3. Lock aim against the old player position. Emit in source and fan order,
    clamp player movement, test relative swept discs, and retire shots. At equal
    hit ticks the lowest birth number wins. A shot gets its last contact test at
-   age 360.
+   age 360. See the [rules](danmaku-language.md).
 4. Commit the new boundary and observe it. An observer failure leaves the
    step committed. The driver reports the tick and cause without retrying
    either port. A resumed drive observes that boundary again.
@@ -187,3 +191,27 @@ pause, catch-up, and replacement without opening a window.
 The map viewer still shows scenery. The film uses scripted choreography. Player
 weapons, enemy damage, phase changes, and multi-enemy stage scheduling remain
 outside the single-emitter simulation.
+
+## Check replay agreement
+
+Run `make test-danmaku` for the full comparison and the frozen JavaScript
+studies. To test the release binary directly, use Node.js 26.13.0 from the
+checkout root after building the command.
+
+```sh
+node tools/danmaku/native-parity.mjs target/release/danmaku --exact
+```
+
+The [comparison](../tools/danmaku/native-parity.mjs) checks each boundary
+against [Flight Line's field](../tools/danmaku/field.mjs). It exercises
+recordings, reflections, stationary pilots, varied holds, tangencies, maximum
+density, and retirement near the playfield edge. The default tolerance is 10⁻⁸
+for position and velocity components only. `--exact` requires numerical
+equality for those components too. The order, hit verdict, and all other fields
+must always match exactly.
+
+For reproducibility keep the engine build, target, maths implementation, pack,
+path, seed, and input tape together. A comparison on one machine establishes
+agreement on the tested corpus. Different processor features and JavaScript
+runtimes can round trigonometric functions differently. A last-bit change at an
+edge can change the retirement tick.

@@ -1,0 +1,356 @@
+{
+  "version": "transfer-1",
+  "choices": "176528b6ddd9119cad51ac9eb30d97b1e517ab733e321b97717a106bddce2726",
+  "routes": "d5c71f810de76259003bade3031696250e66a4ef732de17024dd6d86d3701ce6",
+  "source": "1a3d7036ed0f96a4a2ce651ea298431d847bfe9bf0523cdea3b42a37eb5eff91",
+  "seeds": [
+    8000,
+    8037,
+    8074,
+    8111,
+    8148,
+    8185,
+    8222,
+    8259,
+    8296,
+    8333,
+    8370,
+    8407,
+    8444,
+    8481,
+    8518,
+    8555,
+    8592,
+    8629,
+    8666,
+    8703,
+    8740,
+    8777,
+    8814,
+    8851
+  ],
+  "budget": 2160,
+  "cost": {
+    "graph": 570240,
+    "stream": 93255,
+    "checkStream": 93255,
+    "sourceReplay": 188295,
+    "transfer": 296200,
+    "tail": 137539
+  },
+  "tapes": "0a922fc8dfee795b3cb72c0547af6dafd32a8dcb4c8df4208b5e0199f6426776",
+  "attacks": {
+    "tern": {
+      "settings": {
+        "authored": "0,0",
+        "nearest": "-1,0",
+        "respond": "-1,0"
+      },
+      "graph": {
+        "0,0": {
+          "changes": "212122122121122222212222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-1,0": "LLELEELLLLLELLLLLLLLLEEL"
+          }
+        },
+        "-1,0": {
+          "changes": "212122122121121112122222",
+          "to": {
+            "0,0": "LLLLLLLLELLLLLEELLELLLLE",
+            "-1,0": "LLLLLLLLLLLLLLLLLLLLLLLL"
+          }
+        }
+      },
+      "stream": {
+        "0,0": {
+          "changes": "222222222222222222222222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-1,0": "LLLLLLLLLLLLLLLLLLLLLLLL"
+          }
+        },
+        "-1,0": {
+          "changes": "222222222222222222222222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-1,0": "LLLLLLLLLLLLLLLLLLLLLLLL"
+          }
+        }
+      },
+      "census": {
+        "0,0": {
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "sharedWithAuthored": 24,
+          "clean": 211,
+          "held": 0,
+          "played": 335176,
+          "tail": 6577
+        },
+        "-1,0": {
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "sharedWithAuthored": 24,
+          "clean": 251,
+          "held": 0,
+          "played": 344395,
+          "tail": 8757
+        }
+      }
+    },
+    "scarab": {
+      "settings": {
+        "authored": "0,0",
+        "nearest": "-2,0",
+        "respond": "-3,0"
+      },
+      "graph": {
+        "0,0": {
+          "changes": "211121111121221222212222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-2,0": "EELELLLLLL+LEELLELEELL+L",
+            "-3,0": "LLL+LELLLL+EEELLLLEE+LEE"
+          }
+        },
+        "-2,0": {
+          "changes": "211111112221221222222222",
+          "to": {
+            "0,0": "LLEEELLELELLEEELLELLLLLE",
+            "-2,0": "LLLLLLLL+LLLLLLLLLLLLL+L",
+            "-3,0": "LLELELELELLEEELLLLEE+L+E"
+          }
+        },
+        "-3,0": {
+          "changes": "211121111222222212212222",
+          "to": {
+            "0,0": "ELELLEEEEELELLELEEELLLEL",
+            "-2,0": "LELLLELLEELEL+LLLLELLLEL",
+            "-3,0": "LLLLLLLLLLL+L+LLLL+L+L+L"
+          }
+        }
+      },
+      "stream": {
+        "0,0": {
+          "changes": "222222222222222222222222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-2,0": "LLLLLLLLLLLLLLLLLLLELLLL",
+            "-3,0": "LLLLLLLLLLELLELEELLELLLL"
+          }
+        },
+        "-2,0": {
+          "changes": "222222222222222222222222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-2,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-3,0": "LLLLLLLLLLLLLLLLLLLLLLLL"
+          }
+        },
+        "-3,0": {
+          "changes": "222222222222222222222222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-2,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-3,0": "LLLLLLLLLLLLLLLLLLLLLLLL"
+          }
+        }
+      },
+      "census": {
+        "0,0": {
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "sharedWithAuthored": 24,
+          "clean": 430,
+          "held": 0,
+          "played": 427839,
+          "tail": 53435
+        },
+        "-2,0": {
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "sharedWithAuthored": 24,
+          "clean": 500,
+          "held": 0,
+          "played": 449070,
+          "tail": 64039
+        },
+        "-3,0": {
+          "reachable": "LLL+LLLLLL+LLLLLLLLL+LLL",
+          "sharedWithAuthored": 24,
+          "clean": 529,
+          "held": 3,
+          "played": 461808,
+          "tail": 73768
+        }
+      }
+    },
+    "skate": {
+      "settings": {
+        "authored": "0,0",
+        "nearest": "-2,0",
+        "respond": "3,0"
+      },
+      "graph": {
+        "0,0": {
+          "changes": "222112112121222222112222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-2,0": "LEELLLLELLLLLEELEELLEELL",
+            "3,0": "EEELLLELEEELEELELELELLLL"
+          }
+        },
+        "-2,0": {
+          "changes": "222112211121221212212222",
+          "to": {
+            "0,0": "LLEELLLLELELELEELLELLELE",
+            "-2,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "3,0": "EELELELLELELEEEEELLEEEEL"
+          }
+        },
+        "3,0": {
+          "changes": "222112111111222222212221",
+          "to": {
+            "0,0": "ELELLLELELLLELLEELLEELEE",
+            "-2,0": "LLLLLLEELLELELEEEEEEEELE",
+            "3,0": "LLLLLLLLLLLLLLLLLLLLLLLL"
+          }
+        }
+      },
+      "stream": {
+        "0,0": {
+          "changes": "222222222222222222222222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-2,0": "LELLLLELLLELLLLEELEEEELE",
+            "3,0": "LLLLLLLLLLLLLLLLLLLLLELL"
+          }
+        },
+        "-2,0": {
+          "changes": "222222222222222222222222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-2,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "3,0": "LELLLELELLLELLLLLLLLLLLL"
+          }
+        },
+        "3,0": {
+          "changes": "222222222222222222222222",
+          "to": {
+            "0,0": "LLELLLELLLELELLLLLEEEELE",
+            "-2,0": "LLELLLELLEELELLELLEEEELE",
+            "3,0": "LLLLLLLLLLLLLLLLLLLLLLLL"
+          }
+        }
+      },
+      "census": {
+        "0,0": {
+          "reachable": "LLLLLLLLLLLLLLLLLELLLLLL",
+          "sharedWithAuthored": 23,
+          "clean": 195,
+          "held": 0,
+          "played": 352955,
+          "tail": 19739
+        },
+        "-2,0": {
+          "reachable": "ELLLLLLLLLLLELLLLELLLLLL",
+          "sharedWithAuthored": 19,
+          "clean": 199,
+          "held": 0,
+          "played": 372115,
+          "tail": 24338
+        },
+        "3,0": {
+          "reachable": "LLLLLLLLLLLLELLLLELLLLLL",
+          "sharedWithAuthored": 19,
+          "clean": 155,
+          "held": 0,
+          "played": 326514,
+          "tail": 14864
+        }
+      }
+    },
+    "raptor": {
+      "settings": {
+        "authored": "0,0",
+        "nearest": "-1,0",
+        "respond": "-3,0"
+      },
+      "graph": {
+        "0,0": {
+          "changes": "221211112221122222222222",
+          "to": {
+            "0,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-1,0": "LELLLLLLLLELLLLLELLLELEE",
+            "-3,0": "LLLELLLLLEEELEEEEEEELELE"
+          }
+        },
+        "-1,0": {
+          "changes": "211221212221112222122222",
+          "to": {
+            "0,0": "LLLLEEELEEEELELEELEELLEE",
+            "-1,0": "LLLLLLLLLLLLLLLLLLLLLLLL",
+            "-3,0": "LLLEELELLELELLEEEEEELLLE"
+          }
+        },
+        "-3,0": {
+          "changes": "211122212222121122222222",
+          "to": {
+            "0,0": "EELEEEELLEEELLEEEEELLELL",
+            "-1,0": "EELEEEELEEEELEEELEEELELE",
+            "-3,0": "LLLLLLLLLLLLLLLLLLLLLLLL"
+          }
+        }
+      },
+      "stream": {
+        "0,0": {
+          "changes": "22222222X22X2XXX222XX222",
+          "to": {
+            "0,0": "LLLLLLLLELLELEEELLLEELLL",
+            "-1,0": "EEEEELEL-LL-L---LLE--EEE",
+            "-3,0": "EEEEEEEE-EE-L---EEE--EEE"
+          }
+        },
+        "-1,0": {
+          "changes": "222222222222X222222222X2",
+          "to": {
+            "0,0": "LLLLLLLLLLLL-LELELELLL-L",
+            "-1,0": "LLLLLLLLLLLLELLLLLLLLLEL",
+            "-3,0": "EEEEEEEEEEEL-EEEEEELEE-E"
+          }
+        },
+        "-3,0": {
+          "changes": "X2222222X2222X2222222222",
+          "to": {
+            "0,0": "-LELELEL-LELL-EEEELELEEE",
+            "-1,0": "-LELLLLL-LLLL-ELEELLEEEE",
+            "-3,0": "ELLLLLLLELLLLELLLLLLLLLL"
+          }
+        }
+      },
+      "census": {
+        "0,0": {
+          "reachable": "LLLLLLLLLLLLLLLLLLELLELE",
+          "sharedWithAuthored": 21,
+          "clean": 80,
+          "held": 0,
+          "played": 270739,
+          "tail": 1592
+        },
+        "-1,0": {
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "sharedWithAuthored": 19,
+          "clean": 105,
+          "held": 0,
+          "played": 281921,
+          "tail": 2455
+        },
+        "-3,0": {
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "sharedWithAuthored": 21,
+          "clean": 161,
+          "held": 0,
+          "played": 309985,
+          "tail": 6109
+        }
+      }
+    }
+  }
+}

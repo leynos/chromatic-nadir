@@ -18,11 +18,13 @@ Start with [Bastion over Bondi Beach][crossing]. Scroll to **One dart, three
 routes**. Drag the time marker back to tick 144. The same dart is bearing down
 on all three fighters. Advance three ticks. The stationary pilot takes a hit.
 The two pilots who slid aside in focus clear the crossing. Try each choice in
-the flight above, then watch for the next wave.
+the flight above, then watch for the next wave. The [input history][loss]
+explains why the dart was already committed at tick 75.
 
 In [Scarab's replay][study], compare two approaches that reach the same
 position, or switch to **Tuning** to see what moving 24 ticks later changes.
-The dotted line shows the recorded path of a selected shot.
+The dotted line shows the recorded path of a selected shot. Build this page
+offline with `make replay-danmaku` and open `target/scarab.html`.
 
 - **Hangar** shows 28 regular enemies, 14 bosses, and three fighters. Choose
   a stage under **Sprite roster** to see its boss and escorts. Choose a craft,
@@ -120,7 +122,9 @@ and `watch.json` for the baseline. Find the additional scripts and recordings in
 `patterns/campaign/`, the path adapter in `patterns/campaign.mjs`, and the
 roster in `game/campaign/stages.json`. Each input row is
 `[duration, dx, dy, focus]`. Repeat that input for the given number of ticks.
-Each recorded flight runs for 720 ticks at 60 Hz.
+Each recorded flight runs for 720 ticks at 60 Hz. See
+[the language](danmaku-language.md) to write a wave and
+[the game proposal](danmaku-policy.md) to judge it.
 
 [site]: https://chromatic-nadir-flight-line.leynos.chatgpt.site
 [moon]: https://chromatic-nadir-flight-line.leynos.chatgpt.site/#flight/moongate/ren/06
@@ -128,6 +132,7 @@ Each recorded flight runs for 720 ticks at 60 Hz.
 [crossing]: https://chromatic-nadir-flight-line.leynos.chatgpt.site/#flight/bastion/miki/02
 [pack]: chromatic-nadir-sprites.zip
 [manifest]: ../assets/combat/manifest.json
+[loss]: danmaku-evaluation.md#reproduce-the-first-loss
 [viewer]: users-guide.md#explore-the-stages
 [field]: ../tools/danmaku/field.mjs
 [sources]: ../assets/combat/source/

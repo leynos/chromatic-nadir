@@ -92,7 +92,9 @@ original size.
   over them.
 - The hidden `Flight plan` object layer marks suggested encounters, paths,
   and hazard areas. These are design annotations. The viewer does not run
-  combat, collision, scoring, rescue, or boss logic.
+  combat, collision, scoring, rescue, or boss logic. The
+  [pattern policy](danmaku-policy.md) proposes how to bind those annotations to
+  specific attacks.
 
 ## Editing moving scenery
 

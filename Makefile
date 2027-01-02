@@ -2,6 +2,7 @@
 
 SHELL := bash
 
+.PHONY: test-danmaku replay-danmaku
 
 TARGET ?= chromatic_nadir
 
@@ -121,6 +122,38 @@ test: export RUSTFLAGS := $(DEV_RUST_FLAGS)
 test: ## Run tests with warnings treated as errors
 	PATH="$(BUILD_TOOLS_PATH)" $(CARGO) $(TEST_CMD) $(TEST_FLAGS) $(TEST_UI_EXCLUDE) $(BUILD_JOBS)
 	PATH="$(BUILD_TOOLS_PATH)" RUSTDOCFLAGS="$(RUSTDOC_FLAGS)" $(CARGO) test --doc --workspace --all-features
+
+# Run the offline rehearsal explicitly. Building the viewer never requires Node.
+test-danmaku: check-build-tools
+test-danmaku: export RUSTFLAGS := $(DEV_RUST_FLAGS)
+test-danmaku: ## Check sprites, compiler, Rust and JavaScript flights, and self-play results
+	PATH="$(BUILD_TOOLS_PATH)" $(CARGO) test --locked -p chromatic_nadir --test combat_sprites --example danmaku-compile
+	PATH="$(BUILD_TOOLS_PATH)" $(CARGO) test --locked -p nadir-danmaku -p nadir-flight -p nadir-flight-bevy
+	PATH="$(BUILD_TOOLS_PATH)" $(CARGO) test --locked -p nadir-flight --example harbour
+	PATH="$(BUILD_TOOLS_PATH)" $(CARGO) build --locked -p nadir-flight --bin danmaku
+	node tools/danmaku/native-parity.mjs target/debug/danmaku
+	@set -euo pipefail; for name in enemies bosses; do \
+	  pack="assets/combat/campaign/$$name"; \
+	  echo "Checking compiled $$pack.json"; \
+	  PATH="$(BUILD_TOOLS_PATH)" $(CARGO) run --quiet --locked --example danmaku-compile \
+	    < "$$pack.dmk" | cmp - "$$pack.json"; \
+	done
+	cd tools/danmaku && node --test *.test.mjs trials/*.test.mjs graphs/*/*.test.mjs
+	@set -euo pipefail; cd tools/danmaku; \
+	for study in trials graphs/state graphs/search graphs/transfer graphs/responses; do \
+	  echo "Reproducing $$study"; \
+	  node "$$study/run.mjs" evidence | cmp - "$$study/evidence.json"; \
+	done; \
+	cd graphs/tuning; \
+	echo "Verifying the selection before scoring reserved starts"; \
+	node discovery.mjs | cmp - choices.json; \
+	node audit.mjs | cmp - heldout.json
+
+replay-danmaku: ## Build the two offline Scarab replays in target/scarab.html
+	@set -eu; mkdir -p target; stage="$$(mktemp target/scarab.XXXXXXXX)"; \
+	trap 'rm -f "$$stage"' EXIT; \
+	node tools/danmaku/graphs/replay/export.mjs > "$$stage"; \
+	mv "$$stage" target/scarab.html
 
 # Compile-time contract tests build nested Cargo projects, so the lane runs
 # them on their own instead of inside the instrumented coverage build. It is
