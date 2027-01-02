@@ -191,6 +191,11 @@ binding must also identify the pack.
 }
 ```
 
+The [live combat proposal](live-combat-design.md) tests a different choice. It
+assigns one cue to Kite and one to Lantern. Replacing the record above with
+that pair lets the second aircraft fire while the first is still on screen.
+Keep the two exercises separate.
+
 Trigger on the camera's first northbound crossing of the marker's Y coordinate
 with its leading edge. Process skipped rows in travel order. Reserve the
 consumed IDs together and save the set in checkpoints. Do not retrigger on

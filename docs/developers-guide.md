@@ -144,6 +144,15 @@ no rendering plugin. Install a window or pixel renderer separately in a host
 that needs one. Keep host input and observation systems in the ordered fixed
 sets. A display frame can span several ticks.
 
+## Check the proposed stage design
+
+Use the [Hong Kong crossing](live-combat-design.md) to compare stage timing and
+weapon assumptions. Run `make test-danmaku` to include the checks with the
+existing trials. The [specimen](examples/hong-kong-rooftops.json) is design
+data. The Rust command continues to accept single-flight recordings. Keep the
+[stage decision](adrs/adr-0003-shared-stage-clock.md) proposed until a shared
+transition has been tested across the planned hosts.
+
 ## Author and evaluate a rehearsal
 
 Start with the [pattern policy](danmaku-policy.md) and the repository
