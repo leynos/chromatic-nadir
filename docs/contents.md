@@ -9,8 +9,6 @@ documentation set.
   escorts, with a short reel and a flight link for each encounter.
 - [Flight Line](combat-sprites.md) opens the interactive showcase, the offline
   sprite pack, and the guide to drawing the 56 sheets.
-- [Headless flight engine](headless-engine.md) runs a recording, compares
-  decisions, and explains how to connect a Rust pilot or a Bevy host.
 - [Stage maps](stage-maps.md) links to the flights, comparisons, and source
   artwork and explains how to edit the layers.
 - [User guide](users-guide.md) explains how to use the generated project and
@@ -24,6 +22,28 @@ documentation set.
   for Comments (RFC), and roadmap conventions used by this documentation set.
 - [Polonius borrow-checker policy](polonius.md) records the nightly compiler
   contract, borrow-centric design rules, and audit tags used by this project.
+
+## Designing and checking enemy fire
+
+- [Pattern design skill](../.agents/skills/danmaku-design/SKILL.md) gives an
+  agent worked examples of movement, emitter maths, and difficulty review.
+- [Game policy](danmaku-policy.md) proposes encounters for each stage and
+  works through a Hong Kong crossing with two successful routes.
+- [Firing language](danmaku-language.md) defines the grammar, compiler,
+  firing clock, and limits of the executable prototype.
+- [Headless flight engine](headless-engine.md) runs a recording, compares
+  decisions, and explains how to connect a Rust pilot or a Bevy host.
+- [Headless engine decision](adrs/adr-0002-headless-flight-engine.md)
+  records why the domain owns each tick and its adapters own scheduling and
+  input.
+- [Shared pattern experiments](adrs/adr-0001-shared-pattern-experiments.md)
+  records the proposed decision to share one rehearsal field.
+- [Paired pilot evaluation](danmaku-evaluation.md) compares nine attacks,
+  eight pilots, and two speed settings. Start here to reproduce a single hit.
+- [Graph exploration](danmaku-graphs.md) compares the tuning methods and
+  brings together the
+  [state](danmaku-state-graph.md), [route search](danmaku-route-search.md), [transfer](danmaku-transfer.md),
+  and [best reply](danmaku-responses.md) studies.
 
 ## Rust reference material
 

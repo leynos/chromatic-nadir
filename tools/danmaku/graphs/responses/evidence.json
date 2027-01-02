@@ -1,0 +1,179 @@
+{
+  "lock": "5a2d524d2eaa98cc5625f676ca81b8fb136f15738ff5a64e7aa3bf48526b4562",
+  "discoveryCost": {
+    "tapes": 38064,
+    "controls": 1872,
+    "tapeTicks": 10610508,
+    "controlTicks": 671662,
+    "checkTicks": 671662,
+    "tailTicks": 0
+  },
+  "seeds": [
+    12000,
+    12041,
+    12082,
+    12123,
+    12164,
+    12205,
+    12246,
+    12287,
+    12328,
+    12369,
+    12410,
+    12451,
+    12492,
+    12533,
+    12574,
+    12615,
+    12656,
+    12697,
+    12738,
+    12779,
+    12820,
+    12861,
+    12902,
+    12943
+  ],
+  "cost": {
+    "tapes": 11712,
+    "controls": 576,
+    "tapeTicks": 2723705,
+    "controlTicks": 204887,
+    "checkTicks": 204887,
+    "tailTicks": 160583
+  },
+  "attacks": {
+    "tern": {
+      "choices": {
+        "authored": "0,0",
+        "fixed": "2,0",
+        "exact": "2,0"
+      },
+      "rows": {
+        "0,0": {
+          "key": "0,0",
+          "fixed": 19,
+          "exact": 24,
+          "successes": 236,
+          "reader": 24,
+          "near": 24,
+          "stream": 24,
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "held": 0,
+          "bestTicks": 10121
+        },
+        "2,0": {
+          "key": "2,0",
+          "fixed": 14,
+          "exact": 24,
+          "successes": 123,
+          "reader": 24,
+          "near": 24,
+          "stream": 24,
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "held": 0,
+          "bestTicks": 9575
+        }
+      }
+    },
+    "scarab": {
+      "choices": {
+        "authored": "0,0",
+        "fixed": "1,0",
+        "exact": "1,0"
+      },
+      "rows": {
+        "0,0": {
+          "key": "0,0",
+          "fixed": 19,
+          "exact": 24,
+          "successes": 455,
+          "reader": 24,
+          "near": 24,
+          "stream": 24,
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "held": 0,
+          "bestTicks": 12113
+        },
+        "1,0": {
+          "key": "1,0",
+          "fixed": 17,
+          "exact": 24,
+          "successes": 443,
+          "reader": 24,
+          "near": 24,
+          "stream": 24,
+          "reachable": "LLLLLLLLLLLLLLLLLLLLLLLL",
+          "held": 0,
+          "bestTicks": 11760
+        }
+      }
+    },
+    "skate": {
+      "choices": {
+        "authored": "0,0",
+        "fixed": "0,0",
+        "exact": "2,0"
+      },
+      "rows": {
+        "0,0": {
+          "key": "0,0",
+          "fixed": 11,
+          "exact": 23,
+          "successes": 241,
+          "reader": 24,
+          "near": 24,
+          "stream": 22,
+          "reachable": "LLLLLLLELLLLLLLLLLLLLLLL",
+          "held": 0,
+          "bestTicks": 11223
+        },
+        "2,0": {
+          "key": "2,0",
+          "fixed": 11,
+          "exact": 23,
+          "successes": 212,
+          "reader": 24,
+          "near": 24,
+          "stream": 23,
+          "reachable": "LLLLLLLELLLLLLLLLLLLLLLL",
+          "held": 0,
+          "bestTicks": 10940
+        }
+      }
+    },
+    "raptor": {
+      "choices": {
+        "authored": "0,0",
+        "fixed": "2,0",
+        "exact": "2,0"
+      },
+      "rows": {
+        "0,0": {
+          "key": "0,0",
+          "fixed": 8,
+          "exact": 20,
+          "successes": 72,
+          "reader": 24,
+          "near": 24,
+          "stream": 18,
+          "reachable": "LLLEELLLLLLELLLELLLLLLLL",
+          "held": 0,
+          "bestTicks": 9088
+        },
+        "2,0": {
+          "key": "2,0",
+          "fixed": 5,
+          "exact": 17,
+          "successes": 46,
+          "reader": 24,
+          "near": 24,
+          "stream": 16,
+          "reachable": "LLLEELLLLLLELELELLELLLLE",
+          "held": 0,
+          "bestTicks": 8627
+        }
+      }
+    }
+  }
+}

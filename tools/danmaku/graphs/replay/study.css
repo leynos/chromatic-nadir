@@ -1,0 +1,108 @@
+/* Keep the two fields side by side even on a phone. */
+:root {
+  --petrol: #006c68;
+  --indigo: #262781;
+  --ink: #191a32;
+  --label: #53546b;
+  --line: #d4d0c6;
+  --red: #c32522;
+  font: 700 17px/1.46 Nunito, "Trebuchet MS", system-ui, sans-serif;
+  color: var(--ink);
+  background: #faf7ed;
+}
+* { box-sizing: border-box }
+body, figure, p, h1, h2 { margin: 0 }
+[hidden] { display: none !important }
+button, a, label, input, select { cursor: pointer; font: inherit; color: inherit; accent-color: var(--petrol) }
+button, a, select { touch-action: manipulation; font-weight: 900 }
+:focus-visible { outline: 3px solid #145acb; outline-offset: 3px }
+button, select { background: transparent; border: 0; min-height: 42px; padding: 0 12px }
+button:disabled { opacity: .4; cursor: auto }
+a { text-decoration: none; color: var(--petrol) }
+a:hover { text-decoration: underline }
+main, header { width: min(92%,1200px); margin: 0 auto }
+header { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 83px;
+  border-bottom: 1px solid var(--line) }
+nav { display: flex; gap: 16px }
+nav button { font: 700 17px Poppins, system-ui, sans-serif; letter-spacing: -.04em }
+nav button[aria-pressed=true], nav button:hover { color: var(--red) }
+nav button[aria-pressed=true] { box-shadow: inset 0 -4px var(--red) }
+.save { justify-self: end; color: var(--indigo); font-size: 16px }
+main { display: grid; grid-template-columns: minmax(280px, .83fr) minmax(0, 1.58fr);
+  gap: 36px 5%; padding: 36px 0 45px }
+#intro { padding-top: 13px }
+.eyebrow { display: flex; align-items: center; gap: 16px; font-size: 15px; color: var(--label) }
+.eyebrow b { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: white;
+  background: var(--red); padding: 4px 16px; border-radius: 22px }
+h1, h2 { color: var(--indigo); font-family: Poppins, system-ui, sans-serif; font-weight: 800;
+  line-height: 1.04; letter-spacing: -.055em }
+h1 { font-size: clamp(44px,4.45vw,62px); margin: 20px 0 18px }
+h2 { font-size: clamp(22px,2vw,28px); letter-spacing: -.042em; margin-bottom: 9px }
+#brief { font-size: 18px }
+#events, #options { display: flex; gap: 6px; flex-wrap: wrap; margin: 22px 0 }
+#events button, #options button { background: #eae8e1; color: var(--indigo); border-radius: 22px;
+  padding: 0 15px; font-size: 15px }
+#events button:is([aria-pressed=true],:hover) { color: white; background: var(--indigo) }
+#options button:is([aria-pressed=true],:hover) { color: white; background: var(--petrol) }
+#explanation { padding-top: 21px; border-top: 1px solid var(--line) }
+#explanation h2 { color: var(--petrol) }
+.screens { display: grid; grid-template-columns: 1fr 1fr; gap: 12px }
+figcaption, .actions, .timeline { display: flex; align-items: center }
+figcaption { justify-content: space-between; line-height: 1.2; margin-bottom: 10px }
+figcaption b { font-weight: 900; color: var(--indigo) }
+figcaption span { font-size: 15px; color: var(--petrol) }
+figcaption span.hit { color: var(--red) }
+canvas { display: block; width: 100%; height: auto; border-radius: 14px; image-rendering: pixelated;
+  background: #172c49 }
+figure p { text-align: center; font-size: 15px; margin: 8px 0 12px; color: var(--label);
+  font-variant-numeric: tabular-nums }
+.timeline { background: var(--ink); border-radius: 14px; padding: 7px 18px 7px 9px;
+  gap: 12px; color: #faf7ed; font-variant-numeric: tabular-nums; font-size: 16px }
+#play { min-width: 83px; background: #ffcf56; border-radius: 25px; color: var(--ink) }
+#time { flex: 1; min-width: 28px; width: 100%; height: 30px; margin: 0; accent-color: #ff695a }
+#clock { min-width: 67px; text-align: right }
+.actions { gap: 8px; margin-top: 12px; font-size: 16px }
+.actions label { display: inline-flex; align-items: center; gap: 5px; margin-right: auto }
+#solo { height: 18px; width: 18px }
+.actions :is(button,select) { border-radius: 12px; border: 1px solid #b7b3ae; padding: 0 12px;
+  min-width: 46px; color: var(--indigo) }
+.actions button:enabled:hover { background: #ebe8e1 }
+.lesson { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 24px;
+  display: grid; grid-template-columns: .83fr 1.58fr; gap: 5% }
+@media(max-width:950px) {
+  main { column-gap: 3%; grid-template-columns: 1fr 1.48fr }
+  figcaption { flex-wrap: wrap; gap: 5px }
+  .actions { gap: 5px }
+  main { font-size: 16px }
+}
+@media(max-width:800px) {
+  main, header { max-width: 650px }
+  header { min-height: 68px; font-size: 15px }
+  nav { gap: 5px }
+  nav button { padding: 0 6px; font-size: 15px }
+  main { display: flex; flex-direction: column; padding: 20px 0; gap: 18px }
+  #intro { display: contents }
+  .eyebrow { order: 0 }
+  h1 { order: 1; margin: -7px 0; font-size: clamp(32px,7vw,42px) }
+  #brief { order: 2; font-size: 16px }
+  #options { order: 3; margin: -5px 0 }
+  .studio { order: 4 }
+  #events { order: 5; margin: 0 }
+  #explanation { order: 6; padding: 4px 0; border: 0 }
+  .lesson { order: 7; display: block }
+}
+@media(max-width:520px) {
+  header { grid-template-columns: 1fr auto; gap: 6px; min-height: 62px }
+  .save { display: none }
+  figcaption { flex-direction: column; align-items: flex-start; font-size: 15px; gap: 2px }
+  figcaption span { font-size: 13px; min-height: 16px }
+  .screens { gap: 7px }
+  figure p { font-size: 13px }
+  canvas { border-radius: 9px }
+  .actions { font-size: 14px; gap: 4px }
+  .actions :is(button,select) { min-width: 37px; padding: 0 6px }
+  .timeline { padding: 6px 12px 6px 6px; gap: 6px; font-size: 14px }
+  #clock { min-width: 60px }
+  #play { min-width: 68px }
+  #events button, #options button { padding: 0 12px; font-size: 14px }
+}

@@ -1,0 +1,1257 @@
+{
+  "choices": "176528b6ddd9119cad51ac9eb30d97b1e517ab733e321b97717a106bddce2726",
+  "audit": "a8a5c9e3ec6d70fec111d07fc80aedf6de1dfcdaf1d4232cb531690ad8c34894",
+  "seeds": [
+    6001,
+    6032,
+    6063,
+    6094,
+    6125,
+    6156,
+    6187,
+    6218,
+    6249,
+    6280,
+    6311,
+    6342,
+    6373,
+    6404,
+    6435,
+    6466,
+    6497,
+    6528,
+    6559,
+    6590,
+    6621,
+    6652,
+    6683,
+    6714
+  ],
+  "policies": [
+    "park",
+    "left",
+    "right",
+    "sweep",
+    "L48",
+    "R48",
+    "L72",
+    "R72",
+    "L112",
+    "R112",
+    "reader",
+    "near",
+    "L60",
+    "R60",
+    "L90",
+    "R90"
+  ],
+  "scores": [
+    {
+      "method": "authored",
+      "order": null,
+      "horizon": 360,
+      "simple": {
+        "worst": 93,
+        "total": 357,
+        "gains": 0,
+        "losses": 0
+      },
+      "novel": {
+        "worst": 65,
+        "total": 202,
+        "gains": 0,
+        "losses": 0
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        20,
+        21,
+        18,
+        8,
+        11,
+        10,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "respond",
+      "order": 17,
+      "horizon": 360,
+      "simple": {
+        "worst": 85,
+        "total": 318,
+        "gains": 118,
+        "losses": 157
+      },
+      "novel": {
+        "worst": 71,
+        "total": 194,
+        "gains": 58,
+        "losses": 66
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        24,
+        21,
+        8,
+        9,
+        11,
+        7,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "nearest",
+      "order": 17,
+      "horizon": 360,
+      "simple": {
+        "worst": 87,
+        "total": 337,
+        "gains": 107,
+        "losses": 127
+      },
+      "novel": {
+        "worst": 59,
+        "total": 169,
+        "gains": 47,
+        "losses": 80
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        24,
+        21,
+        15,
+        6,
+        11,
+        5,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "scatter",
+      "order": 17,
+      "horizon": 360,
+      "simple": {
+        "worst": 89,
+        "total": 381,
+        "gains": 104,
+        "losses": 80
+      },
+      "novel": {
+        "worst": 68,
+        "total": 199,
+        "gains": 31,
+        "losses": 34
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        20,
+        21,
+        19,
+        8,
+        11,
+        5,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "respond",
+      "order": 43,
+      "horizon": 360,
+      "simple": {
+        "worst": 85,
+        "total": 318,
+        "gains": 118,
+        "losses": 157
+      },
+      "novel": {
+        "worst": 71,
+        "total": 194,
+        "gains": 58,
+        "losses": 66
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        24,
+        21,
+        8,
+        9,
+        11,
+        7,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "nearest",
+      "order": 43,
+      "horizon": 360,
+      "simple": {
+        "worst": 87,
+        "total": 337,
+        "gains": 107,
+        "losses": 127
+      },
+      "novel": {
+        "worst": 59,
+        "total": 169,
+        "gains": 47,
+        "losses": 80
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        24,
+        21,
+        15,
+        6,
+        11,
+        5,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "scatter",
+      "order": 43,
+      "horizon": 360,
+      "simple": {
+        "worst": 93,
+        "total": 422,
+        "gains": 157,
+        "losses": 92
+      },
+      "novel": {
+        "worst": 65,
+        "total": 182,
+        "gains": 34,
+        "losses": 54
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        24,
+        21,
+        19,
+        8,
+        11,
+        5,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "respond",
+      "order": 97,
+      "horizon": 360,
+      "simple": {
+        "worst": 85,
+        "total": 318,
+        "gains": 118,
+        "losses": 157
+      },
+      "novel": {
+        "worst": 71,
+        "total": 194,
+        "gains": 58,
+        "losses": 66
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        24,
+        21,
+        8,
+        9,
+        11,
+        7,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "nearest",
+      "order": 97,
+      "horizon": 360,
+      "simple": {
+        "worst": 87,
+        "total": 337,
+        "gains": 107,
+        "losses": 127
+      },
+      "novel": {
+        "worst": 59,
+        "total": 169,
+        "gains": 47,
+        "losses": 80
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        24,
+        21,
+        15,
+        6,
+        11,
+        5,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "scatter",
+      "order": 97,
+      "horizon": 360,
+      "simple": {
+        "worst": 94,
+        "total": 414,
+        "gains": 190,
+        "losses": 133
+      },
+      "novel": {
+        "worst": 69,
+        "total": 184,
+        "gains": 56,
+        "losses": 74
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        24,
+        21,
+        19,
+        9,
+        11,
+        5,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "method": "authored",
+      "order": null,
+      "horizon": 720,
+      "simple": {
+        "worst": 35,
+        "total": 86,
+        "gains": 0,
+        "losses": 0
+      },
+      "novel": {
+        "worst": 36,
+        "total": 103,
+        "gains": 0,
+        "losses": 0
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        17,
+        5,
+        5,
+        1,
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "respond",
+      "order": 17,
+      "horizon": 720,
+      "simple": {
+        "worst": 23,
+        "total": 61,
+        "gains": 24,
+        "losses": 49
+      },
+      "novel": {
+        "worst": 31,
+        "total": 71,
+        "gains": 15,
+        "losses": 47
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        6,
+        5,
+        2,
+        2,
+        7,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "nearest",
+      "order": 17,
+      "horizon": 720,
+      "simple": {
+        "worst": 24,
+        "total": 66,
+        "gains": 28,
+        "losses": 48
+      },
+      "novel": {
+        "worst": 29,
+        "total": 64,
+        "gains": 8,
+        "losses": 47
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        6,
+        5,
+        4,
+        0,
+        7,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "scatter",
+      "order": 17,
+      "horizon": 720,
+      "simple": {
+        "worst": 45,
+        "total": 112,
+        "gains": 45,
+        "losses": 19
+      },
+      "novel": {
+        "worst": 38,
+        "total": 106,
+        "gains": 3,
+        "losses": 0
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        17,
+        5,
+        15,
+        1,
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "respond",
+      "order": 43,
+      "horizon": 720,
+      "simple": {
+        "worst": 23,
+        "total": 61,
+        "gains": 24,
+        "losses": 49
+      },
+      "novel": {
+        "worst": 31,
+        "total": 71,
+        "gains": 15,
+        "losses": 47
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        6,
+        5,
+        2,
+        2,
+        7,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "nearest",
+      "order": 43,
+      "horizon": 720,
+      "simple": {
+        "worst": 24,
+        "total": 66,
+        "gains": 28,
+        "losses": 48
+      },
+      "novel": {
+        "worst": 29,
+        "total": 64,
+        "gains": 8,
+        "losses": 47
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        6,
+        5,
+        4,
+        0,
+        7,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "scatter",
+      "order": 43,
+      "horizon": 720,
+      "simple": {
+        "worst": 37,
+        "total": 108,
+        "gains": 69,
+        "losses": 47
+      },
+      "novel": {
+        "worst": 32,
+        "total": 72,
+        "gains": 16,
+        "losses": 47
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        6,
+        5,
+        16,
+        1,
+        7,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "respond",
+      "order": 97,
+      "horizon": 720,
+      "simple": {
+        "worst": 23,
+        "total": 61,
+        "gains": 24,
+        "losses": 49
+      },
+      "novel": {
+        "worst": 31,
+        "total": 71,
+        "gains": 15,
+        "losses": 47
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        6,
+        5,
+        2,
+        2,
+        7,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "nearest",
+      "order": 97,
+      "horizon": 720,
+      "simple": {
+        "worst": 24,
+        "total": 66,
+        "gains": 28,
+        "losses": 48
+      },
+      "novel": {
+        "worst": 29,
+        "total": 64,
+        "gains": 8,
+        "losses": 47
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        6,
+        5,
+        4,
+        0,
+        7,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "scatter",
+      "order": 97,
+      "horizon": 720,
+      "simple": {
+        "worst": 37,
+        "total": 103,
+        "gains": 67,
+        "losses": 50
+      },
+      "novel": {
+        "worst": 29,
+        "total": 64,
+        "gains": 8,
+        "losses": 47
+      },
+      "reader": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "near": {
+        "worst": 216,
+        "total": 216,
+        "gains": 0,
+        "losses": 0
+      },
+      "worstByAttack": [
+        6,
+        5,
+        15,
+        2,
+        7,
+        2,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "tern",
+      "ticks": 342756,
+      "digest": "cf354bd722cbd8a146fd95df96491a678edd274ed6f83b72f7d7dd3186d8c98c",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "LEEL+L+EEL+ELL++LEELL++L",
+          "EEEEEEEEELELEEEEEEELEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EELEEELLELEELEEELLELELLE",
+          "EEEEEELE+EEEELLELEEEELEL",
+          "+E++LEL++++E+++E+++++++L",
+          "L+++E++E++L+++E++EE+LE++",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "+E+++++++++E++++++++++++",
+          "++++L+++++++++L++++++E++",
+          "+++++L++E++++++++EEL+LL+",
+          "E++ELELL+EE++L+EL++EE+EL"
+        ],
+        "-1,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "+LLLEELLLLE+L+EE+LL++ELL",
+          "L++LLLLLLLL++LLLEELLLL+L",
+          "+LL+L+LLLLLLLLL+LLLLLLLL",
+          "LLEEEEELEELLLEEEELEELELE",
+          "+EELELEEEL+EEEELEEELLELE",
+          "LLELLLE+L+LLELLLL+L++L+L",
+          "EL++EEEEELELL+LEEEELELL+",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "L++++LE+LLL++++LEL+EL+++",
+          "+L+LE++EE++L+LE++EE+EEL+",
+          "EEELEELEELEEELEELEELELLL",
+          "LELEELEEL+LLLEELEEL+LEL+"
+        ]
+      }
+    },
+    {
+      "id": "wasp",
+      "ticks": 131512,
+      "digest": "8f039da623dafc639b04764fb0b99cfe480eb075a5087a3d8c0ab216daeaea13",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "LELLEEELLELEELEEEELELEEL",
+          "ELEELEEEEEELEELEEEEEELEE",
+          "EEE++EEEEEEEE++EEELEE+EE",
+          "EELEEEEEELEELEEEEEELLELE",
+          "EEEEELLELEEEEEELLELEEEEE",
+          "LLELLEELLELLE+LEELLELLE+",
+          "LLLLLLLLELLLLLLLELELLLLL",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEE+EEEEEEEEE+EEEEEEE",
+          "LEE+EEELEELEE+EEELEELEE+",
+          "LLELEEEEELLLELEEEEEELLEL",
+          "EEE+ELEEEEEEE+ELEEEELEE+"
+        ]
+      }
+    },
+    {
+      "id": "scarab",
+      "ticks": 817331,
+      "digest": "c3653bc6911b22de9cb25dcd4c9c00f279618b8542a21546fcb035a664aa0684",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "ELEEEEELELELELEEELLLELEL",
+          "+LLELL+LEL+LLELL+LEL+ELE",
+          "EELL+LEL+ELELLE+EL+ELELL",
+          "+ELELEEL+E+ELELLE+LE+ELE",
+          "EEELEELLEELEELLEL++ELLEL",
+          "EEELELLLLLLELLELLLLLLELL",
+          "+EELLLLEEEEEEEE+EE+EEEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "ELEELELELEELEEEELELLEEEE",
+          "LEEEELELLELELEELELLELELE",
+          "EEEEELLEEEEEEELLEELLELLE",
+          "LEEELEELEELEEELLELEELLEE"
+        ],
+        "-3,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "+ELLEEEEEEEE+LEEEEEEEELL",
+          "ELEEEEEEEEELEEEEEEEEEEEE",
+          "EEEEE+EEEEEEEEE+EEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEELEEEEEEEEELEEEEEEEE",
+          "EEELEELEEEEEELEELEEEEEEL",
+          "ELEELEEEELEELEEEELE+LELE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "LELEELLLEELE+EEELLEELEEE",
+          "ELEEEELEELE+EEEELEELELEE",
+          "EELLLLEEL+EE+LLLEEL+EL+L",
+          "+EEEEE+LEE+EEEEE+LEELEEE"
+        ],
+        "-2,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "E+EEE+ELEEELELELELLEE+EE",
+          "EEEELEEEELEEEELEELELELEE",
+          "EELLLLEE++EELLLLEE++ELLL",
+          "EEEELLEEELEEEELLELEEE+EE",
+          "EEEL+LEELLEEEE+EEELLELEE",
+          "LEEEEEELEELEEEEEEEEELLEE",
+          "LEEEELEELEEEEEELEELEEEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEEEE+LEEEEEEEELLLEEL",
+          "EEEEEELEEEEEELLELEEEELLE",
+          "LLEEEEELEELLEEEEE+EE+EEE",
+          "ELLLEELEEEELELEELEEEELEE"
+        ],
+        "0,3": [
+          "E+LE+LL+EE++L++L++LE+LL+",
+          "L+EL+ELLE+LLEL+ELLE+LLEL",
+          "+++E+++++L++LE++E+L+E+LE",
+          "LE+EELEEEE+E+EELEELELL+E",
+          "EEEE+EEEEEEEEEELLEEEEEEE",
+          "EELEEL++ELELEEEE++LLLEEE",
+          "EEEELELEELEEEELLEEELEEEE",
+          "EEEELLLEEEELEELLLELEEEEE",
+          "LEEEEEELEL+LLEEEE+EL+E+L",
+          "LELLLELLLLLELLLEEEL+LELL",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "ELEEELEEEEELEELEEEEE+LEE",
+          "ELELEELEELEEELEELEELELEL",
+          "LLLE+ELELELLL+LELELELELL",
+          "LEEEEEEELEEEEEELEELEEELE"
+        ],
+        "-2,3": [
+          "E+LE++L+EE++L+++++LE+LL+",
+          "L+EL+ELLE+LLEL+ELLE+LLEL",
+          "+++E+++++L++LE++E+++E+LE",
+          "EE+EEEEELLEE+LEEEELLEEEL",
+          "LL+EEEELEELL+EEEELEE+E+E",
+          "ELLELEL+EEELLELLL+EELELE",
+          "LL+EEEEEEELL+EEEEEEELELE",
+          "ELE+LLE+EEELE+LLE+EELLE+",
+          "EEELLLLELEE+EL+LLELEELEL",
+          "ELEEEELEEEELEEEELEEEEEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EL+EELL+EL+L+LEELEEE+ELL",
+          "LEEEELE+LELEEEELE+LELEEL",
+          "EE+EEEEEELEELLEEEEEEE+LL",
+          "LEELEEEL+ELEELEEEL+ELLEL"
+        ]
+      }
+    },
+    {
+      "id": "skate",
+      "ticks": 346909,
+      "digest": "80d707abbefe97b74a2e19425b149fa73c72d5fdc07365a57730eef4f51e82e1",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEELEEEEEEELELLEEEEEE",
+          "LLEEEEEEELELEEEEEEELELEE",
+          "EEELEEEELEEEEEE+EELEEEEE",
+          "EEEEEEEEELLLEELEEELLLELE",
+          "EEEELLEELEEEEEELEEEEEEEE",
+          "EEELEEEEEEEEEEEEEEEEEEEE",
+          "ELEELEEEEEEEEEEEELEELEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEEEEEEEEEEEEEEELEEEE",
+          "EEEEEEEEEELEEEEELEEELEEE",
+          "EEEELEEEELEELEEEEEELEEEE",
+          "EELELEEEEEEEEEEEEEEEEEEE"
+        ],
+        "3,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "ELEEEELEELLLEEEELEELELLE",
+          "ELEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEELEEEELELEEEEEE",
+          "EEEELELEEEELEEEEEEEEEEEE",
+          "EEEEEEEEEELEEEEEEEEEEELE",
+          "EEEEE+EE+EEEEEELEELEEEEL",
+          "EEEEEEEEELEEEEEEEEELEELE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEELEEELEEELELEEEEEEEE",
+          "EEEEELEELEEEEEELEEEEEEEE",
+          "EEEEELEELLEELEEEEEELEELE",
+          "EEEEELEELEEEEEELEELEEELE"
+        ],
+        "-2,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "LEEEEELEELLEEELEEEELEEEE",
+          "EELEEEEEEELELEEEEEEEEEEE",
+          "EEEEEEEEEEEEEELEEEEEEEEE",
+          "EEEEEEEELEEEEEEEEELEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEELEELEEEEEEEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "ELELEEEEEEEEEELEEEEEEEEE",
+          "EEEEELEEEEEEEEEEEELEEEEE",
+          "ELLEEEEEEEELEEEEEEEEEEEE",
+          "LEELEEEEEEEEELEEEELEEEEE"
+        ]
+      }
+    },
+    {
+      "id": "ace",
+      "ticks": 137503,
+      "digest": "a4fe31ae6e7ecd274f325525eb5c90abdeb3c3fc8cae04d9df2efcabe4adf4eb",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "E+LLEEEEEEE+LLLEEEEEE+LL",
+          "+E+E++EEE+EE+EELEEL+ELEE",
+          "E+LELEEELEELLEEEEE+EEELE",
+          "EELEELLEEEEELEELEEEEEELE",
+          "E+ELLELEEEE+ELEELEEEEEEL",
+          "E+ELELELLEE+E++EELLEE+EE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "+E+EE+EE++EE+EEE+E+EEE+E",
+          "E+EEEEE+++EEEEEEE++EEEEE",
+          "ELE+LE+EEEE+E+LE+EEEEEL+",
+          "L+EELLEELLEEEELLEEE+EEE+"
+        ]
+      }
+    },
+    {
+      "id": "raptor",
+      "ticks": 440087,
+      "digest": "c26b222d4a777ce35bde2bebc676853e3a511503d055c931faf03c158c514d13",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "LELLLEEEEELLELEEEEEELLLE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEELEEEEEEEEELEEEE",
+          "EEEEEELEEEEEEEEEEEEEEEEE",
+          "EELEEEEEEEEELEEEEEEEEELE",
+          "EEELLEEEEEEEELLLEEEEEEEL",
+          "EEEEEEEEELEEEEEEEEELEEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEELELEEEEEEELEEEEEEEEEL",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "ELEEEEEELEELEEEEEELEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE"
+        ],
+        "-3,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEELEEEE+LEELLEEEEELLEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEELEEEEEEEEELEEEEEEEEEL",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEELEEELEEEEELEEEEEE",
+          "EEEEEEEEEEEEEELEEEEELLEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EELEEEEEEEEELEEEEEEEEELL",
+          "EEEELEEELLEEEELEEELLEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE"
+        ],
+        "-1,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "+ELELEEEEEEEEEEEEEEE+EEE",
+          "EEELEEEEEEEEELEEEEEEEEEL",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEELEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEL+EEEEEEEEELEEEEEEEEEL",
+          "EEELEEEEEEEEELEELEEEEELL",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "LEEEEEEEEELEEEEEEEEELEEE"
+        ],
+        "-3,-2": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEELEEEEEELEEELEEEEEEEE",
+          "EELEEELEEEEELEEELEELEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEELEEEEEEEEE",
+          "EEELEEEEEEEEELEEEEEEEEEL",
+          "EEEEEELEEEEEELEELEEEEEEL",
+          "EEELEEEEEEEEELEEEEEEEEEL",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEEEEEEEEELEEEEEEEEEL",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEELEEEEEEEE",
+          "EELEEEEEEEEELEEEEEEEEEEE"
+        ]
+      }
+    },
+    {
+      "id": "hermit",
+      "ticks": 107353,
+      "digest": "ce6d5b234683679d57ffbdcba969855c1bf116cda924dc36323d4029348612e7",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEELEEEEEEEEELEEEE",
+          "EEELEEEEEEEEELEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEE+EEEEEEEEE+EEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEELEEEEEEEEELEEEEE"
+        ]
+      }
+    },
+    {
+      "id": "manta",
+      "ticks": 106606,
+      "digest": "c66f583a89677f2a72c11a4528a98db14807d465e082614c989f1b68b08307c2",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEELEEEEEEEEELEEEEELE",
+          "EEEEEEEEEEEEEEEEEEEEEEEL",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEELEELEEEEEEL",
+          "EELEEEEEEEEEEEEEEEEEEEEL",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEELEEEEEEEEEEEE",
+          "LEEEEEEEEEEEEEEEEEEEEEEE"
+        ]
+      }
+    },
+    {
+      "id": "bastion",
+      "ticks": 89476,
+      "digest": "5e3643823bf15409a4e2cc935bd10bc0d1be98351bbea832956a26f5ac0e08c4",
+      "table": {
+        "0,0": [
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "++++++++++++++++++++++++",
+          "++++++++++++++++++++++++",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE",
+          "EEEEEEEEEEEEEEEEEEEEEEEE"
+        ]
+      }
+    }
+  ]
+}

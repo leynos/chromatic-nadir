@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scarab · Route study · Chromatic Nadir</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <header>
+    <a class="home" href="https://chromatic-nadir-flight-line.leynos.chatgpt.site/#flight/scarab/miki/06">
+      <span aria-hidden="true">←</span> Flight Line</a>
+    <nav aria-label="Route studies">
+      <button id="memory" aria-pressed="true">Aiming</button>
+      <button id="timing" aria-pressed="false">Tuning</button>
+    </nav>
+    <a id="saveLink" class="save" download="scarab.html" href="./index.html">Save replay</a>
+  </header>
+  <main>
+    <section id="intro">
+      <div class="eyebrow"><b>Scarab</b><span id="seed">Seed 3000</span></div>
+      <h1 id="title">One place, two futures</h1>
+      <p id="brief">Both pilots reach the same spot on tick 150. Only one will
+        survive. Follow the gold dart to see why.</p>
+      <div id="options" hidden role="group" aria-label="When to start moving right">
+        <button aria-pressed="true" id="early">Move at 264</button>
+        <button aria-pressed="false" id="late">Move at 288</button>
+      </div>
+      <div id="events" role="group" aria-label="Jump to an event"></div>
+      <div id="explanation">
+        <h2 id="event"></h2>
+        <p id="note"></p>
+      </div>
+    </section>
+    <section class="studio" aria-label="Comparison">
+      <div class="screens">
+        <figure>
+          <figcaption><b id="first"></b><span id="a"></span></figcaption>
+          <canvas width="240" height="320" role="img"></canvas>
+          <p id="x1"></p>
+        </figure>
+        <figure>
+          <figcaption><b id="second"></b><span id="b"></span></figcaption>
+          <canvas width="240" height="320" role="img"></canvas>
+          <p id="x2"></p>
+        </figure>
+      </div>
+      <div class="timeline">
+        <button id="play">Play</button>
+        <input type="range" id="time" min="114" max="366" value="150" aria-label="Tick">
+        <output id="clock" for="time">Tick 150</output>
+      </div>
+      <div class="actions">
+        <label><input type="checkbox" id="solo"> Isolate shot <span id="number">57</span></label>
+        <button id="back" aria-label="Previous tick">−1</button>
+        <button id="next" aria-label="Next tick">+1</button>
+        <select id="speed" aria-label="Replay speed">
+          <option value="0.125">⅛×</option>
+          <option value="0.25" selected>¼×</option>
+          <option value="0.5">½×</option>
+          <option value="1">1×</option>
+        </select>
+      </div>
+    </section>
+    <section class="lesson">
+      <h2 id="question">What can the search reuse?</h2>
+      <p id="answer">If the search keeps only the pilot’s position, it predicts
+        two clears. Storing the shots in flight preserves the hit. Position
+        alone reversed 951 outcomes across 26,244 input sequences.</p>
+    </section>
+  </main>
+  <noscript>Turn on JavaScript to scrub the two recordings.</noscript>
+  <script type="application/json" id="data">/* FLIGHTS */</script>
+  <script>/* PLAYER */</script>
+</body>
+</html>

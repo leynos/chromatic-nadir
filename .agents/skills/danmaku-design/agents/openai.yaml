@@ -1,0 +1,4 @@
+interface:
+  display_name: "Danmaku design"
+  short_description: "Design readable bullet patterns and test escape routes"
+  default_prompt: "Use $danmaku-design to create a two-wave attack and test its escape routes."

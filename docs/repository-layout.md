@@ -11,6 +11,7 @@ compact and omits build output such as `target/`.
 
 ```plaintext
 .
+├── .agents/skills/danmaku-design/
 ├── .cargo/
 │   └── config.toml
 ├── .config/
@@ -37,12 +38,16 @@ compact and omits build output such as `target/`.
 │   ├── flight/
 │   └── flight-bevy/
 ├── docs/
+│   ├── adrs/
 │   ├── campaign-fleet.md
 │   ├── campaign-fleet.mp4
 │   ├── campaign-fleet.png
 │   ├── chromatic-nadir-sprites.zip
 │   ├── combat-sprites.md
 │   ├── contents.md
+│   ├── danmaku-graphs.md
+│   ├── danmaku-language.md
+│   ├── danmaku-policy.md
 │   ├── developers-guide.md
 │   ├── flights/
 │   ├── headless-engine.md
@@ -94,16 +99,22 @@ compact and omits build output such as `target/`.
 
 ## Path responsibilities
 
+- `.agents/skills/danmaku-design/` holds the design instructions, maths,
+  play guidance, and worked examples for authoring attacks.
 - `assets/combat/` holds the rehearsal strips, manifest, firing source,
   baseline pack, and selected artwork in `source/`. The `campaign/` directory
   holds the map assignments, two additional attack packs, tactics, and
   recordings. The [campaign guide](campaign-fleet.md) links the formation reel,
   contact sheet, and full-size boss designs.
+- `docs/adrs/` records architectural decisions and their status.
 - `examples/danmaku-compile/` owns the development parser, diagnostics,
   compiler tests, and separate harbour exercise.
 - `tests/combat_sprites.rs` checks real pixels, strips, metadata, and the
   campaign firing points throughout each animation.
-- `tools/danmaku/` holds the rehearsal field and the campaign path adapter.
+- `tools/danmaku/` owns the shared field and its tests. The `trials/`
+  directory holds pilots and matched experiments. The `graphs/` directory
+  groups state comparison, route search, tuning, transfer, best replies, and
+  replay by experiment. Keep evidence next to the runner that produced it.
 - `.cargo/config.toml`: Configures Cargo defaults for local development,
   including the Linux linker and the thread development flag.
 
@@ -187,7 +198,10 @@ compact and omits build output such as `target/`.
 
 - Keep the shared game and film combat strips, compiled packs, and input
   recordings in `assets/combat/`. The [Flight Line guide](combat-sprites.md)
-  links the standalone sprite archive.
+  links the standalone sprite archive. The [graph guide](danmaku-graphs.md)
+  links the self-play experiments. The website runs in a separate Sites
+  project. The map viewer consumes neither its code nor the experimental attack
+  schedules.
 - Keep Tiled maps and tilesets in `assets/stages/`. The `masks/` directory
   holds terrain stencils, `motion/` holds sprite strips and flow fields, and
   `models/` holds art prompts, materials, prototypes, and the lossless artwork
@@ -196,7 +210,9 @@ compact and omits build output such as `target/`.
   recording remains at `docs/pilbara-flight.mp4`. The atlas, preview, and
   comparison sheets sit beside the stage guide in `docs/`.
 - Keep source and black-box integration tests in each package's `src/`
-  and `tests/` directories.
+  and `tests/` directories. Add a host alongside the domain in `crates/` when a
+  new adapter requires independent dependencies. Keep the map viewer and the
+  development compiler in the root package.
 - Keep reusable documentation under `docs/`. Update `docs/contents.md` whenever
   a documentation file is added, renamed, or removed.
 - Keep build and validation entrypoints in `Makefile`; prefer adding or
