@@ -1,0 +1,150 @@
+{
+  "stages": [
+    {
+      "stage": "01",
+      "name": "Automated Farms",
+      "marker": 2,
+      "boss": "maypole",
+      "enemies": [
+        "pipit",
+        "weevil",
+        "loom"
+      ]
+    },
+    {
+      "stage": "02",
+      "name": "Bondi Beach",
+      "marker": 2,
+      "boss": "undertow",
+      "enemies": [
+        "petrel",
+        "anemone",
+        "pipit"
+      ]
+    },
+    {
+      "stage": "03",
+      "name": "Pilbara Ore Train",
+      "marker": 2,
+      "boss": "ironjaw",
+      "enemies": [
+        "auger",
+        "adder",
+        "weevil"
+      ]
+    },
+    {
+      "stage": "04",
+      "name": "Ho Chi Minh City",
+      "marker": 2,
+      "boss": "silkworks",
+      "enemies": [
+        "loom",
+        "mantis",
+        "kite"
+      ]
+    },
+    {
+      "stage": "05",
+      "name": "Kuala Lumpur",
+      "marker": 2,
+      "boss": "redline",
+      "enemies": [
+        "slipstream",
+        "comet",
+        "adder"
+      ]
+    },
+    {
+      "stage": "06",
+      "name": "Hong Kong",
+      "marker": 2,
+      "boss": "moongate",
+      "enemies": [
+        "lantern",
+        "kite",
+        "slipstream"
+      ]
+    },
+    {
+      "stage": "07",
+      "name": "Imabari",
+      "marker": 2,
+      "boss": "shipwright",
+      "enemies": [
+        "osprey",
+        "fiddler",
+        "petrel"
+      ]
+    },
+    {
+      "stage": "08",
+      "name": "Vladivostok",
+      "marker": 2,
+      "boss": "stevedore",
+      "enemies": [
+        "mule",
+        "fiddler",
+        "auger",
+        "mantis"
+      ]
+    },
+    {
+      "stage": "09",
+      "name": "Bering Strait Dam",
+      "marker": 2,
+      "boss": "floodgate",
+      "enemies": [
+        "narwhal",
+        "skua",
+        "osprey"
+      ]
+    },
+    {
+      "stage": "10",
+      "name": "Charriot Harbor",
+      "marker": 2,
+      "boss": "caldera",
+      "enemies": [
+        "urchin",
+        "narwhal",
+        "anemone"
+      ]
+    },
+    {
+      "stage": "11",
+      "name": "Iqaluit",
+      "marker": 2,
+      "boss": "tundra",
+      "enemies": [
+        "skua",
+        "mule",
+        "relay"
+      ]
+    },
+    {
+      "stage": "12",
+      "name": "Daneborg",
+      "marker": 2,
+      "boss": "parallax",
+      "enemies": [
+        "relay",
+        "lantern",
+        "urchin",
+        "salamander"
+      ]
+    },
+    {
+      "stage": "13",
+      "name": "Bárðarbunga",
+      "marker": 2,
+      "boss": "perihelion",
+      "enemies": [
+        "salamander",
+        "comet",
+        "skua",
+        "adder"
+      ]
+    }
+  ]
+}

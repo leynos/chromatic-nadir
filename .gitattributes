@@ -1,0 +1,8 @@
+# The archive and experiment receipts compare these source bytes directly.
+/assets/combat/**/*.json text eol=lf
+/assets/combat/**/*.dmk text eol=lf
+/examples/danmaku-compile/*.json text eol=lf
+/tools/danmaku/**/*.mjs text eol=lf
+/tools/danmaku/**/*.json text eol=lf
+/tools/danmaku/**/*.sha256 text eol=lf
+/docs/chromatic-nadir.srt text eol=lf

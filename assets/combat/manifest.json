@@ -1,0 +1,853 @@
+{
+  "name": "Chromatic Nadir",
+  "version": 1,
+  "viewport": [
+    480,
+    640
+  ],
+  "scale": 2,
+  "layout": "vertical",
+  "sprites": [
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "kind": "boss",
+      "width": 220,
+      "height": 144,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        110,
+        72
+      ],
+      "weapon": "Crown fire"
+    },
+    {
+      "id": "manta",
+      "name": "Manta",
+      "kind": "enemy",
+      "width": 160,
+      "height": 120,
+      "frames": 32,
+      "fps": 16,
+      "pivot": [
+        80,
+        60
+      ],
+      "weapon": "Wing sweep"
+    },
+    {
+      "id": "hermit",
+      "name": "Hermit",
+      "kind": "enemy",
+      "width": 84,
+      "height": 88,
+      "frames": 16,
+      "fps": 14,
+      "pivot": [
+        42,
+        44
+      ],
+      "weapon": "Crossfire"
+    },
+    {
+      "id": "raptor",
+      "name": "Raptor",
+      "kind": "enemy",
+      "width": 72,
+      "height": 78,
+      "frames": 24,
+      "fps": 18,
+      "pivot": [
+        36,
+        39
+      ],
+      "weapon": "Pincer"
+    },
+    {
+      "id": "ace",
+      "name": "Ace",
+      "kind": "enemy",
+      "width": 76,
+      "height": 70,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        38,
+        35
+      ],
+      "weapon": "Pinwheel"
+    },
+    {
+      "id": "skate",
+      "name": "Skate",
+      "kind": "enemy",
+      "width": 48,
+      "height": 48,
+      "frames": 16,
+      "fps": 12,
+      "pivot": [
+        24,
+        24
+      ],
+      "weapon": "Scissors"
+    },
+    {
+      "id": "scarab",
+      "name": "Scarab",
+      "kind": "enemy",
+      "width": 40,
+      "height": 44,
+      "frames": 12,
+      "fps": 10,
+      "pivot": [
+        20,
+        22
+      ],
+      "weapon": "Bloom"
+    },
+    {
+      "id": "wasp",
+      "name": "Wasp",
+      "kind": "enemy",
+      "width": 34,
+      "height": 40,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        17,
+        20
+      ],
+      "weapon": "Fan"
+    },
+    {
+      "id": "tern",
+      "name": "Tern",
+      "kind": "enemy",
+      "width": 28,
+      "height": 36,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        14,
+        18
+      ],
+      "weapon": "Needle triplet"
+    },
+    {
+      "id": "miki",
+      "name": "Saab Wyvern",
+      "kind": "player",
+      "width": 38,
+      "height": 72,
+      "frames": 32,
+      "fps": 16,
+      "pivot": [
+        19,
+        36
+      ],
+      "pilot": "Miki",
+      "weapon": "Wide shot"
+    },
+    {
+      "id": "jo",
+      "name": "Boeing F-47",
+      "kind": "player",
+      "width": 46,
+      "height": 60,
+      "frames": 32,
+      "fps": 16,
+      "pivot": [
+        23,
+        30
+      ],
+      "pilot": "Jo",
+      "weapon": "Twin arc"
+    },
+    {
+      "id": "ren",
+      "name": "MiG-41",
+      "kind": "player",
+      "width": 38,
+      "height": 74,
+      "frames": 32,
+      "fps": 16,
+      "pivot": [
+        19,
+        37
+      ],
+      "pilot": "Ren",
+      "weapon": "Piercing beam"
+    },
+    {
+      "id": "round",
+      "name": "Rose round",
+      "kind": "projectile",
+      "width": 12,
+      "height": 12,
+      "frames": 8,
+      "fps": 12,
+      "pivot": [
+        6,
+        6
+      ],
+      "owner": "enemy",
+      "facing": "radial"
+    },
+    {
+      "id": "dart",
+      "name": "Gold dart",
+      "kind": "projectile",
+      "width": 16,
+      "height": 16,
+      "frames": 8,
+      "fps": 12,
+      "pivot": [
+        8,
+        8
+      ],
+      "owner": "enemy",
+      "facing": "south"
+    },
+    {
+      "id": "compass",
+      "name": "Dart headings",
+      "kind": "projectile",
+      "width": 16,
+      "height": 16,
+      "frames": 32,
+      "fps": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "owner": "enemy",
+      "facing": "south",
+      "playback": "heading"
+    },
+    {
+      "id": "needle",
+      "name": "Fan needle",
+      "kind": "projectile",
+      "width": 12,
+      "height": 22,
+      "frames": 8,
+      "fps": 24,
+      "pivot": [
+        6,
+        11
+      ],
+      "owner": "player",
+      "facing": "north"
+    },
+    {
+      "id": "lance",
+      "name": "Arc lance",
+      "kind": "projectile",
+      "width": 14,
+      "height": 30,
+      "frames": 8,
+      "fps": 24,
+      "pivot": [
+        7,
+        15
+      ],
+      "owner": "player",
+      "facing": "north"
+    },
+    {
+      "id": "bolt",
+      "name": "Wing bolt",
+      "kind": "projectile",
+      "width": 10,
+      "height": 18,
+      "frames": 8,
+      "fps": 24,
+      "pivot": [
+        5,
+        9
+      ],
+      "owner": "player",
+      "facing": "north"
+    },
+    {
+      "id": "beam",
+      "name": "Piercing beam",
+      "kind": "projectile",
+      "width": 18,
+      "height": 36,
+      "frames": 16,
+      "fps": 24,
+      "pivot": [
+        9,
+        18
+      ],
+      "owner": "player",
+      "facing": "north",
+      "repeat": [
+        0,
+        2,
+        18,
+        32
+      ]
+    },
+    {
+      "id": "pulse",
+      "name": "Charged pulse",
+      "kind": "projectile",
+      "width": 32,
+      "height": 36,
+      "frames": 16,
+      "fps": 24,
+      "pivot": [
+        16,
+        18
+      ],
+      "owner": "player",
+      "facing": "north",
+      "repeat": [
+        0,
+        2,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "core",
+      "name": "Hit point",
+      "kind": "effect",
+      "width": 12,
+      "height": 12,
+      "frames": 8,
+      "fps": 12,
+      "pivot": [
+        6,
+        6
+      ],
+      "owner": "player"
+    },
+    {
+      "id": "focus",
+      "name": "Focus ring",
+      "kind": "effect",
+      "width": 38,
+      "height": 38,
+      "frames": 24,
+      "fps": 18,
+      "pivot": [
+        19,
+        19
+      ],
+      "owner": "player"
+    },
+    {
+      "id": "corona",
+      "name": "Beam charge",
+      "kind": "effect",
+      "width": 32,
+      "height": 32,
+      "frames": 16,
+      "fps": 20,
+      "pivot": [
+        16,
+        16
+      ],
+      "owner": "player"
+    },
+    {
+      "id": "pipit",
+      "name": "Pipit",
+      "kind": "enemy",
+      "width": 36,
+      "height": 36,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        18,
+        18
+      ],
+      "weapon": "Seed trail",
+      "description": "The crop sprayer banks as its propeller turns. Its four aimed darts precede a fan of rounds."
+    },
+    {
+      "id": "weevil",
+      "name": "Weevil",
+      "kind": "enemy",
+      "width": 40,
+      "height": 50,
+      "frames": 16,
+      "fps": 14,
+      "pivot": [
+        20,
+        25
+      ],
+      "weapon": "Comb cut",
+      "description": "Six feet carry a pair of brass shears. The two combs close three times, then the centre fires two aimed darts."
+    },
+    {
+      "id": "petrel",
+      "name": "Petrel",
+      "kind": "enemy",
+      "width": 58,
+      "height": 60,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        29,
+        30
+      ],
+      "weapon": "Skipping spray",
+      "description": "Twin turbines turn above the sliding floats. The floats fire crossing fans while the nose aims a dart trio."
+    },
+    {
+      "id": "anemone",
+      "name": "Anemone",
+      "kind": "enemy",
+      "width": 48,
+      "height": 48,
+      "frames": 16,
+      "fps": 12,
+      "pivot": [
+        24,
+        24
+      ],
+      "weapon": "Tide flower",
+      "description": "A clockwork flower folds its petals over a hot amber lens. The second ring fills the gaps in the first."
+    },
+    {
+      "id": "auger",
+      "name": "Auger",
+      "kind": "enemy",
+      "width": 58,
+      "height": 78,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        29,
+        39
+      ],
+      "weapon": "Pilot bore",
+      "description": "The tracks crawl as the steel screw turns. Watch the drill for darts and the red slit for aimed rounds."
+    },
+    {
+      "id": "adder",
+      "name": "Adder",
+      "kind": "enemy",
+      "width": 44,
+      "height": 92,
+      "frames": 32,
+      "fps": 20,
+      "pivot": [
+        22,
+        46
+      ],
+      "weapon": "Rail switch",
+      "description": "Five armoured links follow the turn of the head. Each brass fang has its own firing rhythm."
+    },
+    {
+      "id": "loom",
+      "name": "Loom",
+      "kind": "enemy",
+      "width": 42,
+      "height": 48,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        21,
+        24
+      ],
+      "weapon": "Shuttle stitch",
+      "description": "Two shuttles run opposite ways along the copper thread. Their shots stitch across the needle’s path."
+    },
+    {
+      "id": "mantis",
+      "name": "Mantis",
+      "kind": "enemy",
+      "width": 76,
+      "height": 76,
+      "frames": 16,
+      "fps": 13,
+      "pivot": [
+        38,
+        38
+      ],
+      "weapon": "Jade shears",
+      "description": "The jade blades spread, fold across the hull and snap back out. A flash runs along each edge as it closes."
+    },
+    {
+      "id": "slipstream",
+      "name": "Slipstream",
+      "kind": "enemy",
+      "width": 52,
+      "height": 84,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        26,
+        42
+      ],
+      "weapon": "Draft lane",
+      "description": "The front wheels steer as the rear spoiler opens. Side guns mark two lanes and the nose sends darts between them."
+    },
+    {
+      "id": "comet",
+      "name": "Comet",
+      "kind": "enemy",
+      "width": 50,
+      "height": 66,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        25,
+        33
+      ],
+      "weapon": "Long tail",
+      "description": "The fins flare as the rocket bell retracts. Two aimed darts follow each fan of eight rounds."
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern",
+      "kind": "enemy",
+      "width": 62,
+      "height": 60,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        31,
+        30
+      ],
+      "weapon": "Festival lights",
+      "description": "A brass pendulum and two smaller tassels lag behind each turn. The fins fan out as the lantern fills with light."
+    },
+    {
+      "id": "kite",
+      "name": "Kite",
+      "kind": "enemy",
+      "width": 74,
+      "height": 54,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        37,
+        27
+      ],
+      "weapon": "Red ribbon",
+      "description": "The ivory wing tips sweep forward and back. One gold spur spreads rounds while the other aims three darts."
+    },
+    {
+      "id": "osprey",
+      "name": "Osprey",
+      "kind": "enemy",
+      "width": 100,
+      "height": 70,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        50,
+        35
+      ],
+      "weapon": "Rotor wash",
+      "description": "Counter-rotating fans flank a pair of recoiling cannons. Each duct emits a turning ring before the nose adds aimed darts."
+    },
+    {
+      "id": "fiddler",
+      "name": "Fiddler",
+      "kind": "enemy",
+      "width": 76,
+      "height": 68,
+      "frames": 16,
+      "fps": 14,
+      "pivot": [
+        38,
+        34
+      ],
+      "weapon": "Side shuffle",
+      "description": "The red claw grips while the smaller one reaches under the cab. Watch the second claw for a spray across the gap."
+    },
+    {
+      "id": "mule",
+      "name": "Mule",
+      "kind": "enemy",
+      "width": 128,
+      "height": 110,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        64,
+        55
+      ],
+      "weapon": "Cargo drop",
+      "description": "Four fans lift the load as twin winches haul it up. The inner guns fire across the gap between the outer volleys."
+    },
+    {
+      "id": "narwhal",
+      "name": "Narwhal",
+      "kind": "enemy",
+      "width": 58,
+      "height": 106,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        29,
+        53
+      ],
+      "weapon": "Sonar ping",
+      "description": "Twin bronze propellers turn behind the conning tower. The bow lance spins up between slow sonar pulses."
+    },
+    {
+      "id": "skua",
+      "name": "Skua",
+      "kind": "enemy",
+      "width": 64,
+      "height": 64,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        32,
+        32
+      ],
+      "weapon": "Snow flurry",
+      "description": "Twin jets flare as the striped wings slide apart. Fans switch sides while the nose fires aimed darts."
+    },
+    {
+      "id": "urchin",
+      "name": "Urchin",
+      "kind": "enemy",
+      "width": 60,
+      "height": 60,
+      "frames": 24,
+      "fps": 17,
+      "pivot": [
+        30,
+        30
+      ],
+      "weapon": "Quill burst",
+      "description": "Eight telescopic spines open in two beats. The bright tips show how the second set of darts fits through the first."
+    },
+    {
+      "id": "relay",
+      "name": "Relay",
+      "kind": "enemy",
+      "width": 116,
+      "height": 68,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        58,
+        34
+      ],
+      "weapon": "Signal sweep",
+      "description": "The dish scans as the two solar arrays open like scissors. A line of blue light crosses each collector."
+    },
+    {
+      "id": "salamander",
+      "name": "Salamander",
+      "kind": "enemy",
+      "width": 76,
+      "height": 90,
+      "frames": 16,
+      "fps": 14,
+      "pivot": [
+        38,
+        45
+      ],
+      "weapon": "Hot foot",
+      "description": "A curl of hot metal follows the alternating gait. The vents flare as the front feet kick embers across the lane."
+    },
+    {
+      "id": "maypole",
+      "name": "Maypole",
+      "kind": "boss",
+      "width": 212,
+      "height": 116,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        106,
+        58
+      ],
+      "weapon": "Pivot rain",
+      "description": "Two lift fans hold a sprayer over the paddocks. Valves open in sequence along its yellow booms, then the nose jets take over."
+    },
+    {
+      "id": "undertow",
+      "name": "Undertow",
+      "kind": "boss",
+      "width": 202,
+      "height": 128,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        101,
+        64
+      ],
+      "weapon": "Rip current",
+      "description": "A reef machine with a fan tail and two hooked claws. The claws swing together around a battery of torpedo tubes."
+    },
+    {
+      "id": "ironjaw",
+      "name": "Ironjaw",
+      "kind": "boss",
+      "width": 210,
+      "height": 130,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        105,
+        65
+      ],
+      "weapon": "Ore crusher",
+      "description": "Two bucket wheels cut in opposite directions. A pair of steel rams drive the toothed jaw between them."
+    },
+    {
+      "id": "silkworks",
+      "name": "Silkworks",
+      "kind": "boss",
+      "width": 212,
+      "height": 132,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        106,
+        66
+      ],
+      "weapon": "Silk lattice",
+      "description": "Six articulated needles work in pairs. Copper bobbins turn under a porcelain shell as the shuttle darts between them."
+    },
+    {
+      "id": "redline",
+      "name": "Redline",
+      "kind": "boss",
+      "width": 204,
+      "height": 144,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        102,
+        72
+      ],
+      "weapon": "Final chicane",
+      "description": "A racing machine with a split front wing. The flaps tilt over four spinning slicks as both afterburners kick in."
+    },
+    {
+      "id": "moongate",
+      "name": "Moon Gate",
+      "kind": "boss",
+      "width": 220,
+      "height": 144,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        110,
+        72
+      ],
+      "weapon": "Twin fortunes",
+      "description": "Two gilded koi flank a silk lantern. Their tails fan out and the light travels from one mouth to the other."
+    },
+    {
+      "id": "shipwright",
+      "name": "Shipwright",
+      "kind": "boss",
+      "width": 208,
+      "height": 130,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        104,
+        65
+      ],
+      "weapon": "Keel crossing",
+      "description": "Two destroyers carry a travelling hoist between them. Each bow gun tracks its own target while radar dishes turn above the bridge."
+    },
+    {
+      "id": "stevedore",
+      "name": "Stevedore",
+      "kind": "boss",
+      "width": 204,
+      "height": 128,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        102,
+        64
+      ],
+      "weapon": "Box shift",
+      "description": "A straddle carrier winds in its load on four cables. The two grapples open to expose three brass guns apiece."
+    },
+    {
+      "id": "floodgate",
+      "name": "Floodgate",
+      "kind": "boss",
+      "width": 212,
+      "height": 134,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        106,
+        67
+      ],
+      "weapon": "Spillway",
+      "description": "Three turbines spin behind the dam. Watch the crest run down four spillways as red lamps wink above them."
+    },
+    {
+      "id": "caldera",
+      "name": "Caldera",
+      "kind": "boss",
+      "width": 204,
+      "height": 138,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        102,
+        69
+      ],
+      "weapon": "Aftershock",
+      "description": "Orange armour slides apart around an open crater. Eight glowing sockets cast rings through the gaps between the plates."
+    },
+    {
+      "id": "tundra",
+      "name": "Tundra",
+      "kind": "boss",
+      "width": 216,
+      "height": 144,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        108,
+        72
+      ],
+      "weapon": "Snow plough",
+      "description": "A tracked musk ox lowers its horns. The chains carry fresh links past a plough blade that thrusts forwards on twin rams."
+    },
+    {
+      "id": "parallax",
+      "name": "Parallax",
+      "kind": "boss",
+      "width": 212,
+      "height": 136,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        106,
+        68
+      ],
+      "weapon": "Blind spot",
+      "description": "A dish turns between two blue server racks. Green signals chase across the receivers and two cooling fans turn below."
+    },
+    {
+      "id": "perihelion",
+      "name": "Perihelion",
+      "kind": "boss",
+      "width": 220,
+      "height": 144,
+      "frames": 24,
+      "fps": 16,
+      "pivot": [
+        110,
+        72
+      ],
+      "weapon": "Ash and ember",
+      "description": "Ten blades of obsidian and gold fan out around a molten sun. The guns kick in pairs beneath the wings."
+    }
+  ]
+}
