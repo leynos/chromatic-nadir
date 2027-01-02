@@ -1,0 +1,7 @@
+# Lights across the harbour. Manta, preview variant, Hong Kong.
+pattern manta cycle 360t {
+  at 30t every 28t times 5 from (-51,16)
+    fire round fan 5 step 15deg fixed 7deg turn 8deg speed 99pps
+  at 60t every 28t times 5 from (51,16)
+    fire dart fan 5 step 17deg fixed -10deg turn -5deg speed 114pps
+}

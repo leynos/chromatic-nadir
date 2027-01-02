@@ -11,6 +11,10 @@ pan, and press Page Down to switch stages. See the
 [Flight Line](docs/combat-sprites.md) to try an attack or download the animated
 fighters, enemies, and bullet sheets.
 
+Run `cargo run --locked -p nadir-flight --bin danmaku -- watch moongate` to
+replay Hong Kong's boss in the [headless Rust engine](docs/headless-engine.md).
+The command prints a flight summary. Add `--trace` to inspect each tick.
+
 This is a generated project using [Copier](https://copier.readthedocs.io/).
 
 This project relies on the Polonius alpha borrow checker, the default on the

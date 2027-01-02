@@ -32,6 +32,10 @@ compact and omits build output such as `target/`.
 │   ├── combat/
 │   ├── preview/
 │   └── stages/
+├── crates/
+│   ├── danmaku/
+│   ├── flight/
+│   └── flight-bevy/
 ├── docs/
 │   ├── campaign-fleet.md
 │   ├── campaign-fleet.mp4
@@ -41,6 +45,7 @@ compact and omits build output such as `target/`.
 │   ├── contents.md
 │   ├── developers-guide.md
 │   ├── flights/
+│   ├── headless-engine.md
 │   ├── pilbara-comparison.png
 │   ├── pilbara-flight.mp4
 │   ├── polonius.md
@@ -55,6 +60,7 @@ compact and omits build output such as `target/`.
 │   ├── stage-preview.mp4
 │   ├── users-guide.md
 │   └── ...
+├── examples/danmaku-compile/
 ├── scripts/
 │   ├── build-tools-common.sh
 │   ├── check-build-tools.sh
@@ -93,6 +99,8 @@ compact and omits build output such as `target/`.
   holds the map assignments, two additional attack packs, tactics, and
   recordings. The [campaign guide](campaign-fleet.md) links the formation reel,
   contact sheet, and full-size boss designs.
+- `examples/danmaku-compile/` owns the development parser, diagnostics,
+  compiler tests, and separate harbour exercise.
 - `tests/combat_sprites.rs` checks real pixels, strips, metadata, and the
   campaign firing points throughout each animation.
 - `tools/danmaku/` holds the rehearsal field and the campaign path adapter.
@@ -122,6 +130,12 @@ compact and omits build output such as `target/`.
 - `.github/workflows/release.yml`: Builds and publishes binary release
   artefacts for the application flavour, with a dry-run dispatch.
 
+- `crates/danmaku/` owns the simulation, schedule bounds, and the pilot and
+  observer ports. See the [engine guide](headless-engine.md).
+- `crates/flight/` owns the pack format, recordings, `danmaku` executable,
+  and a [harbour search](../crates/flight/examples/harbour.rs).
+- `crates/flight-bevy/` hosts the domain in a fixed Bevy schedule. It can
+  run without graphics or the command-line adapter.
 - `docs/`: Holds long-lived reference documentation, guides, style rules, and
   design material.
 - `docs/contents.md`: Indexes the documentation set and should be updated when

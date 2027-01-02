@@ -1,3 +1,14 @@
+[workspace]
+members = ["crates/danmaku", "crates/flight", "crates/flight-bevy"]
+default-members = [".", "crates/danmaku", "crates/flight", "crates/flight-bevy"]
+resolver = "3"
+
+[workspace.dependencies]
+nadir-danmaku = { version = "0.1.0", path = "crates/danmaku" }
+nadir-flight = { version = "0.1.0", path = "crates/flight" }
+rstest = "0.26.1"
+thiserror = "2.0.28"
+
 [package]
 name = "chromatic_nadir"
 default-run = "chromatic_nadir"
@@ -29,7 +40,10 @@ winit = { version = "0.30.12", default-features = false, features = [
 mockable = "3.0.0"
 
 [dev-dependencies]
-rstest = "0.26.1"
+nadir-danmaku.workspace = true
+nadir-flight.workspace = true
+peg = "0.8.6"
+rstest.workspace = true
 
 [target.'cfg(target_os = "linux")'.dev-dependencies]
 assert_cmd = "2.2.2"
@@ -50,7 +64,10 @@ disabled-strategies = ["quick-install", "compile"]
 incremental = false
 debug = 0
 
-[lints.clippy]
+[lints]
+workspace = true
+
+[workspace.lints.clippy]
 pedantic = { level = "warn", priority = -1 }
 
 # 1. hygiene
@@ -114,13 +131,13 @@ missing_panics_doc                  = "deny"
 error_impl_error                    = "deny"
 result_large_err                    = "deny"
 
-[lints.rust]
+[workspace.lints.rust]
 unknown_lints                       = "deny"
 renamed_and_removed_lints           = "deny"
 unsafe_code                         = "forbid"
 missing_docs                        = "deny"
 
-[lints.rustdoc]
+[workspace.lints.rustdoc]
 missing_crate_level_docs            = "deny"
 broken_intra_doc_links              = "deny"
 private_intra_doc_links             = "deny"

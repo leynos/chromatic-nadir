@@ -75,6 +75,22 @@ the recorded dodge or steer with the arrow keys or a drag. Hold Shift or tap
 take a hit. Friendly fire demonstrates the weapon animations. The desktop map
 viewer retains its scenery controls.
 
+## Replay a flight without a display
+
+Run these commands from the checkout. The first replays the recorded Bastion
+dodge. The second holds the pilot still against the same guns.
+
+```sh
+cargo run --locked -p nadir-flight --bin danmaku -- watch bastion
+cargo run --locked -p nadir-flight --bin danmaku -- idle bastion 7 720 --first-hit
+```
+
+The recording reaches tick 720 with `"hit":null`. The stationary pilot takes a
+hit on tick 147. Add `--trace` to either command to see the enemy, pilot,
+warnings, and projectiles at every tick, starting at zero. See the
+[headless engine guide](headless-engine.md) to supply your own firing pattern
+or try different moves. This Rust command needs no Node.js installation.
+
 ## First Steps After Rendering
 
 Initialize version control and stage the rendered files, then install the
